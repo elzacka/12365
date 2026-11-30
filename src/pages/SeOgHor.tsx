@@ -7,12 +7,19 @@ import { parseVideoSource } from '../data/video-source'
 import type { SeOgHorBody } from '../types'
 
 interface TileBodyProps extends SeOgHorBody {
+  oppdatert?: string
   trailingIcon?: ReactNode
+}
+
+// YYYY-MM-DD to DD.MM.YY, without Date so no time zone can shift the day
+function kortDato(iso: string) {
+  const [y, m, d] = iso.split('-')
+  return `${d}.${m}.${y.slice(2)}`
 }
 
 // Empty fields render nothing, so the JSON may hold placeholders. Flex column
 // lets fotnote sit at the bottom (mt-auto) and align across a row.
-function TileBody({ tittel, beskrivelse, kilde, fotnote, trailingIcon }: TileBodyProps) {
+function TileBody({ tittel, beskrivelse, kilde, oppdatert, fotnote, trailingIcon }: TileBodyProps) {
   if (!tittel && !beskrivelse && !kilde && !fotnote) return null
   return (
     <div className="px-3 py-2.5 flex flex-col flex-1">
@@ -28,6 +35,9 @@ function TileBody({ tittel, beskrivelse, kilde, fotnote, trailingIcon }: TileBod
       {kilde && (
         <p className="text-xs text-slate-500 mt-2 leading-snug">Kilde: {kilde}</p>
       )}
+      {oppdatert && (
+        <p className="text-[11px] text-slate-500 mt-0.5 leading-snug">Sist oppdatert {kortDato(oppdatert)}</p>
+      )}
       {fotnote && (
         <p className="text-[11px] text-slate-500 mt-3 pt-1 border-t border-slate-100 leading-snug">{fotnote}</p>
       )}
@@ -40,6 +50,7 @@ export function SeOgHor() {
   const publicCourses = use(fetchCourses())
   const videos = useMergedVideos(publicVideos)
   const courses = useMergedCourses(publicCourses)
+    .toSorted((a, b) => (b.oppdatert ?? '').localeCompare(a.oppdatert ?? ''))
   const base = import.meta.env.BASE_URL
 
   return (
@@ -81,6 +92,7 @@ export function SeOgHor() {
                       tittel={c.tittel}
                       beskrivelse={c.beskrivelse}
                       kilde={c.kilde}
+                      oppdatert={c.oppdatert}
                       fotnote={c.fotnote}
                       trailingIcon={<>
                         <ExternalLinkIcon size={12} className="text-slate-400 shrink-0 mt-1" />

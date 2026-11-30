@@ -81,6 +81,7 @@ export interface Video extends SeOgHorBody {
 export interface Course extends SeOgHorBody {
   id: string          // unique kebab-case id
   lenke: string       // external URL the user is sent to on click
+  oppdatert?: string  // last update at the provider, YYYY-MM-DD; sorts the list, newest first
   thumbnail?: string  // optional thumbnail path under public/, e.g. "courses/thumbnails/datareisen.png"
   laast?: boolean     // marks the course as gated content; only added to listings when the user has unlocked
 }
