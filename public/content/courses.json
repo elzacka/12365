@@ -52,5 +52,14 @@
     "fotnote": "Gratis, krever brukerkonto",
     "lenke": "https://digitalnorway.com/kurs/kom-i-gang-med-copilot-for-microsoft-365-i-virksomheten",
     "thumbnail": "courses/thumbnails/kom-i-gang-med-copilot-for-microsoft-365-i-virksomheten.png"
+  },
+  {
+    "id": "veileder-ki-agenter",
+    "tittel": "Veileder KI-agenter: Slik kan virksomheter velge, innføre og styre KI-agenter",
+    "beskrivelse": "For organisasjoner som vil ta i bruk KI-agenter: Hvordan du velger, innfører og styrer dem trygt, også der de berører kunder, innbyggere og ansatte. Krever ingen teknisk bakgrunn.",
+    "kilde": "Digital Norway",
+    "fotnote": "Gratis, krever brukerkonto",
+    "lenke": "https://digitalnorway.com/kurs/veileder-ki-agenter-slik-kan-virksomheter-velge-innfore-og-styre-ki-agenter",
+    "thumbnail": "courses/thumbnails/veileder-ki-agenter.png"
   }
 ]
