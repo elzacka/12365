@@ -50,12 +50,12 @@
   },
   {
     "navn": "Microsoft Copilot",
-    "tagline": "Generativ KI som bruker organisasjonens innhold",
+    "tagline": "Generativ KI som bruker virksomhetens innhold",
     "alene": "Jobber i Word, Excel, PowerPoint, Outlook og Teams. Finner svar i e-post, møter, chatter og filer du har tilgang til (Work IQ).",
     "sammen": "Gir tilgang til agenter som Researcher og Analytiker. Cowork utfører oppgaver i flere trinn, Copilot Code bygger apper og dashbord, og Autopilot jobber for deg i bakgrunnen. Du kan velge språkmodell selv.",
     "fotnote": "Følger med E7. Egen lisens per bruker for E5. Cowork, Copilot Code og Autopilot betales i tillegg etter forbruk.",
     "kategori": "ki",
-    "oppsummering": "Generativ KI som bruker organisasjonens innhold. Følger med E7",
+    "oppsummering": "Generativ KI som bruker virksomhetens innhold. Følger med E7",
     "overlapper": [
       "Copilot Chat"
     ],
@@ -330,7 +330,7 @@
     "navn": "Viva Engage",
     "tagline": "Del erfaringer på tvers",
     "alene": "Samler faglige fellesskap, diskusjoner og erfaringsdeling i et internt sosialt nettverk.",
-    "sammen": "Supplerer Teams med åpne samtaler på tvers av organisasjonen.",
+    "sammen": "Supplerer Teams med åpne samtaler på tvers av virksomheten.",
     "fotnote": "",
     "kategori": "snakk-og-mot",
     "oppsummering": "Faglige fellesskap, diskusjoner og erfaringsdeling",

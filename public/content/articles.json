@@ -26,7 +26,7 @@
           },
           {
             "tittel": "Rydd i egne filområder",
-            "innhold": "Rydd i det personlige området ditt, som regel **H**-stasjonen, og i OneDrive:\n\n1. Gå gjennom egne mapper og filer.\n2. Slett utdaterte filer, duplikater og irrelevante dokumenter.\n3. Samle det du trenger for å fortsette arbeidet i mapper med tydelige navn.\n4. Flytt viktige felles arbeidsdokumenter til riktig fellesområde i Teams.\n5. Behold bare utkast og personlige arbeidsnotater i OneDrive. Arbeid som andre skal kunne følge opp uten deg, hører hjemme i en Teams-kanal.\n6. Slett filene fra det gamle området når overføringen er bekreftet.\n\n**OneDrive er organisasjonens område for deg som ansatt, ikke et privat område.** Du mister tilgangen når du slutter.\n\n**Vær oppmerksom på personopplysninger og annet som må beskyttes ekstra.** Sjekk om noe er arkivverdig. Spør lederen din hvis du er usikker."
+            "innhold": "Rydd i det personlige området ditt, som regel **H**-stasjonen, og i OneDrive:\n\n1. Gå gjennom egne mapper og filer.\n2. Slett utdaterte filer, duplikater og irrelevante dokumenter.\n3. Samle det du trenger for å fortsette arbeidet i mapper med tydelige navn.\n4. Flytt viktige felles arbeidsdokumenter til riktig fellesområde i Teams.\n5. Behold bare utkast og personlige arbeidsnotater i OneDrive. Arbeid som andre skal kunne følge opp uten deg, hører hjemme i en Teams-kanal.\n6. Slett filene fra det gamle området når overføringen er bekreftet.\n\n**OneDrive er virksomhetens område for deg som ansatt, ikke et privat område.** Du mister tilgangen når du slutter.\n\n**Vær oppmerksom på personopplysninger og annet som må beskyttes ekstra.** Sjekk om noe er arkivverdig. Spør lederen din hvis du er usikker."
           },
           {
             "tittel": "Rydd i e-posten",
@@ -129,7 +129,7 @@
           },
           {
             "tittel": "Personvern",
-            "innhold": "Clipchamp-videoer fra jobbkontoen din ligger i OneDrive eller SharePoint og følger samme tilgangsregler som dokumenter. Et møteopptak er tilgjengelig for de inviterte i organisasjonen og for dem arrangøren deler det med. Opptak av kanalmøter er tilgjengelige for alle i kanalen.\n\n*Si fra til deltakerne før du tar opp et møte. Be om samtykke hvis møtet inneholder personopplysninger som skal lagres lenger enn det praktiske formålet krever.*"
+            "innhold": "Clipchamp-videoer fra jobbkontoen din ligger i OneDrive eller SharePoint og følger samme tilgangsregler som dokumenter. Et møteopptak er tilgjengelig for de inviterte i virksomheten og for dem arrangøren deler det med. Opptak av kanalmøter er tilgjengelige for alle i kanalen.\n\n*Si fra til deltakerne før du tar opp et møte. Be om samtykke hvis møtet inneholder personopplysninger som skal lagres lenger enn det praktiske formålet krever.*"
           }
         ],
         "relaterte": [
@@ -175,15 +175,15 @@
         "steg": [
           {
             "tittel": "Dette får du med E7",
-            "innhold": "E7 inneholder alt i E5 og i tillegg **Microsoft Copilot**, **Microsoft Entra Suite** og **Agent 365**. Merkelappen **M365 Copilot (Premium)** i **Microsoft Copilot**-appen og i Word, Excel, PowerPoint og OneNote viser at du har Copilot-lisensen.\n\n◦ **Work IQ**: Copilot finner svar i e-post, møter, chatter og filer du har tilgang til\n◦ **Søk**: Finn filer, e-post, chatter og møter med vanlige ord\n◦ **Full tilgang i appene**: Copilot kan også redigere direkte i Word, Excel og PowerPoint\n◦ **Copilot i Teams**: I møter, chatter og kanaler\n◦ **Office-filer i Copilot**: Åpne og rediger Word-, Excel- og PowerPoint-filer ved siden av chatten\n◦ **Modellvalg**: Velg språkmodell selv, eller la Copilot velge\n◦ **Researcher og Analytiker**: Agenter for grundige utredninger og dataanalyse\n◦ **Agenter med kilder fra jobben**: E-post, Teams-chatter, møter og SharePoint\n◦ **Prioritert tilgang**: Raskere svar, også når mange bruker Copilot\n\n*NB: For Cowork, Copilot Code og Autopilot betaler organisasjonen i tillegg etter forbruk. Researcher, Analytiker, tale, podkaster og Interpreter i Teams-møter har grenser for bruk. Bruk utover grensene kan bli fakturert etter forbruk.*"
+            "innhold": "E7 inneholder alt i E5 og i tillegg **Microsoft Copilot**, **Microsoft Entra Suite** og **Agent 365**. Merkelappen **M365 Copilot (Premium)** i **Microsoft Copilot**-appen og i Word, Excel, PowerPoint og OneNote viser at du har Copilot-lisensen.\n\n◦ **Work IQ**: Copilot finner svar i e-post, møter, chatter og filer du har tilgang til\n◦ **Søk**: Finn filer, e-post, chatter og møter med vanlige ord\n◦ **Full tilgang i appene**: Copilot kan også redigere direkte i Word, Excel og PowerPoint\n◦ **Copilot i Teams**: I møter, chatter og kanaler\n◦ **Office-filer i Copilot**: Åpne og rediger Word-, Excel- og PowerPoint-filer ved siden av chatten\n◦ **Modellvalg**: Velg språkmodell selv, eller la Copilot velge\n◦ **Researcher og Analytiker**: Agenter for grundige utredninger og dataanalyse\n◦ **Agenter med kilder fra jobben**: E-post, Teams-chatter, møter og SharePoint\n◦ **Prioritert tilgang**: Raskere svar, også når mange bruker Copilot\n\n*NB: For Cowork, Copilot Code og Autopilot betaler virksomheten i tillegg etter forbruk. Researcher, Analytiker, tale, podkaster og Interpreter i Teams-møter har grenser for bruk. Bruk utover grensene kan bli fakturert etter forbruk.*"
           },
           {
             "tittel": "Slik henger det sammen",
-            "innhold": "◦ **Microsoft Graph**: Kobler sammen e-post, filer, møter, kalendere, chatter og team i organisasjonen. Copilot henter innholdet gjennom Graph\n◦ **Work IQ**: Bygger på Graph og Copilot-koblingene og forstår sammenhengen. Den vet hvem du jobber med, og hvilke prosjekter som er viktige\n◦ **Copilot og agentene**: Bruker Work IQ når de svarer, skriver og gjør oppgaver for deg\n◦ **Agent 365 og Entra Suite**: Styrer og sikrer agentene og tilgangene deres\n\nCopilot viser bare innhold du allerede har tilgang til. Work IQ bruker innholdet der det ligger, uten å kopiere det.\n\n*NB: Apper og agenter som organisasjonen lager selv, når de samme dataene gjennom Graph API eller Work IQ API. Work IQ API betales etter bruk.*"
+            "innhold": "◦ **Microsoft Graph**: Kobler sammen e-post, filer, møter, kalendere, chatter og team i virksomheten. Copilot henter innholdet gjennom Graph\n◦ **Work IQ**: Bygger på Graph og Copilot-koblingene og forstår sammenhengen. Den vet hvem du jobber med, og hvilke prosjekter som er viktige\n◦ **Copilot og agentene**: Bruker Work IQ når de svarer, skriver og gjør oppgaver for deg\n◦ **Agent 365 og Entra Suite**: Styrer og sikrer agentene og tilgangene deres\n\nCopilot viser bare innhold du allerede har tilgang til. Work IQ bruker innholdet der det ligger, uten å kopiere det.\n\n*NB: Apper og agenter som virksomheten lager selv, når de samme dataene gjennom Graph API eller Work IQ API. Work IQ API betales etter bruk.*"
           },
           {
             "tittel": "Work IQ: Svar fra alt du har tilgang til",
-            "innhold": "**Work IQ** er slått på som standard øverst i Chat. Copilot bruker da dokumenter, SharePoint-sider, e-post, møter og Teams-samtaler du har tilgang til, og innhold fra andre systemer organisasjonen har koblet til med Copilot-koblinger. Copilot svarer bare ut fra nettet hvis du slår av **Work IQ**.\n\nEksempler:\n\n◦ «Finn referat fra siste ledermøte»\n◦ «Hva sier rutinen for innkjøp?»\n◦ «Hvilke prosesser gjelder for offentlige anskaffelser?»\n\nWork IQ har tre deler:\n\n◦ **Kontekst**: Kobler sammen informasjon, personer og arbeidet i organisasjonen\n◦ **Minne** (Copilot-minne): Husker preferansene dine og det du ber Copilot huske, for eksempel tone og arbeidsmål. Du kan slette det i innstillingene for Chat\n◦ **Ferdigheter**: Gjør forståelsen av arbeidet ditt om til resultater, som utkast og oppgaver\n\n**Søk** i **Microsoft Copilot**-appen finner filer, e-post, chatter og møter når du skriver med vanlige ord. Fra søkeresultatet kan du gå videre i Chat.\n\nJo bedre strukturert og merket innholdet er i SharePoint, desto bedre svar får du."
+            "innhold": "**Work IQ** er slått på som standard øverst i Chat. Copilot bruker da dokumenter, SharePoint-sider, e-post, møter og Teams-samtaler du har tilgang til, og innhold fra andre systemer virksomheten har koblet til med Copilot-koblinger. Copilot svarer bare ut fra nettet hvis du slår av **Work IQ**.\n\nEksempler:\n\n◦ «Finn referat fra siste ledermøte»\n◦ «Hva sier rutinen for innkjøp?»\n◦ «Hvilke prosesser gjelder for offentlige anskaffelser?»\n\nWork IQ har tre deler:\n\n◦ **Kontekst**: Kobler sammen informasjon, personer og arbeidet i virksomheten\n◦ **Minne** (Copilot-minne): Husker preferansene dine og det du ber Copilot huske, for eksempel tone og arbeidsmål. Du kan slette det i innstillingene for Chat\n◦ **Ferdigheter**: Gjør forståelsen av arbeidet ditt om til resultater, som utkast og oppgaver\n\n**Søk** i **Microsoft Copilot**-appen finner filer, e-post, chatter og møter når du skriver med vanlige ord. Fra søkeresultatet kan du gå videre i Chat.\n\nJo bedre strukturert og merket innholdet er i SharePoint, desto bedre svar får du."
           },
           {
             "tittel": "Velg modell og hvor grundig Copilot skal tenke",
@@ -203,7 +203,7 @@
           },
           {
             "tittel": "I Teams-møter: Tilrettelegger",
-            "innhold": "**Tilrettelegger** er en Copilot-agent du kan legge til i planlagte Teams-møter. Tilrettelegger gjør dette:\n\n◦ **Tar sanntidsnotater** og oppdaterer dem mens møtet pågår\n◦ **Passer på agendaen** og minner om hvor mye tid som er igjen\n◦ **Svarer på spørsmål** i møtechatten, synlig for alle deltakerne\n\nBeslutninger og oppgaver havner i **Notater**. Velg **Godta for å synkronisere** under **Oppfølgingsoppgaver** for å sende oppgavene til Planner. Oppgaver du ber om i møtechatten, synkroniseres automatisk.\n\n*NB: Synkronisering til Planner virker bare hvis organisasjonen bruker den offentlige forhåndsversjonen av Teams.*"
+            "innhold": "**Tilrettelegger** er en Copilot-agent du kan legge til i planlagte Teams-møter. Tilrettelegger gjør dette:\n\n◦ **Tar sanntidsnotater** og oppdaterer dem mens møtet pågår\n◦ **Passer på agendaen** og minner om hvor mye tid som er igjen\n◦ **Svarer på spørsmål** i møtechatten, synlig for alle deltakerne\n\nBeslutninger og oppgaver havner i **Notater**. Velg **Godta for å synkronisere** under **Oppfølgingsoppgaver** for å sende oppgavene til Planner. Oppgaver du ber om i møtechatten, synkroniseres automatisk.\n\n*NB: Synkronisering til Planner virker bare hvis virksomheten bruker den offentlige forhåndsversjonen av Teams.*"
           },
           {
             "tittel": "I OneNote, Whiteboard, Forms, Loop og Clipchamp",
@@ -211,19 +211,19 @@
           },
           {
             "tittel": "Ferdige agenter: Researcher, Analytiker og flere",
-            "innhold": "◦ **Researcher** utreder et spørsmål i flere trinn og lager en rapport med kilder fra nettet og jobben\n◦ **Analytiker** analyserer data, for eksempel fra Excel- og CSV-filer, og finner trender og avvik\n◦ **Copilot i SharePoint** lager og endrer sider, lister og biblioteker ut fra en beskrivelse og foreslår metadatakolonner\n◦ **Planner-agenten** lager planer og oppgaver fra en beskrivelse eller et dokument, og svarer på spørsmål om oppgavene dine\n◦ **Agenter fra andre leverandører**, som Jira Cloud, Asana og ServiceNow, virker i Copilot hvis organisasjonen har slått dem på\n\n*NB: Hele nettsteder og store jobber i Copilot i SharePoint trekker Copilot Credits.*"
+            "innhold": "◦ **Researcher** utreder et spørsmål i flere trinn og lager en rapport med kilder fra nettet og jobben\n◦ **Analytiker** analyserer data, for eksempel fra Excel- og CSV-filer, og finner trender og avvik\n◦ **Copilot i SharePoint** lager og endrer sider, lister og biblioteker ut fra en beskrivelse og foreslår metadatakolonner\n◦ **Planner-agenten** lager planer og oppgaver fra en beskrivelse eller et dokument, og svarer på spørsmål om oppgavene dine\n◦ **Agenter fra andre leverandører**, som Jira Cloud, Asana og ServiceNow, virker i Copilot hvis virksomheten har slått dem på\n\n*NB: Hele nettsteder og store jobber i Copilot i SharePoint trekker Copilot Credits.*"
           },
           {
             "tittel": "Lag og del egne agenter",
-            "innhold": "Med **Agent Builder** gjør du kunnskapen din om til agenter og **ferdigheter** (skills) som andre kan bruke. Du velger instruksjoner og kilder selv, også e-post, Teams-samtaler og møter.\n\nDu kan dele en agent med utvalgte personer eller med hele organisasjonen hvis administratoren tillater det. En administrator må godkjenne agenten før den legges ut i **Agent Store**."
+            "innhold": "Med **Agent Builder** gjør du kunnskapen din om til agenter og **ferdigheter** (skills) som andre kan bruke. Du velger instruksjoner og kilder selv, også e-post, Teams-samtaler og møter.\n\nDu kan dele en agent med utvalgte personer eller med hele virksomheten hvis administratoren tillater det. En administrator må godkjenne agenten før den legges ut i **Agent Store**."
           },
           {
             "tittel": "Cowork, Copilot Code og Autopilot: Betales etter bruk",
-            "innhold": "Disse funksjonene trekker **Copilot Credits**, og bruken betales i tillegg til E7. Organisasjonen må slå på forbruksbasert fakturering og bestemme hvem som får bruke dem.\n\n**Copilot Cowork**\n\nGi Copilot en større oppgave, for eksempel «Lag et utkast til årsrapporten basert på disse fem dokumentene». Copilot viser hvert steg og spør før den sender eller endrer noe. Du kan hente resultatet fra mobilen eller PC-en.\n\nI Cowork velger du modell i menyen **Modell**, eller lar den stå på **Automatisk**. Du velger også hvor grundig Cowork skal resonnere, fra **Lett** til **Maks**. Et høyere nivå gir grundigere svar, men tar lengre tid og trekker flere Copilot Credits.\n\nClaude-modellene fra Anthropic er foreløpig slått av, så Cowork bruker GPT-modeller. Claude slås på 09.12.26, når databehandlingen flyttes innenfor EUs datagrense.\n\nCowork kan også bruke plugins som kobler til andre tjenester hvis organisasjonen har slått dem på.\n\n**Copilot Code**\n\nBeskriv en app, et dashbord eller et verktøy, så bygger Copilot det med kode. Du trenger ikke kunne kode selv. Copilot Code har en egen fane i **Microsoft Copilot**-appen. Den kan bruke dokumenter, e-post og møter fra jobben og viser resultatet mens det blir til.\n\nDu kan publisere appen i **Copilot Managed Runtime**, slik at andre i organisasjonen kan bruke den. Utviklere kan koble Copilot Code til GitHub.\n\n**Autopilot**\n\nEn personlig agent i skyen som jobber i bakgrunnen, også når enheten din er slått av. Autopilot har egen identitet og egne tillatelser, og hver bruker kan ha én. Den lærer rollen, preferansene og prioriteringene dine og tar tak i det som kommer inn i e-post, kalender, møter, chat og dokumenter.\n\nGi den et mål, kildene den skal bruke, og grensene for hva den får gjøre. Før Autopilot sender, deler eller sletter noe, sjekker den handlingen mot det du ba om. Handlinger som ikke stemmer, venter på godkjenningen din. Spørsmål og oppdateringer får du i en egen chat i Teams, og organisasjonen har et revisjonsspor over det Autopilot gjør.\n\n*NB: Copilot Code og Autopilot er forhåndsversjoner. Du får dem bare hvis administratoren har meldt deg inn i Frontier-programmet for tidlig tilgang. Programmet er noe annet enn «Frontier-programserien», som er Microsofts navn på E7. Autopilot er foreløpig bare tilgjengelig for utvalgte kunder i USA.*"
+            "innhold": "Disse funksjonene trekker **Copilot Credits**, og bruken betales i tillegg til E7. Virksomheten må slå på forbruksbasert fakturering og bestemme hvem som får bruke dem.\n\n**Copilot Cowork**\n\nGi Copilot en større oppgave, for eksempel «Lag et utkast til årsrapporten basert på disse fem dokumentene». Copilot viser hvert steg og spør før den sender eller endrer noe. Du kan hente resultatet fra mobilen eller PC-en.\n\nI Cowork velger du modell i menyen **Modell**, eller lar den stå på **Automatisk**. Du velger også hvor grundig Cowork skal resonnere, fra **Lett** til **Maks**. Et høyere nivå gir grundigere svar, men tar lengre tid og trekker flere Copilot Credits.\n\nClaude-modellene fra Anthropic er foreløpig slått av, så Cowork bruker GPT-modeller. Claude slås på 09.12.26, når databehandlingen flyttes innenfor EUs datagrense.\n\nCowork kan også bruke plugins som kobler til andre tjenester hvis virksomheten har slått dem på.\n\n**Copilot Code**\n\nBeskriv en app, et dashbord eller et verktøy, så bygger Copilot det med kode. Du trenger ikke kunne kode selv. Copilot Code har en egen fane i **Microsoft Copilot**-appen. Den kan bruke dokumenter, e-post og møter fra jobben og viser resultatet mens det blir til.\n\nDu kan publisere appen i **Copilot Managed Runtime**, slik at andre i virksomheten kan bruke den. Utviklere kan koble Copilot Code til GitHub.\n\n**Autopilot**\n\nEn personlig agent i skyen som jobber i bakgrunnen, også når enheten din er slått av. Autopilot har egen identitet og egne tillatelser, og hver bruker kan ha én. Den lærer rollen, preferansene og prioriteringene dine og tar tak i det som kommer inn i e-post, kalender, møter, chat og dokumenter.\n\nGi den et mål, kildene den skal bruke, og grensene for hva den får gjøre. Før Autopilot sender, deler eller sletter noe, sjekker den handlingen mot det du ba om. Handlinger som ikke stemmer, venter på godkjenningen din. Spørsmål og oppdateringer får du i en egen chat i Teams, og virksomheten har et revisjonsspor over det Autopilot gjør.\n\n*NB: Copilot Code og Autopilot er forhåndsversjoner. Du får dem bare hvis administratoren har meldt deg inn i Frontier-programmet for tidlig tilgang. Programmet er noe annet enn «Frontier-programserien», som er Microsofts navn på E7. Autopilot er foreløpig bare tilgjengelig for utvalgte kunder i USA.*"
           },
           {
             "tittel": "Slik gjør E7 KI-bruken tryggere",
-            "innhold": "E7 gir organisasjonen verktøy som begrenser hva Copilot og agentene ser og gjør:\n\n◦ **Copilot Controls og Agent 365**: Administratorene følger med på agentene i sanntid, sikrer dem og setter rammer for agenter og brukere\n◦ **Etiketter følger med**: Nye filer fra Copilot arver følsomhetsetiketten fra kildene\n◦ **Mindre overdeling**: SharePoint Advanced Management finner nettsteder som er delt med for mange, og kan holde dem utenfor Copilot-svar til de er ryddet\n◦ **Hver agent har en identitet**: Agent 365 gir agenten egen identitet i Entra ID, en ansvarlig eier og bare tilgangen den trenger\n◦ **Samme regler som for deg**: Betinget tilgang, følsomhetsetiketter og DLP gjelder også for agentene\n◦ **Logg og varsling**: Purview logger samtaler med Copilot og agentene. Defender og Insider Risk Management varsler om mistenkelig oppførsel\n◦ **Trygg nettrafikk**: Entra Suite filtrerer nettrafikken til agentene og stopper ondsinnet trafikk\n\nOrganisasjonen kan sette en agent på pause, slå den av eller slette den.\n\n*NB: Copilot er ikke tryggere enn tilgangene i organisasjonen. Del en fil bare med dem som trenger den, og klassifiser den riktig.*"
+            "innhold": "E7 gir virksomheten verktøy som begrenser hva Copilot og agentene ser og gjør:\n\n◦ **Copilot Controls og Agent 365**: Administratorene følger med på agentene i sanntid, sikrer dem og setter rammer for agenter og brukere\n◦ **Etiketter følger med**: Nye filer fra Copilot arver følsomhetsetiketten fra kildene\n◦ **Mindre overdeling**: SharePoint Advanced Management finner nettsteder som er delt med for mange, og kan holde dem utenfor Copilot-svar til de er ryddet\n◦ **Hver agent har en identitet**: Agent 365 gir agenten egen identitet i Entra ID, en ansvarlig eier og bare tilgangen den trenger\n◦ **Samme regler som for deg**: Betinget tilgang, følsomhetsetiketter og DLP gjelder også for agentene\n◦ **Logg og varsling**: Purview logger samtaler med Copilot og agentene. Defender og Insider Risk Management varsler om mistenkelig oppførsel\n◦ **Trygg nettrafikk**: Entra Suite filtrerer nettrafikken til agentene og stopper ondsinnet trafikk\n\nOrganisasjonen kan sette en agent på pause, slå den av eller slette den.\n\n*NB: Copilot er ikke tryggere enn tilgangene i virksomheten. Del en fil bare med dem som trenger den, og klassifiser den riktig.*"
           },
           {
             "tittel": "Forutsetninger",
@@ -265,7 +265,7 @@
           },
           {
             "tittel": "Sjekk hvilken Copilot du har",
-            "innhold": "Merkelappen under navnet ditt nederst på startsiden i **Microsoft Copilot**-appen viser hva du har. Du ser den også i Word, Excel, PowerPoint og OneNote.\n\n◦ **Copilot Chat (grunnleggende)**: Chat med nettet og innholdet du gir Copilot. Ingen Copilot i Word, Excel, PowerPoint og OneNote\n◦ **M365 Copilot (grunnleggende)**: Det samme, og i tillegg standard tilgang til Copilot i appene\n◦ **M365 Copilot (Premium)**: Du har Microsoft Copilot-lisens\n\n*NB: Hvilken merkelapp du får med E5, avhenger av oppsettet i organisasjonen.*"
+            "innhold": "Merkelappen under navnet ditt nederst på startsiden i **Microsoft Copilot**-appen viser hva du har. Du ser den også i Word, Excel, PowerPoint og OneNote.\n\n◦ **Copilot Chat (grunnleggende)**: Chat med nettet og innholdet du gir Copilot. Ingen Copilot i Word, Excel, PowerPoint og OneNote\n◦ **M365 Copilot (grunnleggende)**: Det samme, og i tillegg standard tilgang til Copilot i appene\n◦ **M365 Copilot (Premium)**: Du har Microsoft Copilot-lisens\n\n*NB: Hvilken merkelapp du får med E5, avhenger av oppsettet i virksomheten.*"
           },
           {
             "tittel": "Slik åpner du Copilot Chat",
@@ -273,7 +273,7 @@
           },
           {
             "tittel": "Søk på nettet",
-            "innhold": "Copilot Chat søker på nettet og gir deg oppdaterte svar med kildehenvisninger. Bruk den til å:\n\n◦ Finne fakta, lover og regelverk\n◦ Få sammendrag av fagstoff\n◦ Undersøke tema du ikke kjenner fra før\n\nCopilot lager noen få søkeord fra prompten din og sender dem til Bing, uten opplysninger om hvem du er eller hvilken organisasjon du hører til. Bing behandler søkene etter egne vilkår, utenfor M365.\n\n**Hold sensitive personopplysninger og intern informasjon utenfor nettsøk.**\n\n*NB: Copilot svarer uten nettsøk hvis organisasjonen har slått det av.*"
+            "innhold": "Copilot Chat søker på nettet og gir deg oppdaterte svar med kildehenvisninger. Bruk den til å:\n\n◦ Finne fakta, lover og regelverk\n◦ Få sammendrag av fagstoff\n◦ Undersøke tema du ikke kjenner fra før\n\nCopilot lager noen få søkeord fra prompten din og sender dem til Bing, uten opplysninger om hvem du er eller hvilken virksomhet du hører til. Bing behandler søkene etter egne vilkår, utenfor M365.\n\n**Hold sensitive personopplysninger og intern informasjon utenfor nettsøk.**\n\n*NB: Copilot svarer uten nettsøk hvis virksomheten har slått det av.*"
           },
           {
             "tittel": "Gi Copilot innhold fra jobben",
@@ -301,7 +301,7 @@
           },
           {
             "tittel": "Agenter uten lisens",
-            "innhold": "Du kan bruke og lage agenter som bygger på instruksjoner og offentlige nettsteder, uten ekstra kostnad. Du finner dem i **Agent Store** og lager dem i **Agent Builder** i **Microsoft Copilot**-appen. Agentene kan også søke på nettet, lage bilder og kjøre kode.\n\nFor agenter med andre kilder gjelder dette:\n\n◦ **SharePoint, OneDrive og opplastede filer**: Organisasjonen betaler for bruken etter forbruk\n◦ **E-post, Teams-chatter og møter**: Krever Microsoft Copilot-lisens\n\n*NB: Agenter som betales etter forbruk, er slått av som standard. Hvilke agenter du kan lage og bruke, avhenger av hva organisasjonen har slått på.*"
+            "innhold": "Du kan bruke og lage agenter som bygger på instruksjoner og offentlige nettsteder, uten ekstra kostnad. Du finner dem i **Agent Store** og lager dem i **Agent Builder** i **Microsoft Copilot**-appen. Agentene kan også søke på nettet, lage bilder og kjøre kode.\n\nFor agenter med andre kilder gjelder dette:\n\n◦ **SharePoint, OneDrive og opplastede filer**: Virksomheten betaler for bruken etter forbruk\n◦ **E-post, Teams-chatter og møter**: Krever Microsoft Copilot-lisens\n\n*NB: Agenter som betales etter forbruk, er slått av som standard. Hvilke agenter du kan lage og bruke, avhenger av hva virksomheten har slått på.*"
           }
         ],
         "relaterte": [
@@ -368,7 +368,7 @@
         "steg": [
           {
             "tittel": "Opprett registeret",
-            "innhold": "Et risikoregister samler risikoene i en organisasjon eller et prosjekt, med sannsynlighet, konsekvens, eier og tiltak for hver. I Lists får du automatisk risikoscore og felles tilgang i Teams.\n\nÅpne **Lister** fra venstremenyen i Teams, eller søk den opp under **Apper**. Klikk **Ny liste** og velg **Tom liste**. Da bygger du strukturen selv, tilpasset organisasjonen."
+            "innhold": "Et risikoregister samler risikoene i en virksomhet eller et prosjekt, med sannsynlighet, konsekvens, eier og tiltak for hver. I Lists får du automatisk risikoscore og felles tilgang i Teams.\n\nÅpne **Lister** fra venstremenyen i Teams, eller søk den opp under **Apper**. Klikk **Ny liste** og velg **Tom liste**. Da bygger du strukturen selv, tilpasset virksomheten."
           },
           {
             "tittel": "Sett opp kolonnene",
@@ -565,7 +565,7 @@
         "steg": [
           {
             "tittel": "Hva er en følsomhetsetikett?",
-            "innhold": "En **følsomhetsetikett** er en merkelapp du setter på for eksempel dokumenter og e-post. Den forteller M365 hvor sensitivt innholdet er, og hvilke regler som gjelder for deling, nedlasting og kryptering.\n\nTypiske etiketter i en organisasjon:\n\n◦ **Åpent**: Kan deles fritt\n◦ **Internt**: Bare for ansatte\n◦ **Sensitivt**: Bare for utvalgte mottakere\n◦ **Ekstra sensitivt**: Kryptert, bare for navngitte personer\n\nOrganisasjonen bestemmer hvilke etiketter du kan velge mellom. Navnene kan være andre der du jobber."
+            "innhold": "En **følsomhetsetikett** er en merkelapp du setter på for eksempel dokumenter og e-post. Den forteller M365 hvor sensitivt innholdet er, og hvilke regler som gjelder for deling, nedlasting og kryptering.\n\nTypiske etiketter i en virksomhet:\n\n◦ **Åpent**: Kan deles fritt\n◦ **Internt**: Bare for ansatte\n◦ **Sensitivt**: Bare for utvalgte mottakere\n◦ **Ekstra sensitivt**: Kryptert, bare for navngitte personer\n\nOrganisasjonen bestemmer hvilke etiketter du kan velge mellom. Navnene kan være andre der du jobber."
           },
           {
             "tittel": "Klassifiser før du deler",
@@ -577,7 +577,7 @@
           },
           {
             "tittel": "DLP: Beskytte mot utilsiktet deling",
-            "innhold": "**DLP** (Data Loss Prevention) er regler som overvåker hva som deles fra OneDrive, Teams, SharePoint og e-post. Reglene bruker etiketter og innholdsmønstre (fødselsnummer, kredittkortnummer) for å oppdage sensitiv informasjon.\n\nDLP kan for eksempel:\n\n◦ Stoppe en e-post med fødselsnummer før den sendes til eksterne\n◦ Varsle deg når du prøver å dele en sensitiv fil med «hvem som helst»\n◦ Blokkere deling av ekstra sensitive dokumenter med personer utenfor organisasjonen\n\nReglene er satt opp sentralt, og du merker dem som varsler eller sperrer når noe ikke skal skje."
+            "innhold": "**DLP** (Data Loss Prevention) er regler som overvåker hva som deles fra OneDrive, Teams, SharePoint og e-post. Reglene bruker etiketter og innholdsmønstre (fødselsnummer, kredittkortnummer) for å oppdage sensitiv informasjon.\n\nDLP kan for eksempel:\n\n◦ Stoppe en e-post med fødselsnummer før den sendes til eksterne\n◦ Varsle deg når du prøver å dele en sensitiv fil med «hvem som helst»\n◦ Blokkere deling av ekstra sensitive dokumenter med personer utenfor virksomheten\n\nReglene er satt opp sentralt, og du merker dem som varsler eller sperrer når noe ikke skal skje."
           }
         ],
         "relaterte": [
@@ -616,7 +616,7 @@
           },
           {
             "tittel": "Bruk OneDrive til eget arbeid",
-            "innhold": "Klikk **OneDrive** i venstremenyen i Teams. Klikk **Vis flere apper** og fest OneDrive til menyen hvis du ikke ser den.\n\n*OneDrive er knyttet til deg som ansatt. Du mister tilgangen når du slutter. Organisasjonskritisk innhold hører hjemme på fellesområdet.*"
+            "innhold": "Klikk **OneDrive** i venstremenyen i Teams. Klikk **Vis flere apper** og fest OneDrive til menyen hvis du ikke ser den.\n\n*OneDrive er knyttet til deg som ansatt. Du mister tilgangen når du slutter. Virksomhetskritisk innhold hører hjemme på fellesområdet.*"
           },
           {
             "tittel": "Flytt filen til Teams og del lenken",
@@ -659,7 +659,7 @@
           },
           {
             "tittel": "Tre typer kolonner: Velg riktig nivå",
-            "innhold": "◦ **Bibliotekkolonne**: Gjelder ett bibliotek, for eksempel «Kontraktsverdi» i biblioteket Avtaler.\n◦ **Nettstedskolonne**: Gjelder flere bibliotek på samme nettsted, for eksempel «Avdeling» eller «Status».\n◦ **Administrerte metadata (Termlager)**: Gjelder hele organisasjonen, for eksempel «Prosessområde», «Land» eller «Produktnavn».\n\n*Tips: Velg et høyere nivå jo flere som skal bruke kolonnen.*"
+            "innhold": "◦ **Bibliotekkolonne**: Gjelder ett bibliotek, for eksempel «Kontraktsverdi» i biblioteket Avtaler.\n◦ **Nettstedskolonne**: Gjelder flere bibliotek på samme nettsted, for eksempel «Avdeling» eller «Status».\n◦ **Administrerte metadata (Termlager)**: Gjelder hele virksomheten, for eksempel «Prosessområde», «Land» eller «Produktnavn».\n\n*Tips: Velg et høyere nivå jo flere som skal bruke kolonnen.*"
           },
           {
             "tittel": "Start med tre kolonner",
@@ -667,11 +667,11 @@
           },
           {
             "tittel": "Slik legger du til en kolonne i et bibliotek",
-            "innhold": "1. Åpne biblioteket. Klikk **Legg til kolonne** (+) til høyre for siste kolonneoverskrift.\n2. Velg kolonnetype:\n  ◦ **Én linje med tekst**: Kort fri tekst\n  ◦ **Valg**: Forhåndsdefinerte alternativer (anbefalt for status og avdeling)\n  ◦ **Person eller gruppe**: En person eller gruppe i organisasjonen\n  ◦ **Dato og klokkeslett**: For frister og revisjonsdatoer\n  ◦ **Administrerte metadata**: Verdier fra Termlager\n3. Gi kolonnen et navn, fyll inn alternativene og velg om feltet skal være **obligatorisk**.\n4. Klikk **Lagre**.\n\nOpprett kolonnen som **nettstedskolonne** under **Nettstedsinnstillinger** → **Nettstedskolonner** hvis du vil bruke den i flere bibliotek."
+            "innhold": "1. Åpne biblioteket. Klikk **Legg til kolonne** (+) til høyre for siste kolonneoverskrift.\n2. Velg kolonnetype:\n  ◦ **Én linje med tekst**: Kort fri tekst\n  ◦ **Valg**: Forhåndsdefinerte alternativer (anbefalt for status og avdeling)\n  ◦ **Person eller gruppe**: En person eller gruppe i virksomheten\n  ◦ **Dato og klokkeslett**: For frister og revisjonsdatoer\n  ◦ **Administrerte metadata**: Verdier fra Termlager\n3. Gi kolonnen et navn, fyll inn alternativene og velg om feltet skal være **obligatorisk**.\n4. Klikk **Lagre**.\n\nOpprett kolonnen som **nettstedskolonne** under **Nettstedsinnstillinger** → **Nettstedskolonner** hvis du vil bruke den i flere bibliotek."
           },
           {
-            "tittel": "Termlager: For hele organisasjonen",
-            "innhold": "Termlager styres av SharePoint- og termlageradministratorer. Her lager de organisasjonens termsett, for eksempel «Avdelinger», «Land» og «Prosessområder», som alle nettsteder kan bruke.\n\n**Slik finner du Termlager:**\n\n1. Gå til **SharePoint administrasjonssenter** → **Innholdstjenester** → **Termlager**.\n2. Lag en **gruppe** og et **termsett** i den, for eksempel «Avdelinger», og legg inn **termer** som HR, IT og Økonomi.\n\nDa kan en kolonne av typen **Administrerte metadata** i et hvilket som helst bibliotek hente verdier derfra."
+            "tittel": "Termlager: For hele virksomheten",
+            "innhold": "Termlager styres av SharePoint- og termlageradministratorer. Her lager de virksomhetens termsett, for eksempel «Avdelinger», «Land» og «Prosessområder», som alle nettsteder kan bruke.\n\n**Slik finner du Termlager:**\n\n1. Gå til **SharePoint administrasjonssenter** → **Innholdstjenester** → **Termlager**.\n2. Lag en **gruppe** og et **termsett** i den, for eksempel «Avdelinger», og legg inn **termer** som HR, IT og Økonomi.\n\nDa kan en kolonne av typen **Administrerte metadata** i et hvilket som helst bibliotek hente verdier derfra."
           },
           {
             "tittel": "Bruk mapper og metadata sammen",
@@ -715,7 +715,7 @@
         "steg": [
           {
             "tittel": "Åpne biblioteket i SharePoint",
-            "innhold": "Fanen **Delt** i kanalen viser kanalens mappe i teamets dokumentbibliotek. Tjenestene bruker du i biblioteket i SharePoint. Klikk **Delt** → **Flere alternativer** (…) → **Åpne i SharePoint**.\n\n*NB: Tjenestene følger ikke med E5. Organisasjonen betaler per bruk gjennom et Azure-abonnement, og du ser bare valgene hvis IT-avdelingen har slått dem på. Autofyll følger også med Microsoft Copilot-lisensen gjennom Copilot i SharePoint, men den versjonen leser foreløpig bare filer på engelsk.*"
+            "innhold": "Fanen **Delt** i kanalen viser kanalens mappe i teamets dokumentbibliotek. Tjenestene bruker du i biblioteket i SharePoint. Klikk **Delt** → **Flere alternativer** (…) → **Åpne i SharePoint**.\n\n*NB: Tjenestene følger ikke med E5. Virksomheten betaler per bruk gjennom et Azure-abonnement, og du ser bare valgene hvis IT-avdelingen har slått dem på. Autofyll følger også med Microsoft Copilot-lisensen gjennom Copilot i SharePoint, men den versjonen leser foreløpig bare filer på engelsk.*"
           },
           {
             "tittel": "Hva tjenestene gjør",
@@ -739,7 +739,7 @@
           },
           {
             "tittel": "Modeller og OCR: Når behovet er større",
-            "innhold": "◦ **Forhåndsbygde modeller**: Kjenner igjen kontrakter, fakturaer og kvitteringer og trekker ut felt som beløp, dato og parter.\n◦ **Egne modeller**: Trenes på minst fem eksempler på organisasjonens egne dokumenttyper. Lag dem i biblioteket, eller i et **innholdssenter** når flere bibliotek skal bruke dem.\n◦ **OCR**: Er slått på for alle områder når organisasjonen har satt opp betaling per bruk. IT kan begrense det til utvalgte områder. Tekst i bilder og skannede PDF-er du laster opp etter at OCR er slått på, blir søkbar uten at du gjør noe.\n\nVelg **Klassifiser og trekk ut** i biblioteket for å se hvilke modeller som er i bruk, og for å kjøre dem på filer som allerede ligger der.\n\n*Tips: Start med autofyll. En modell lønner seg først når samme dokumenttype kommer i store mengder.*"
+            "innhold": "◦ **Forhåndsbygde modeller**: Kjenner igjen kontrakter, fakturaer og kvitteringer og trekker ut felt som beløp, dato og parter.\n◦ **Egne modeller**: Trenes på minst fem eksempler på virksomhetens egne dokumenttyper. Lag dem i biblioteket, eller i et **innholdssenter** når flere bibliotek skal bruke dem.\n◦ **OCR**: Er slått på for alle områder når virksomheten har satt opp betaling per bruk. IT kan begrense det til utvalgte områder. Tekst i bilder og skannede PDF-er du laster opp etter at OCR er slått på, blir søkbar uten at du gjør noe.\n\nVelg **Klassifiser og trekk ut** i biblioteket for å se hvilke modeller som er i bruk, og for å kjøre dem på filer som allerede ligger der.\n\n*Tips: Start med autofyll. En modell lønner seg først når samme dokumenttype kommer i store mengder.*"
           }
         ],
         "relaterte": [
@@ -825,15 +825,15 @@
           },
           {
             "tittel": "Tilleggskontroller for sensitive filer",
-            "innhold": "Klikk **Koblingsinnstillinger** i delingsdialogen for flere kontroller:\n\n◦ **Kan ikke laste ned**: Mottakeren kan lese, men ikke laste ned. Det gir færre kopier på avveie, men hindrer ikke skjermbilder.\n◦ **Angi utløpsdato**: Tilgangen stopper automatisk på datoen du velger, for eksempel etter et eksternt samarbeid. Fins bare for koblinger av typen **Alle**.\n◦ **Velg hvem koblingen gjelder for**: Velg **Personer du velger** hvis bare navngitte mottakere skal ha tilgang. Da virker ikke lenken for andre om den blir videresendt. En kobling for personer i organisasjonen virker for alle ansatte som får den."
+            "innhold": "Klikk **Koblingsinnstillinger** i delingsdialogen for flere kontroller:\n\n◦ **Kan ikke laste ned**: Mottakeren kan lese, men ikke laste ned. Det gir færre kopier på avveie, men hindrer ikke skjermbilder.\n◦ **Angi utløpsdato**: Tilgangen stopper automatisk på datoen du velger, for eksempel etter et eksternt samarbeid. Fins bare for koblinger av typen **Alle**.\n◦ **Velg hvem koblingen gjelder for**: Velg **Personer du velger** hvis bare navngitte mottakere skal ha tilgang. Da virker ikke lenken for andre om den blir videresendt. En kobling for personer i virksomheten virker for alle ansatte som får den."
           },
           {
             "tittel": "Den farligste delingstypen: «Alle»",
-            "innhold": "Når du deler en fil, kan du velge **Alle**. Da virker lenken for alle som får den, også dem den blir videresendt til.\n\n**Unngå dette internt.** Du mister oversikt over hvem som har tilgang, og lenken kan spre seg uten kontroll.\n\nVelg i stedet:\n\n◦ **Personer i organisasjonen med koblingen**: Alle innloggede brukere i organisasjonen\n◦ **Personer du velger**: Navngitte mottakere\n◦ **Personer med eksisterende tilgang**: Bare de som allerede er med i teamet eller kanalen\n\n*Resultatet: Du vet hvem som ser hva og kan trekke tilbake tilgangen når noe endrer seg.*"
+            "innhold": "Når du deler en fil, kan du velge **Alle**. Da virker lenken for alle som får den, også dem den blir videresendt til.\n\n**Unngå dette internt.** Du mister oversikt over hvem som har tilgang, og lenken kan spre seg uten kontroll.\n\nVelg i stedet:\n\n◦ **Personer i organisasjonen med koblingen**: Alle innloggede brukere i virksomheten\n◦ **Personer du velger**: Navngitte mottakere\n◦ **Personer med eksisterende tilgang**: Bare de som allerede er med i teamet eller kanalen\n\n*Resultatet: Du vet hvem som ser hva og kan trekke tilbake tilgangen når noe endrer seg.*"
           },
           {
             "tittel": "Del fra riktig sted",
-            "innhold": "Hvor filen ligger, betyr mer enn hvilken rettighet du velger:\n\n◦ **Flere skal bruke filen jevnlig** → Teams-kanal\n◦ **Engangsbehov eller midlertidige innspill** → OneDrive, delt med navngitte personer\n◦ **Hele organisasjonen skal ha innsyn** → SharePoint-side eller hub\n\nFlytt filen til riktig sted før du deler den. Da hører tilgangen til arbeidet, ikke til deg som person."
+            "innhold": "Hvor filen ligger, betyr mer enn hvilken rettighet du velger:\n\n◦ **Flere skal bruke filen jevnlig** → Teams-kanal\n◦ **Engangsbehov eller midlertidige innspill** → OneDrive, delt med navngitte personer\n◦ **Hele virksomheten skal ha innsyn** → SharePoint-side eller hub\n\nFlytt filen til riktig sted før du deler den. Da hører tilgangen til arbeidet, ikke til deg som person."
           }
         ],
         "relaterte": [
@@ -895,7 +895,7 @@
           },
           {
             "tittel": "Finn appene i venstremenyen",
-            "innhold": "Fra venstremenyen i Teams når du resten av M365. Vanlige standardknapper er **Aktivitet**, **Chat**, **Kalender** og **Anrop**. Chatter og kanaler ligger som standard samlet under **Chat**.\n\nNyttige apper å feste i tillegg:\n\n◦ **Engage**: Internt «sosialt nettverk» for organisasjonen\n◦ **Planner**: Tavler og oppgaver\n◦ **Lister**: Strukturerte lister og oversikter\n◦ **Loop**: Komponenter og sider som flere redigerer samtidig\n◦ **Copilot**: KI-assistenten\n\nKlikk **Vis flere apper** i venstremenyen for å finne en app som mangler. Høyreklikk appen og velg **Fest** for å beholde den i menyen."
+            "innhold": "Fra venstremenyen i Teams når du resten av M365. Vanlige standardknapper er **Aktivitet**, **Chat**, **Kalender** og **Anrop**. Chatter og kanaler ligger som standard samlet under **Chat**.\n\nNyttige apper å feste i tillegg:\n\n◦ **Engage**: Internt «sosialt nettverk» for virksomheten\n◦ **Planner**: Tavler og oppgaver\n◦ **Lister**: Strukturerte lister og oversikter\n◦ **Loop**: Komponenter og sider som flere redigerer samtidig\n◦ **Copilot**: KI-assistenten\n\nKlikk **Vis flere apper** i venstremenyen for å finne en app som mangler. Høyreklikk appen og velg **Fest** for å beholde den i menyen."
           },
           {
             "tittel": "Bruk faner i kanalene",
@@ -939,7 +939,7 @@
           },
           {
             "tittel": "Roller i team",
-            "innhold": "Rollen bestemmer hva du kan gjøre i et team:\n\n◦ **Eier**: Administrerer medlemmer, kanaler og innstillinger. Et team bør ha minst to eiere, i tilfelle én er borte.\n◦ **Medlem**: Publiserer, oppretter, redigerer og sletter innhold, også filer andre har lastet opp. Kan legge til medlemmer i offentlige team.\n◦ **Gjest**: Ekstern bruker med begrensede rettigheter. Organisasjonen bestemmer om gjestetilgang er tillatt.\n\n*Tips: Gi rollen «Eier» til få personer, fordi eiere kan slette innhold og endre tilganger.*"
+            "innhold": "Rollen bestemmer hva du kan gjøre i et team:\n\n◦ **Eier**: Administrerer medlemmer, kanaler og innstillinger. Et team bør ha minst to eiere, i tilfelle én er borte.\n◦ **Medlem**: Publiserer, oppretter, redigerer og sletter innhold, også filer andre har lastet opp. Kan legge til medlemmer i offentlige team.\n◦ **Gjest**: Ekstern bruker med begrensede rettigheter. Virksomheten bestemmer om gjestetilgang er tillatt.\n\n*Tips: Gi rollen «Eier» til få personer, fordi eiere kan slette innhold og endre tilganger.*"
           },
           {
             "tittel": "Slik ser du hvem som har tilgang akkurat nå",
@@ -1056,11 +1056,11 @@
           },
           {
             "tittel": "Opprett teamet riktig fra start",
-            "innhold": "Tre valg ved oppretting former teamet:\n\n◦ **Navn**: Følg organisasjonens navnestandard. IT kan ha bestemt faste prefikser, for eksempel «Avd-» eller «Prosjekt-».\n◦ **Type**: **Privat** er riktig for de fleste avdelinger. **Offentlig** gjør teamet finnbart for alle ansatte. **Org-bred** inkluderer automatisk hele organisasjonen, opptil 10 000 brukere. En organisasjon kan ha høyst fem slike team, og som standard er det bare en global administrator som kan opprette dem.\n◦ **Følsomhetsetikett**: Velg ut fra hvor sensitivt innholdet er. SharePoint-nettstedet arver etiketten, som styrer delingsinnstillingene. Teameieren kan endre etiketten og typen senere."
+            "innhold": "Tre valg ved oppretting former teamet:\n\n◦ **Navn**: Følg virksomhetens navnestandard. IT kan ha bestemt faste prefikser, for eksempel «Avd-» eller «Prosjekt-».\n◦ **Type**: **Privat** er riktig for de fleste avdelinger. **Offentlig** gjør teamet finnbart for alle ansatte. **Org-bred** inkluderer automatisk hele virksomheten, opptil 10 000 brukere. En virksomhet kan ha høyst fem slike team, og som standard er det bare en global administrator som kan opprette dem.\n◦ **Følsomhetsetikett**: Velg ut fra hvor sensitivt innholdet er. SharePoint-nettstedet arver etiketten, som styrer delingsinnstillingene. Teameieren kan endre etiketten og typen senere."
           },
           {
             "tittel": "Bygg kanalstrukturen",
-            "innhold": "Strukturen du setter, er utgangspunktet for kanaleierne.\n\n◦ **Standardkanal**: Synlig for alle medlemmer av teamet, for felles arbeid\n◦ **Privat kanal**: Bare for de inviterte. Får eget SharePoint-nettsted og arver teamets etikett.\n◦ **Delt kanal**: Åpen for deltakere fra andre team eller organisasjoner. Får eget SharePoint-nettsted.\n\nStart med så få kanaler som nødvendig. Du kan alltid legge til flere, og tomme kanaler er bare støy.\n\n*Se «Kanaleier: Oppsett, innhold og avslutning» for oppsettet av hver kanal.*"
+            "innhold": "Strukturen du setter, er utgangspunktet for kanaleierne.\n\n◦ **Standardkanal**: Synlig for alle medlemmer av teamet, for felles arbeid\n◦ **Privat kanal**: Bare for de inviterte. Får eget SharePoint-nettsted og arver teamets etikett.\n◦ **Delt kanal**: Åpen for deltakere fra andre team eller virksomheter. Får eget SharePoint-nettsted.\n\nStart med så få kanaler som nødvendig. Du kan alltid legge til flere, og tomme kanaler er bare støy.\n\n*Se «Kanaleier: Oppsett, innhold og avslutning» for oppsettet av hver kanal.*"
           },
           {
             "tittel": "Administrer medlemmer og roller",
@@ -1149,7 +1149,7 @@
           },
           {
             "tittel": "Høyst 2–3 nivåer per kanal",
-            "innhold": "Dype mappestrukturer er en arv fra filservertida.\n\n**Hold deg til 2–3 nivåer:** Kanal → Mappe (nivå 1) → Undermappe (nivå 2, sjelden nødvendig). Bruk metadata for å gjøre innholdet finnbart for kolleger og søkbart for Copilot.\n\n*Behov for flere nivåer betyr ofte at innholdet hører hjemme i en annen kanal, eller at metadata kan løse det. Organisasjonen bør bli enig om metadataene når den tar i bruk M365.*"
+            "innhold": "Dype mappestrukturer er en arv fra filservertida.\n\n**Hold deg til 2–3 nivåer:** Kanal → Mappe (nivå 1) → Undermappe (nivå 2, sjelden nødvendig). Bruk metadata for å gjøre innholdet finnbart for kolleger og søkbart for Copilot.\n\n*Behov for flere nivåer betyr ofte at innholdet hører hjemme i en annen kanal, eller at metadata kan løse det. Virksomheten bør bli enig om metadataene når den tar i bruk M365.*"
           },
           {
             "tittel": "Unngå mapper for år, personer og versjoner",
@@ -1228,7 +1228,7 @@
           },
           {
             "tittel": "Engage rett i Teams",
-            "innhold": "**Engage** er bygd inn i Teams, så du kan følge med på og skrive i organisasjonens sosiale nettverk uten å bytte app.\n\nÅpne **Chat**, rull ned i listen til venstre og velg **Fellesskap**. Der finner du fellesskapene dine og skriver nye innlegg."
+            "innhold": "**Engage** er bygd inn i Teams, så du kan følge med på og skrive i virksomhetens sosiale nettverk uten å bytte app.\n\nÅpne **Chat**, rull ned i listen til venstre og velg **Fellesskap**. Der finner du fellesskapene dine og skriver nye innlegg."
           },
           {
             "tittel": "Innstillinger: Søk og appnavn",
@@ -1259,7 +1259,7 @@
       {
         "id": "opplaering-sharepoint-viva-learning",
         "tittel": "Lag opplæring med SharePoint og Viva Learning",
-        "ingress": "Bruk SharePoint som innholdskilde for Viva Learning, så ansatte finner organisasjonens egne kurs, rutiner og videoer direkte i Teams.",
+        "ingress": "Bruk SharePoint som innholdskilde for Viva Learning, så ansatte finner virksomhetens egne kurs, rutiner og videoer direkte i Teams.",
         "kategori": "viva-learning",
         "tags": [
           "viva learning",
@@ -1272,7 +1272,7 @@
         "steg": [
           {
             "tittel": "Hva de ansatte får",
-            "innhold": "Viva Learning er læringsflaten i Teams. Når dere kobler den til **SharePoint**, blir organisasjonens egne dokumenter, videoer og lenker tilgjengelige der de ansatte allerede jobber.\n\nDere trenger ingen egen portal eller egne brukerkontoer. Innholdet ligger i SharePoint, M365-grupper styrer tilgangen, og metadata avgjør hva ansatte finner i søk."
+            "innhold": "Viva Learning er læringsflaten i Teams. Når dere kobler den til **SharePoint**, blir virksomhetens egne dokumenter, videoer og lenker tilgjengelige der de ansatte allerede jobber.\n\nDere trenger ingen egen portal eller egne brukerkontoer. Innholdet ligger i SharePoint, M365-grupper styrer tilgangen, og metadata avgjør hva ansatte finner i søk."
           },
           {
             "tittel": "Slik henger det sammen",
@@ -1286,11 +1286,11 @@
           },
           {
             "tittel": "Forutsetninger",
-            "innhold": "For å sette opp SharePoint som innholdskilde trenger dere:\n\n◦ En **kunnskapsadministrator** (knowledge admin), Microsoft Entra-rollen som administrerer organisasjonens læringskilder\n◦ **Eier av nettstedet**: Den som kobler til SharePoint som kilde, må være kunnskapsadministrator eller **global administrator** og eie nettstedet. Et nytt nettsted må være minst én time gammelt\n◦ Et **SharePoint-nettsted** der den sentrale listen kan opprettes (kommunikasjonsnettsted anbefales)\n◦ **M365-grupper** eller **sikkerhetsgrupper** for tilgangsstyring (rettigheter for enkeltbrukere virker ikke)\n\nViva Learning med grunnfunksjoner følger med E5: Søk og deling av eget innhold fra SharePoint, hele Microsoft Learn-biblioteket og et utvalg LinkedIn Learning-kurs. Appen brukes i Teams. Tillegget er Teams Enterprise-lisensen, som selges separat fra E5. For mer enn 1 000 filer eller premiumfunksjoner kreves Viva Suite eller egen Viva Learning-lisens."
+            "innhold": "For å sette opp SharePoint som innholdskilde trenger dere:\n\n◦ En **kunnskapsadministrator** (knowledge admin), Microsoft Entra-rollen som administrerer virksomhetens læringskilder\n◦ **Eier av nettstedet**: Den som kobler til SharePoint som kilde, må være kunnskapsadministrator eller **global administrator** og eie nettstedet. Et nytt nettsted må være minst én time gammelt\n◦ Et **SharePoint-nettsted** der den sentrale listen kan opprettes (kommunikasjonsnettsted anbefales)\n◦ **M365-grupper** eller **sikkerhetsgrupper** for tilgangsstyring (rettigheter for enkeltbrukere virker ikke)\n\nViva Learning med grunnfunksjoner følger med E5: Søk og deling av eget innhold fra SharePoint, hele Microsoft Learn-biblioteket og et utvalg LinkedIn Learning-kurs. Appen brukes i Teams. Tillegget er Teams Enterprise-lisensen, som selges separat fra E5. For mer enn 1 000 filer eller premiumfunksjoner kreves Viva Suite eller egen Viva Learning-lisens."
           },
           {
             "tittel": "Sett opp SharePoint som kilde",
-            "innhold": "Kunnskapsadministratoren gjør oppsettet i Viva Learning:\n\n1. Åpne **Viva Learning** i Teams (eller i nettleseren).\n2. Gå til **Admin** → **Manage Providers**.\n3. Velg **Add Provider** → **SharePoint** → **Next**.\n4. Lim inn URL-en til SharePoint-nettstedet der den sentrale listen skal ligge.\n5. Endre visningsnavnet hvis du vil. Standard er organisasjonens navn.\n\nEtter litt oppretter Viva Learning en SharePoint-liste kalt **Learning App Content Repository** på nettstedet. Der registrerer dere hvilke mapper som har læringsinnhold.\n\n*NB: Microsoft oppgir ulike svar på om **Admin**-fanen krever Viva Learning- eller Viva Suite-lisens for kunnskapsadministratoren. Sjekk dette før dere setter opp kilden.*"
+            "innhold": "Kunnskapsadministratoren gjør oppsettet i Viva Learning:\n\n1. Åpne **Viva Learning** i Teams (eller i nettleseren).\n2. Gå til **Admin** → **Manage Providers**.\n3. Velg **Add Provider** → **SharePoint** → **Next**.\n4. Lim inn URL-en til SharePoint-nettstedet der den sentrale listen skal ligge.\n5. Endre visningsnavnet hvis du vil. Standard er virksomhetens navn.\n\nEtter litt oppretter Viva Learning en SharePoint-liste kalt **Learning App Content Repository** på nettstedet. Der registrerer dere hvilke mapper som har læringsinnhold.\n\n*NB: Microsoft oppgir ulike svar på om **Admin**-fanen krever Viva Learning- eller Viva Suite-lisens for kunnskapsadministratoren. Sjekk dette før dere setter opp kilden.*"
           },
           {
             "tittel": "Lag en mappe med opplæringsinnhold",

@@ -27,17 +27,17 @@
         {
           "navn": "Copilot Chat",
           "status": { "e5": "inkludert", "e7": "inkludert" },
-          "beskrivelse": "KI-chat som følger med lisensen, med Enterprise Data Protection: Microsoft behandler prompter og svar etter de samme vilkårene som e-post og filer. Du kan søke på nettet, laste opp filer, få utkast og oppsummeringer og bruke Copilot-sider og notatblokker. Copilot Chat henter ikke selv innhold fra organisasjonens dokumenter, e-post og møter. Det krever Microsoft Copilot-lisens. I Outlook kan Copilot Chat likevel bruke e-posten, kalenderen og møtene dine. Agenter som bygger på instruksjoner og offentlige nettsteder, følger med. Agenter som bruker data fra jobben, betales etter bruk. Noen funksjoner har bruksgrenser, for eksempel bildegenerering."
+          "beskrivelse": "KI-chat som følger med lisensen, med Enterprise Data Protection: Microsoft behandler prompter og svar etter de samme vilkårene som e-post og filer. Du kan søke på nettet, laste opp filer, få utkast og oppsummeringer og bruke Copilot-sider og notatblokker. Copilot Chat henter ikke selv innhold fra virksomhetens dokumenter, e-post og møter. Det krever Microsoft Copilot-lisens. I Outlook kan Copilot Chat likevel bruke e-posten, kalenderen og møtene dine. Agenter som bygger på instruksjoner og offentlige nettsteder, følger med. Agenter som bruker data fra jobben, betales etter bruk. Noen funksjoner har bruksgrenser, for eksempel bildegenerering."
         },
         {
           "navn": "Copilot Chat Analytics",
           "status": { "e5": "inkludert", "e7": "inkludert" },
-          "beskrivelse": "Viser hvordan organisasjonen bruker Copilot Chat: Hvor mange som har tatt den i bruk, hvordan de bruker den, og hvordan bruken endrer seg over tid."
+          "beskrivelse": "Viser hvordan virksomheten bruker Copilot Chat: Hvor mange som har tatt den i bruk, hvordan de bruker den, og hvordan bruken endrer seg over tid."
         },
         {
           "navn": "Microsoft Copilot",
           "status": { "e5": "tillegg", "e7": "inkludert" },
-          "beskrivelse": "Gir full tilgang til Copilot i Word, Excel, PowerPoint, Outlook og Teams-møter, og forespørslene prioriteres når mange bruker Copilot samtidig. Copilot skriver utkast, oppsummerer og lager møtenotater og handlingspunkter automatisk. Med Work IQ finner Copilot svar i e-post, filer, møter og chatter du har tilgang til, og agentene kan bruke e-post, Teams-samtaler og møter som kilder. Uten lisensen kan brukere ha standard tilgang til Copilot i Word, Excel, PowerPoint og OneNote. Cowork, Copilot Code og Autopilot krever lisensen, og organisasjonen betaler i tillegg for bruken med Copilot Credits. Følger med E7. For E5 er det en egen lisens per bruker."
+          "beskrivelse": "Gir full tilgang til Copilot i Word, Excel, PowerPoint, Outlook og Teams-møter, og forespørslene prioriteres når mange bruker Copilot samtidig. Copilot skriver utkast, oppsummerer og lager møtenotater og handlingspunkter automatisk. Med Work IQ finner Copilot svar i e-post, filer, møter og chatter du har tilgang til, og agentene kan bruke e-post, Teams-samtaler og møter som kilder. Uten lisensen kan brukere ha standard tilgang til Copilot i Word, Excel, PowerPoint og OneNote. Cowork, Copilot Code og Autopilot krever lisensen, og virksomheten betaler i tillegg for bruken med Copilot Credits. Følger med E7. For E5 er det en egen lisens per bruker."
         },
         {
           "navn": "Microsoft Security Copilot",
@@ -54,12 +54,12 @@
         {
           "navn": "Agent Identity",
           "status": { "e5": "inkludert", "e7": "inkludert" },
-          "beskrivelse": "Gir hver KI-agent en egen identitet i Entra ID (Agent ID). Da kan organisasjonen gi agenten tilganger, bruke regler på den og spore hva den gjør, som for en bruker."
+          "beskrivelse": "Gir hver KI-agent en egen identitet i Entra ID (Agent ID). Da kan virksomheten gi agenten tilganger, bruke regler på den og spore hva den gjør, som for en bruker."
         },
         {
           "navn": "Agent Registry",
           "status": { "e5": "inkludert", "e7": "inkludert" },
-          "beskrivelse": "Ett register over alle KI-agentene i organisasjonen, også agenter fra andre leverandører. Agentoversiktene i Defender og Purview bygger på registeret."
+          "beskrivelse": "Ett register over alle KI-agentene i virksomheten, også agenter fra andre leverandører. Agentoversiktene i Defender og Purview bygger på registeret."
         },
         {
           "navn": "Basic agent usage insights",
@@ -79,7 +79,7 @@
         {
           "navn": "Registry sync",
           "status": { "e5": "tillegg", "e7": "inkludert" },
-          "beskrivelse": "Henter agenter fra andre plattformer, som Amazon Bedrock og Google Vertex AI, inn i agentregisteret. Da ser organisasjonen alle agentene på ett sted. Funksjonen er i offentlig forhåndsversjon. Følger med E7. Eget tillegg for E5 via Agent 365-lisens."
+          "beskrivelse": "Henter agenter fra andre plattformer, som Amazon Bedrock og Google Vertex AI, inn i agentregisteret. Da ser virksomheten alle agentene på ett sted. Funksjonen er i offentlig forhåndsversjon. Følger med E7. Eget tillegg for E5 via Agent 365-lisens."
         },
         {
           "navn": "Graph API for agenter",
@@ -121,12 +121,12 @@
         {
           "navn": "Policy templates for agents",
           "status": { "e5": "tillegg", "e7": "inkludert" },
-          "beskrivelse": "Ferdige regelsett som organisasjonen bruker på hver ny agent, så alle agentene styres likt. Følger med E7. Eget tillegg for E5 via Agent 365-lisens."
+          "beskrivelse": "Ferdige regelsett som virksomheten bruker på hver ny agent, så alle agentene styres likt. Følger med E7. Eget tillegg for E5 via Agent 365-lisens."
         },
         {
           "navn": "Audit logs and eDiscovery for agent activity",
           "status": { "e5": "inkludert", "e7": "inkludert" },
-          "beskrivelse": "Purview logger hva agentene gjør, og organisasjonen kan søke i samtalene med dem i eDiscovery. Søket følger med. Eksport og bevaring av det søket finner, betales etter bruk."
+          "beskrivelse": "Purview logger hva agentene gjør, og virksomheten kan søke i samtalene med dem i eDiscovery. Søket følger med. Eksport og bevaring av det søket finner, betales etter bruk."
         },
         {
           "navn": "Data Lifecycle Management for agent data and interactions",
@@ -178,7 +178,7 @@
         {
           "navn": "Device compliance for agent conditional access",
           "status": { "e5": "tillegg", "e7": "inkludert" },
-          "beskrivelse": "En agent får bare tilgang hvis enheten den kjører på, oppfyller kravene til organisasjonen. Følger med E7. Eget tillegg for E5 via Agent 365-lisens."
+          "beskrivelse": "En agent får bare tilgang hvis enheten den kjører på, oppfyller kravene til virksomheten. Følger med E7. Eget tillegg for E5 via Agent 365-lisens."
         },
         {
           "navn": "Policy controlled environment for agents runtime",
@@ -193,12 +193,12 @@
         {
           "navn": "Blokker usanksjonerte lokale endepunkt-agenter",
           "status": { "e5": "inkludert", "e7": "inkludert" },
-          "beskrivelse": "Hindrer at agenter organisasjonen ikke har godkjent, blir installert eller kjører på enhetene. Organisasjoner som bruker Defender for Endpoint og Intune, styrer dette i Agent 365 i Microsoft 365-administrasjonssenteret eller i Defender og Intune."
+          "beskrivelse": "Hindrer at agenter virksomheten ikke har godkjent, blir installert eller kjører på enhetene. Virksomheter som bruker Defender for Endpoint og Intune, styrer dette i Agent 365 i Microsoft 365-administrasjonssenteret eller i Defender og Intune."
         },
         {
           "navn": "Oppdagelse av KI på endepunkter",
           "status": { "e5": "inkludert", "e7": "inkludert" },
-          "beskrivelse": "Defender oppdager når KI-tjenester brukes på enhetene, også tjenester organisasjonen ikke har godkjent. Organisasjoner som bruker Defender for Endpoint og Intune, styrer dette i Agent 365 i Microsoft 365-administrasjonssenteret eller i Defender og Intune."
+          "beskrivelse": "Defender oppdager når KI-tjenester brukes på enhetene, også tjenester virksomheten ikke har godkjent. Virksomheter som bruker Defender for Endpoint og Intune, styrer dette i Agent 365 i Microsoft 365-administrasjonssenteret eller i Defender og Intune."
         },
         {
           "navn": "Agent Security Posture Management",
@@ -327,7 +327,7 @@
         {
           "navn": "Inaktive postbokser",
           "status": { "e5": "inkludert", "e7": "inkludert" },
-          "beskrivelse": "Innholdet i postboksen blir bevart etter at brukeren er fjernet, så organisasjonen kan slå opp i det og oppfylle krav til oppbevaring."
+          "beskrivelse": "Innholdet i postboksen blir bevart etter at brukeren er fjernet, så virksomheten kan slå opp i det og oppfylle krav til oppbevaring."
         },
         {
           "navn": "Microsoft Shifts",
@@ -364,7 +364,7 @@
         {
           "navn": "Town hall",
           "status": { "e5": "inkludert", "e7": "inkludert" },
-          "beskrivelse": "Store arrangementer for hele organisasjonen, med opptil 3 000 deltakere som standard. Et større publikum krever tillegget Attendee Packs. Premiumfunksjonene krever Teams Premium."
+          "beskrivelse": "Store arrangementer for hele virksomheten, med opptil 3 000 deltakere som standard. Et større publikum krever tillegget Attendee Packs. Premiumfunksjonene krever Teams Premium."
         },
         {
           "navn": "Webinarer",
@@ -446,7 +446,7 @@
         {
           "navn": "SharePoint Plan 2 (1 TB+ lagring)",
           "status": { "e5": "inkludert", "e7": "inkludert" },
-          "beskrivelse": "Organisasjonen får 1 TB lagring og 10 GB ekstra per lisens, med avansert søk, sider og nettstedssamlinger. Hver bruker får minst 1 TB i OneDrive, opptil 5 TB avhengig av standardkvoten i organisasjonen."
+          "beskrivelse": "Virksomheten får 1 TB lagring og 10 GB ekstra per lisens, med avansert søk, sider og nettstedssamlinger. Hver bruker får minst 1 TB i OneDrive, opptil 5 TB avhengig av standardkvoten i virksomheten."
         },
         {
           "navn": "SharePoint Advanced Management",
@@ -456,7 +456,7 @@
         {
           "navn": "Microsoft 365 Extra File Storage",
           "status": { "e5": "tillegg", "e7": "tillegg" },
-          "beskrivelse": "Mer SharePoint-lagring for organisasjonen, kjøpt per GB."
+          "beskrivelse": "Mer SharePoint-lagring for virksomheten, kjøpt per GB."
         },
         {
           "navn": "Advanced eDiscovery Storage",
@@ -466,12 +466,12 @@
         {
           "navn": "Cross-tenant user data migration",
           "status": { "e5": "tillegg", "e7": "tillegg" },
-          "beskrivelse": "Flytter postbokser og OneDrive-innhold mellom to Microsoft 365-tenanter, for eksempel når organisasjoner slås sammen."
+          "beskrivelse": "Flytter postbokser og OneDrive-innhold mellom to Microsoft 365-tenanter, for eksempel når virksomheter slås sammen."
         },
         {
           "navn": "Advanced Data Residency",
           "status": { "e5": "tillegg", "e7": "tillegg" },
-          "beskrivelse": "Microsoft forplikter seg til å lagre kjernedataene til organisasjonen i Microsoft 365 i ett bestemt land, for eksempel Norge."
+          "beskrivelse": "Microsoft forplikter seg til å lagre kjernedataene til virksomheten i Microsoft 365 i ett bestemt land, for eksempel Norge."
         }
       ]
     },
@@ -532,7 +532,7 @@
         {
           "navn": "Adoption Score",
           "status": { "e5": "inkludert", "e7": "inkludert" },
-          "beskrivelse": "Måler hvor godt organisasjonen bruker M365, og foreslår konkrete forbedringer."
+          "beskrivelse": "Måler hvor godt virksomheten bruker M365, og foreslår konkrete forbedringer."
         },
         {
           "navn": "Secure Score",
@@ -542,7 +542,7 @@
         {
           "navn": "Compliance Management",
           "status": { "e5": "inkludert", "e7": "inkludert" },
-          "beskrivelse": "Hjelper organisasjonen å følge med på om den oppfyller lover og standarder som GDPR, ISO 27001 og NIS2. E5 og E7 gir tre premiummaler etter eget valg. Flere maler krever tillegget Premium Assessments."
+          "beskrivelse": "Hjelper virksomheten å følge med på om den oppfyller lover og standarder som GDPR, ISO 27001 og NIS2. E5 og E7 gir tre premiummaler etter eget valg. Flere maler krever tillegget Premium Assessments."
         },
         {
           "navn": "Power BI Pro",
@@ -611,7 +611,7 @@
         {
           "navn": "Eget innhold via SharePoint og Viva Learning",
           "status": { "e5": "inkludert", "e7": "inkludert" },
-          "beskrivelse": "Organisasjonen kan publisere egne kurs og opplæringsmateriell i Viva Learning."
+          "beskrivelse": "Virksomheten kan publisere egne kurs og opplæringsmateriell i Viva Learning."
         }
       ]
     },
@@ -645,7 +645,7 @@
         {
           "navn": "Communities, Conversations, and Storyline",
           "status": { "e5": "inkludert", "e7": "inkludert" },
-          "beskrivelse": "Internt sosialt nettverk med fellesskap, samtaler og Storyline, der ledere og ansatte deler innlegg på tvers av organisasjonen. Leadership Corner, AMA-er (åpne spørsmålsrunder), delegert publisering i Storyline, avanserte analyser og Answers krever Viva-tillegg."
+          "beskrivelse": "Internt sosialt nettverk med fellesskap, samtaler og Storyline, der ledere og ansatte deler innlegg på tvers av virksomheten. Leadership Corner, AMA-er (åpne spørsmålsrunder), delegert publisering i Storyline, avanserte analyser og Answers krever Viva-tillegg."
         },
         {
           "navn": "Advanced Security",
@@ -741,12 +741,12 @@
         {
           "navn": "Power Automate (per bruker, Premium, Process og per flyt)",
           "status": { "e5": "tillegg", "e7": "tillegg" },
-          "beskrivelse": "Lisenser for flyter med premiumkoblinger, skrivebordsflyter (RPA, der flyten styrer programmer på PC-en) og flyter som kjører for hele organisasjonen. Lisensen per flyt kjøpes for minst fem flyter."
+          "beskrivelse": "Lisenser for flyter med premiumkoblinger, skrivebordsflyter (RPA, der flyten styrer programmer på PC-en) og flyter som kjører for hele virksomheten. Lisensen per flyt kjøpes for minst fem flyter."
         },
         {
           "navn": "Copilot Studio (per tenant per måned)",
           "status": { "e5": "tillegg", "e7": "tillegg" },
-          "beskrivelse": "Full Copilot Studio for hele organisasjonen: Generativ KI, premiumkoblinger og publisering utenfor Teams. Kjøpes som kapasitet per tenant per måned."
+          "beskrivelse": "Full Copilot Studio for hele virksomheten: Generativ KI, premiumkoblinger og publisering utenfor Teams. Kjøpes som kapasitet per tenant per måned."
         },
         {
           "navn": "Power Pages",
@@ -798,7 +798,7 @@
         {
           "navn": "Gruppepolicy-støtte for M365-apper",
           "status": { "e5": "inkludert", "e7": "inkludert" },
-          "beskrivelse": "Styrer innstillingene i M365-appene sentralt for hele organisasjonen."
+          "beskrivelse": "Styrer innstillingene i M365-appene sentralt for hele virksomheten."
         },
         {
           "navn": "Cloud Policy-tjeneste for Microsoft 365",
@@ -920,17 +920,17 @@
         {
           "navn": "Microsoft Defender Application Guard for Edge",
           "status": { "e5": "inkludert", "e7": "inkludert" },
-          "beskrivelse": "Åpner nettsteder organisasjonen ikke stoler på, i et isolert, virtualisert miljø, så skadelig kode ikke når maskinen. Microsoft har faset funksjonen ut av Edge for Business, som har innebygd vern i stedet."
+          "beskrivelse": "Åpner nettsteder virksomheten ikke stoler på, i et isolert, virtualisert miljø, så skadelig kode ikke når maskinen. Microsoft har faset funksjonen ut av Edge for Business, som har innebygd vern i stedet."
         },
         {
           "navn": "Microsoft Defender Application Guard for Office",
           "status": { "e5": "inkludert", "e7": "inkludert" },
-          "beskrivelse": "Åpner Office-dokumenter organisasjonen ikke stoler på, i et isolert miljø, som vern mot skadelige makroer og annet skadelig innhold. Microsoft avviklet funksjonen 31.08.24, men lisensrettigheten står fortsatt i oversikten."
+          "beskrivelse": "Åpner Office-dokumenter virksomheten ikke stoler på, i et isolert miljø, som vern mot skadelige makroer og annet skadelig innhold. Microsoft avviklet funksjonen 31.08.24, men lisensrettigheten står fortsatt i oversikten."
         },
         {
           "navn": "Microsoft Security Exposure Management",
           "status": { "e5": "inkludert", "e7": "inkludert" },
-          "beskrivelse": "Viser angrepsflatene og hvilke sårbarheter organisasjonen bør prioritere."
+          "beskrivelse": "Viser angrepsflatene og hvilke sårbarheter virksomheten bør prioritere."
         },
         {
           "navn": "Safe Documents",
@@ -945,7 +945,7 @@
         {
           "navn": "Microsoft Defender Experts for Hunting",
           "status": { "e5": "tillegg", "e7": "tillegg" },
-          "beskrivelse": "Microsofts sikkerhetseksperter leter aktivt etter trusler i Defender-dataene og varsler organisasjonen."
+          "beskrivelse": "Microsofts sikkerhetseksperter leter aktivt etter trusler i Defender-dataene og varsler virksomheten."
         },
         {
           "navn": "Microsoft Defender Experts for XDR",
@@ -997,14 +997,14 @@
           "beskrivelse": "Brukerne setter oppbevaringsetiketter på dokumenter selv."
         },
         {
-          "navn": "Basis organisasjons-/lokasjonsvide policyer",
+          "navn": "Basis virksomhets-/lokasjonsvide policyer",
           "status": { "e5": "inkludert", "e7": "inkludert" },
           "beskrivelse": "Felles oppbevaringsregler for hele tenanten eller for utvalgte områder."
         },
         {
           "navn": "Regelbaserte automatiske oppbevaringspolicyer",
           "status": { "e5": "inkludert", "e7": "inkludert" },
-          "beskrivelse": "Regler som klassifiserer innhold automatisk og bestemmer hvor lenge det oppbevares, ut fra betingelser organisasjonen setter."
+          "beskrivelse": "Regler som klassifiserer innhold automatisk og bestemmer hvor lenge det oppbevares, ut fra betingelser virksomheten setter."
         },
         {
           "navn": "Maskinlæringsbasert oppbevaring",
@@ -1247,7 +1247,7 @@
         {
           "navn": "Følsomhetsetiketter basert på avanserte klassifiserere (Trainable Classifiers, EDM, Named Entities, Contextual)",
           "status": { "e5": "inkludert", "e7": "inkludert" },
-          "beskrivelse": "Egne KI-modeller og avanserte klassifiserere som kjenner igjen innhold som er spesielt for organisasjonen."
+          "beskrivelse": "Egne KI-modeller og avanserte klassifiserere som kjenner igjen innhold som er spesielt for virksomheten."
         },
         {
           "navn": "Følsomhetsetiketter for containere (Teams/Grupper)",
@@ -1257,7 +1257,7 @@
         {
           "navn": "Basic Message Encryption",
           "status": { "e5": "inkludert", "e7": "inkludert" },
-          "beskrivelse": "Krypterer e-post etter regler, også til mottakere utenfor organisasjonen."
+          "beskrivelse": "Krypterer e-post etter regler, også til mottakere utenfor virksomheten."
         },
         {
           "navn": "Advanced Message Encryption",
@@ -1267,7 +1267,7 @@
         {
           "navn": "Customer Key",
           "status": { "e5": "inkludert", "e7": "inkludert" },
-          "beskrivelse": "Organisasjonen bruker egne krypteringsnøkler for M365-data og har full kontroll over dem."
+          "beskrivelse": "Virksomheten bruker egne krypteringsnøkler for M365-data og har full kontroll over dem."
         },
         {
           "navn": "Personal Data Encryption (PDE)",
@@ -1309,7 +1309,7 @@
         {
           "navn": "Customer Lockbox",
           "status": { "e5": "inkludert", "e7": "inkludert" },
-          "beskrivelse": "Kundestøtten hos Microsoft får tilgang til dataene til organisasjonen bare etter uttrykkelig godkjenning fra organisasjonen."
+          "beskrivelse": "Kundestøtten hos Microsoft får tilgang til dataene til virksomheten bare etter uttrykkelig godkjenning fra virksomheten."
         },
         {
           "navn": "Privileged Access Management",
@@ -1331,7 +1331,7 @@
         {
           "navn": "Windows 11 Enterprise Edition",
           "status": { "e5": "inkludert", "e7": "inkludert" },
-          "beskrivelse": "Versjonen av Windows 11 for organisasjoner, med avanserte funksjoner for sikkerhet og styring."
+          "beskrivelse": "Versjonen av Windows 11 for virksomheter, med avanserte funksjoner for sikkerhet og styring."
         },
         {
           "navn": "Azure Virtual Desktop",
@@ -1351,7 +1351,7 @@
         {
           "navn": "Universal Print",
           "status": { "e5": "inkludert", "e7": "inkludert" },
-          "beskrivelse": "Utskrift fra skyen uten lokale utskriftsservere. 100 utskriftsjobber per lisens per måned, samlet i en felles pott for organisasjonen."
+          "beskrivelse": "Utskrift fra skyen uten lokale utskriftsservere. 100 utskriftsjobber per lisens per måned, samlet i en felles pott for virksomheten."
         },
         {
           "navn": "Windows Autopatch",
