@@ -1,30 +1,12 @@
 [
   {
-    "id": "hva-er-data",
-    "tittel": "Hva er data?",
-    "beskrivelse": "En enkel introduksjon for nybegynnere: Hva data er, hvorfor datakvalitet er viktig, og hvordan du jobber mer datadrevet.",
+    "id": "veileder-ki-agenter",
+    "tittel": "Veileder KI-agenter: Slik kan virksomheter velge, innføre og styre KI-agenter",
+    "beskrivelse": "For virksomheter som vil ta i bruk KI-agenter: Hvordan du velger, innfører og styrer dem trygt, også der de berører kunder, innbyggere og ansatte. Krever ingen teknisk bakgrunn.",
     "kilde": "Digital Norway",
     "fotnote": "Gratis, krever brukerkonto",
-    "lenke": "https://digitalnorway.com/kurs/hva-er-data",
-    "thumbnail": "courses/thumbnails/hva-er-data.png"
-  },
-  {
-    "id": "datareisen",
-    "tittel": "Datareisen",
-    "beskrivelse": "En innføring i data og digitalisering: Hva er data, hva er informasjon, og hvilken teknologi ligger bak?",
-    "kilde": "Digital Norway",
-    "fotnote": "Gratis, krever brukerkonto",
-    "lenke": "https://digitalnorway.com/kurs/datareisen",
-    "thumbnail": "courses/thumbnails/datareisen.png"
-  },
-  {
-    "id": "hvordan-jobbe-datadrevet-i-praksis",
-    "tittel": "Hvordan jobbe datadrevet i praksis?",
-    "beskrivelse": "Hva det betyr å jobbe datadrevet, og hvordan Power BI gjør data mer oversiktlige og forståelige.",
-    "kilde": "Digital Norway",
-    "fotnote": "Gratis, krever brukerkonto",
-    "lenke": "https://digitalnorway.com/kurs/hvordan-jobbe-datadrevet-i-praksis",
-    "thumbnail": "courses/thumbnails/hvordan-jobbe-datadrevet-i-praksis.png"
+    "lenke": "https://digitalnorway.com/kurs/veileder-ki-agenter-slik-kan-virksomheter-velge-innfore-og-styre-ki-agenter",
+    "thumbnail": "courses/thumbnails/veileder-ki-agenter.png"
   },
   {
     "id": "hva-er-copilot-m365",
@@ -34,6 +16,15 @@
     "fotnote": "Gratis, krever brukerkonto",
     "lenke": "https://digitalnorway.com/kurs/hva-er-copilot-m365",
     "thumbnail": "courses/thumbnails/hva-er-copilot-m365.png"
+  },
+  {
+    "id": "hva-er-data",
+    "tittel": "Hva er data?",
+    "beskrivelse": "En enkel introduksjon for nybegynnere: Hva data er, hvorfor datakvalitet er viktig, og hvordan du jobber mer datadrevet.",
+    "kilde": "Digital Norway",
+    "fotnote": "Gratis, krever brukerkonto",
+    "lenke": "https://digitalnorway.com/kurs/hva-er-data",
+    "thumbnail": "courses/thumbnails/hva-er-data.png"
   },
   {
     "id": "kom-i-gang-med-microsoft-365-copilot-i-virksomheten-en-guide-for-ledere",
@@ -54,12 +45,21 @@
     "thumbnail": "courses/thumbnails/kom-i-gang-med-copilot-for-microsoft-365-i-virksomheten.png"
   },
   {
-    "id": "veileder-ki-agenter",
-    "tittel": "Veileder KI-agenter: Slik kan virksomheter velge, innføre og styre KI-agenter",
-    "beskrivelse": "For virksomheter som vil ta i bruk KI-agenter: Hvordan du velger, innfører og styrer dem trygt, også der de berører kunder, innbyggere og ansatte. Krever ingen teknisk bakgrunn.",
+    "id": "hvordan-jobbe-datadrevet-i-praksis",
+    "tittel": "Hvordan jobbe datadrevet i praksis?",
+    "beskrivelse": "Hva det betyr å jobbe datadrevet, og hvordan Power BI gjør data mer oversiktlige og forståelige.",
     "kilde": "Digital Norway",
     "fotnote": "Gratis, krever brukerkonto",
-    "lenke": "https://digitalnorway.com/kurs/veileder-ki-agenter-slik-kan-virksomheter-velge-innfore-og-styre-ki-agenter",
-    "thumbnail": "courses/thumbnails/veileder-ki-agenter.png"
+    "lenke": "https://digitalnorway.com/kurs/hvordan-jobbe-datadrevet-i-praksis",
+    "thumbnail": "courses/thumbnails/hvordan-jobbe-datadrevet-i-praksis.png"
+  },
+  {
+    "id": "datareisen",
+    "tittel": "Datareisen",
+    "beskrivelse": "En innføring i data og digitalisering: Hva er data, hva er informasjon, og hvilken teknologi ligger bak?",
+    "kilde": "Digital Norway",
+    "fotnote": "Gratis, krever brukerkonto",
+    "lenke": "https://digitalnorway.com/kurs/datareisen",
+    "thumbnail": "courses/thumbnails/datareisen.png"
   }
 ]
