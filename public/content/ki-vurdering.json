@@ -3,7 +3,7 @@
     {
       "id": "gjelder-alltid",
       "tittel": "Gjelder alltid",
-      "tekst": "- **KI-kompetanse**: Virksomheten skal ha tiltak som bygger KI-kompetanse. Det kreves ikke et bestemt nivå for hver person ([art. 4](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-4)).\n- **Tilganger** (god praksis): KI finner alt brukeren har tilgang til. Test det før dere tar KI i bruk: Bruk en testkonto med de samme tilgangene som en vanlig ansatt, og be KI finne lønn, oppsigelsessaker og avtaler under forhandling. Fjern tilgangen for dem som ikke trenger det KI fant.\n- **Ansvar** (god praksis): Et menneske har ansvaret for det KI bidrar til, også når KI bare foreslår.\n- **Avgjørelser om enkeltpersoner**: KI kan ikke alene avgjøre noe som har rettsvirkning for en person eller påvirker personen i betydelig grad, som et avslag på en søknad. Unntakene står i [personvernforordningen art. 22](https://lovdata.no/lov/2018-06-15-38/gdpr/a22). Den som vurderer saken, må faktisk se på den og ha myndighet til å endre utfallet. Å godkjenne uten å se på saken er ingen vurdering.\n- **Personvern**: Datatilsynet mener at bruk av generativ KI som behandler personopplysninger, som hovedregel krever en vurdering av personvernkonsekvenser (DPIA), én for hver behandling ([sluttrapporten om Copilot fra Datatilsynets sandkasse](https://www.datatilsynet.no/contentassets/dfac8d8cd50c4ceb991efc21cacec1b9/20241125-sluttrapport-copilot.pdf)).\n- **Annet regelverk**: [Personopplysningsloven](https://lovdata.no/lov/2018-06-15-38), [forvaltningsloven](https://lovdata.no/lov/1967-02-10), [arbeidsmiljøloven](https://lovdata.no/lov/2005-06-17-62) og [likestillings- og diskrimineringsloven](https://lovdata.no/lov/2017-06-16-51) gjelder også. De kan forby det KI-forordningen tillater, for eksempel å overvåke hvordan ansatte bruker PC og internett ([forskrift om arbeidsgivers innsyn § 2](https://lovdata.no/forskrift/2018-07-02-1108)). Logger som viser hva hver ansatt gjør med KI, kan også være slik overvåking. Dere skal drøfte loggene med de tillitsvalgte så tidlig som mulig hvis de er et kontrolltiltak ([arbeidsmiljøloven § 9-2](https://lovdata.no/lov/2005-06-17-62/%C2%A79-2))."
+      "tekst": "- **KI-kompetanse**: Virksomheten skal ha tiltak som bygger KI-kompetanse. Det kreves ikke et bestemt nivå for hver person ([art. 4](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-4)).\n- **Tilganger** (god praksis): KI finner alt brukeren har tilgang til. Test det før dere tar KI i bruk: Bruk en testkonto med de samme tilgangene som en vanlig ansatt, og be KI finne lønn, oppsigelsessaker og avtaler under forhandling. Fjern tilgangen for dem som ikke trenger det KI fant.\n- **Ansvar** (god praksis): Et menneske har ansvaret for det KI bidrar til, også når KI bare foreslår.\n- **Avgjørelser om enkeltpersoner**: KI kan ikke alene avgjøre noe som har rettsvirkning for en person eller påvirker personen i betydelig grad, som et avslag på en søknad. Unntakene står i [personvernforordningen art. 22](https://lovdata.no/lov/2018-06-15-38/gdpr/a22). Den som vurderer saken, må se på alle relevante opplysninger og ha myndighet og kompetanse til å endre utfallet. Å godkjenne uten å se på saken er ingen vurdering ([retningslinjene om automatiserte avgjørelser](https://ec.europa.eu/newsroom/article29/items/612053)).\n- **Personvern**: Datatilsynet mener at bruk av generativ KI som behandler personopplysninger, som hovedregel krever en vurdering av personvernkonsekvenser (DPIA), én for hver behandling ([sluttrapporten om Copilot fra Datatilsynets sandkasse](https://www.datatilsynet.no/contentassets/dfac8d8cd50c4ceb991efc21cacec1b9/20241125-sluttrapport-copilot.pdf)).\n- **Annet regelverk**: [Personopplysningsloven](https://lovdata.no/lov/2018-06-15-38), [forvaltningsloven](https://lovdata.no/lov/1967-02-10), [arbeidsmiljøloven](https://lovdata.no/lov/2005-06-17-62) og [likestillings- og diskrimineringsloven](https://lovdata.no/lov/2017-06-16-51) gjelder også. De kan forby det KI-forordningen tillater, for eksempel å overvåke hvordan ansatte bruker PC og internett ([forskrift om arbeidsgivers innsyn § 2](https://lovdata.no/forskrift/2018-07-02-1108)). Logger som viser hva hver ansatt gjør med KI, kan også være slik overvåking. Dere skal drøfte loggene med de tillitsvalgte så tidlig som mulig hvis de er et kontrolltiltak ([arbeidsmiljøloven § 9-2](https://lovdata.no/lov/2005-06-17-62/%C2%A79-2))."
     },
     {
       "id": "samme-verktoy",
@@ -97,19 +97,21 @@
       "eksempler": [
         "Svare på spørsmål fra innbyggere eller ansatte i en chat",
         "Lage bilder, lyd eller video som ligner ekte personer, steder eller hendelser",
-        "Publisere tekst KI har skrevet for å informere offentligheten"
+        "Publisere tekst KI har skrevet for å informere offentligheten om saker av allmenn interesse"
       ],
       "lenke": "Den offisielle teksten: [Artikkel 50 i KI-forordningen](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50)",
       "svar": "Gå i gang, men si fra at det er KI.",
       "regler": [
+        "Plikten for chat og agenter ligger hos leverandøren. Dere er leverandøren hvis dere har laget chatten eller agenten selv",
+        "Plikten for bilder, lyd, video og publisert tekst ligger hos dere som bruker KI til å lage innholdet",
         "Dere trenger ikke si fra når det er åpenbart at folk snakker med KI",
         "I åpenbart kunstneriske, satiriske eller fiktive verk holder det å si at KI er brukt",
         "Dere trenger ikke si fra om KI-tekst som et menneske har kontrollert, og som noen står ansvarlig for"
       ],
       "tiltak": [
-        "Si fra til folk at de snakker med KI",
+        "Sjekk at en chat eller agent dere tar i bruk, sier fra at folk snakker med KI",
         "Si fra når bilder, lyd eller video som ligner ekte personer, steder eller hendelser, er laget eller endret av KI",
-        "Si fra om KI-tekst dere publiserer for å informere offentligheten",
+        "Si fra om KI-tekst dere publiserer for å informere offentligheten om saker av allmenn interesse",
         "Gi informasjonen tydelig og tilgjengelig for alle, senest første gang folk snakker med KI eller ser eller hører innholdet"
       ],
       "kilde": "KI-forordningen [art. 50](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50)"
