@@ -37,12 +37,15 @@ interface FlipFrameProps {
 // By default the whole card flips on a click; keyboard and screen reader users get one
 // flip button. The hidden face is inert, so its controls are never focused unseen.
 export function FlipFrame({ label, front, back, frontClassName, backClassName, className = '', flipOnCardClick = true }: FlipFrameProps) {
-  const [flipped, setFlipped] = useState(false)
+  // Each flip remounts both faces, so a box opened on one face is closed when the card turns.
+  const [flips, setFlips] = useState(0)
+  const flipped = flips % 2 === 1
+  const flip = () => setFlips(n => n + 1)
 
   return (
     <div
       className={`flip-card relative ${className} ${flipped ? 'is-flipped' : ''} ${flipOnCardClick ? '' : 'cursor-auto'}`}
-      onClick={flipOnCardClick ? () => setFlipped(f => !f) : undefined}
+      onClick={flipOnCardClick ? flip : undefined}
     >
       {/* First in reading order: the back face follows it once flipped. */}
       <button
@@ -51,7 +54,7 @@ export function FlipFrame({ label, front, back, frontClassName, backClassName, c
         aria-label={label}
         onClick={e => {
           e.stopPropagation()
-          setFlipped(f => !f)
+          flip()
         }}
         className={`absolute z-10 flex items-center justify-center rounded-full focus-visible:outline-none ${
           flipOnCardClick ? 'bottom-1 right-1 w-8 h-8' : 'top-2 right-0 w-12 h-12 cursor-pointer'
@@ -60,8 +63,8 @@ export function FlipFrame({ label, front, back, frontClassName, backClassName, c
         <FlipIcon size={14} />
       </button>
       <div className="flip-card-inner">
-        <div inert={flipped} className={`flip-card-face relative ${frontClassName}`}>{front}</div>
-        <div inert={!flipped} className={`flip-card-face flip-card-back relative ${backClassName}`}>{back}</div>
+        <div key={`front-${flips}`} inert={flipped} className={`flip-card-face relative ${frontClassName}`}>{front}</div>
+        <div key={`back-${flips}`} inert={!flipped} className={`flip-card-face flip-card-back relative ${backClassName}`}>{back}</div>
       </div>
     </div>
   )

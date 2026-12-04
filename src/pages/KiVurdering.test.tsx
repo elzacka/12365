@@ -102,6 +102,22 @@ describe('KiVurdering', () => {
     expect(heading.compareDocumentPosition(step) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
   })
 
+  it('closes an open box when the card is flipped', async () => {
+    await renderPage()
+    const flip = screen.getAllByRole('button', { name: /^Snu kort \d, / })[1]
+    fireEvent.click(screen.getByRole('button', { name: 'Hele lista' }))
+    expect(screen.getByText('B eksempel')).toBeInTheDocument()
+
+    fireEvent.click(flip)
+    expect(screen.queryByText('B eksempel')).toBeNull()
+    fireEvent.click(screen.getAllByRole('button', { name: 'Tiltak' })[0])
+    expect(screen.getByText('B tiltak')).toBeInTheDocument()
+
+    fireEvent.click(flip)
+    expect(screen.queryByText('B tiltak')).toBeNull()
+    expect(screen.getByRole('button', { name: 'Hele lista' })).toHaveAttribute('aria-expanded', 'false')
+  })
+
   it('flips one card at a time with its own button', async () => {
     await renderPage()
     const flips = screen.getAllByRole('button', { name: /^Snu kort \d, / })
