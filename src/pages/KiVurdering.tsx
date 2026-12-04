@@ -18,9 +18,9 @@ function ExpandRow({ id, tittel, tekst }: KiVurderingData['bokser'][number]) {
           onClick={() => setOpen(o => !o)}
           aria-expanded={open}
           aria-controls={panelId}
-          className="w-full flex items-center gap-3 px-4 py-3.5 text-left hover:bg-slate-50 active:bg-slate-100 transition-colors focus-visible:outline-none focus-visible:bg-slate-100"
+          className="w-full flex items-center gap-1.5 px-4 py-3.5 text-left hover:bg-slate-50 active:bg-slate-100 transition-colors focus-visible:outline-none focus-visible:bg-slate-100"
         >
-          <span className="flex-1 text-sm font-semibold text-brand-700">{tittel}</span>
+          <span className="text-sm font-semibold text-brand-700">{tittel}</span>
           <ExpandIcon open={open} className="text-slate-400 flex-shrink-0" />
         </button>
       </h3>
