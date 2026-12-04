@@ -80,7 +80,7 @@ function CardBoxes({ id, sections, dark }: { id: string; sections: Section[]; da
       </div>
       {shown && (
         <div id={`${id}-${open}`}>
-          <ul className={`list-disc pl-7 pr-3 pb-3 pt-2 space-y-1.5 text-xs leading-snug ${dark ? 'text-white [&_a]:text-white [&_a]:underline [&_a:hover]:text-brand-200 [&_a_svg]:hidden' : 'text-slate-600'}`}>
+          <ul className={`list-disc pl-7 pr-3 pb-3 pt-2 space-y-1.5 text-xs leading-snug ${dark ? 'text-white [&_a]:text-sky-300 [&_a:hover]:text-white [&_a_svg]:hidden' : 'text-slate-600'}`}>
             {shown.punkter.map(p => <li key={p}>{parseInline(p)}</li>)}
           </ul>
           {shown.lenke && <p className="px-3 pb-3 text-xs leading-snug text-slate-600">{parseInline(shown.lenke)}</p>}
@@ -126,7 +126,7 @@ export function KiVurdering() {
                     ].filter(sec => sec.punkter.length > 0)}
                     dark
                   />
-                  <p className="mt-auto pt-3 text-[0.65rem] text-brand-200 [&_a]:text-white [&_a]:underline [&_a:hover]:text-brand-200 [&_a_svg]:hidden">{parseInline(k.kilde)}</p>
+                  <p className="mt-auto pt-3 text-[0.65rem] text-brand-200 [&_a]:text-sky-300 [&_a:hover]:text-white [&_a_svg]:hidden">{parseInline(k.kilde)}</p>
                 </>
               }
             />
