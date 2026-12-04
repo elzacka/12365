@@ -78,9 +78,9 @@
         "KI som er sikkerhetskomponent i produkter som maskiner, heiser, leketøy og medisinsk utstyr, kan også være høy risiko. Kravene gjelder i EU fra 02.08.28"
       ],
       "tiltak": [
-        "Bruk systemet etter bruksanvisningen, sørg for menneskelig kontroll, ta vare på logger og informer dem beslutningene gjelder",
+        "Bruk systemet etter bruksanvisningen, sørg for menneskelig kontroll, ta vare på logger og si fra til dem beslutningene gjelder",
         "Si fra til folk når KI tolker følelsene deres eller sorterer dem ut fra biometri, som ansikt eller stemme",
-        "Informer ansatte og tillitsvalgte før dere tar systemet i bruk på arbeidsplassen",
+        "Si fra til ansatte og tillitsvalgte før dere tar systemet i bruk på arbeidsplassen",
         "Offentlige virksomheter: Gjør en FRIA, en vurdering av konsekvensene for folks grunnleggende rettigheter, før første bruk, og registrer bruken i EUs database. En personvernkonsekvensvurdering (DPIA) kan brukes der den dekker det samme. Europarådets HUDERIA kan brukes som metode, men resultatet meldes på KI-kontorets mal"
       ],
       "tiltakUnntak": [
