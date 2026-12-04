@@ -20,8 +20,8 @@ function ExpandRow({ id, tittel, tekst }: KiVurderingData['bokser'][number]) {
           aria-controls={panelId}
           className="w-full flex items-center gap-1.5 px-4 py-3.5 text-left hover:bg-slate-50 active:bg-slate-100 transition-colors focus-visible:outline-none focus-visible:bg-slate-100"
         >
-          <span className="text-sm font-semibold text-brand-700">{tittel}</span>
           <ExpandIcon open={open} className="text-slate-400 flex-shrink-0" />
+          <span className="text-sm font-semibold text-brand-700">{tittel}</span>
         </button>
       </h3>
       {open && (
@@ -69,8 +69,8 @@ function CardBoxes({ id, sections, dark }: { id: string; sections: Section[]; da
               dark ? 'text-white hover:text-brand-100 focus-visible:bg-white/10' : 'text-brand-700 hover:text-brand-500 focus-visible:bg-slate-100'
             }`}
           >
-            {sec.tittel}
             <ExpandIcon open={open === i} className={dark ? 'text-brand-200' : 'text-slate-400'} />
+            {sec.tittel}
           </button>
         ))}
       </div>
