@@ -200,6 +200,16 @@ export function PlusIcon({ size = 14, className }: IconProps) {
   )
 }
 
+// Plus that turns into minus when open: a quiet disclosure mark for expandable boxes.
+export function ExpandIcon({ size = 12, className, open }: IconProps & { open: boolean }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" className={className} aria-hidden="true">
+      <line x1="12" y1="5" x2="12" y2="19" className={`origin-center transition-transform duration-200 ${open ? 'scale-y-0' : ''}`} />
+      <line x1="5" y1="12" x2="19" y2="12" />
+    </svg>
+  )
+}
+
 // Tabler: menu-2
 export function MenuIcon({ size = 24, className }: IconProps) {
   return (

@@ -1,7 +1,7 @@
 import { use, useState } from 'react'
 import { fetchKiVurdering } from '../data/loader'
 import { FlipFrame } from '../components/FlipCard'
-import { ChevronRightIcon } from '../components/Icons'
+import { ExpandIcon } from '../components/Icons'
 import { Markdown } from '../lib/markdown'
 import { parseInline } from '../lib/inline'
 import type { KiVurdering as KiVurderingData } from '../types'
@@ -21,10 +21,7 @@ function ExpandRow({ id, tittel, tekst }: KiVurderingData['bokser'][number]) {
           className="w-full flex items-center gap-3 px-4 py-3.5 text-left hover:bg-slate-50 active:bg-slate-100 transition-colors focus-visible:outline-none focus-visible:bg-slate-100"
         >
           <span className="flex-1 text-sm font-semibold text-brand-700">{tittel}</span>
-          <ChevronRightIcon
-            size={18}
-            className={`text-slate-400 flex-shrink-0 transition-transform duration-200 ${open ? 'rotate-90' : ''}`}
-          />
+          <ExpandIcon open={open} className="text-slate-400 flex-shrink-0" />
         </button>
       </h3>
       {open && (
@@ -35,6 +32,8 @@ function ExpandRow({ id, tittel, tekst }: KiVurderingData['bokser'][number]) {
     </div>
   )
 }
+
+const DARK_LINKS = '[&_a]:text-sky-300 [&_a:hover]:text-white [&_a_svg]:hidden'
 
 const LABEL = 'text-[0.65rem] font-semibold uppercase tracking-wider'
 
@@ -57,8 +56,8 @@ function CardBoxes({ id, sections, dark }: { id: string; sections: Section[]; da
   const shown = open === null ? null : sections[open]
 
   return (
-    <div className={`mt-3 rounded-lg ${dark ? 'bg-white/10' : 'bg-slate-50'}`}>
-      <div className="flex">
+    <div className={`mt-4 border-t ${dark ? 'border-white/15' : 'border-slate-200'}`}>
+      <div className="flex gap-5 pt-1">
         {sections.map((sec, i) => (
           <button
             key={sec.tittel}
@@ -66,24 +65,21 @@ function CardBoxes({ id, sections, dark }: { id: string; sections: Section[]; da
             onClick={() => setOpen(o => (o === i ? null : i))}
             aria-expanded={open === i}
             aria-controls={`${id}-${i}`}
-            className={`flex-1 min-w-0 min-h-10 flex items-center gap-1.5 px-3 py-2 rounded-lg text-left text-xs font-semibold whitespace-nowrap transition-colors focus-visible:outline-none ${
-              dark ? 'text-white hover:bg-white/10 focus-visible:bg-white/20' : 'text-brand-700 hover:bg-slate-100 focus-visible:bg-slate-200'
-            } ${open === i ? (dark ? 'bg-white/10' : 'bg-slate-100') : ''}`}
+            className={`min-h-10 -mx-1.5 px-1.5 flex items-center gap-1.5 rounded text-xs font-semibold whitespace-nowrap transition-colors focus-visible:outline-none ${
+              dark ? 'text-white hover:text-brand-100 focus-visible:bg-white/10' : 'text-brand-700 hover:text-brand-500 focus-visible:bg-slate-100'
+            }`}
           >
-            <span className="flex-1">{sec.tittel}</span>
-            <ChevronRightIcon
-              size={16}
-              className={`flex-shrink-0 transition-transform duration-200 ${open === i ? 'rotate-90' : ''} ${dark ? 'text-brand-200' : 'text-slate-400'}`}
-            />
+            {sec.tittel}
+            <ExpandIcon open={open === i} className={dark ? 'text-brand-200' : 'text-slate-400'} />
           </button>
         ))}
       </div>
       {shown && (
-        <div id={`${id}-${open}`}>
-          <ul className={`list-disc pl-7 pr-3 pb-3 pt-2 space-y-1.5 text-xs leading-snug ${dark ? 'text-white [&_a]:text-sky-300 [&_a:hover]:text-white [&_a_svg]:hidden' : 'text-slate-600'}`}>
+        <div id={`${id}-${open}`} className={`pb-1 text-xs leading-snug ${dark ? `text-white ${DARK_LINKS}` : 'text-slate-600'}`}>
+          <ul className="list-disc pl-4 space-y-1.5">
             {shown.punkter.map(p => <li key={p}>{parseInline(p)}</li>)}
           </ul>
-          {shown.lenke && <p className="px-3 pb-3 text-xs leading-snug text-slate-600">{parseInline(shown.lenke)}</p>}
+          {shown.lenke && <p className="mt-2">{parseInline(shown.lenke)}</p>}
         </div>
       )}
     </div>
@@ -126,7 +122,7 @@ export function KiVurdering() {
                     ].filter(sec => sec.punkter.length > 0)}
                     dark
                   />
-                  <p className="mt-auto pt-3 text-[0.65rem] text-brand-200 [&_a]:text-sky-300 [&_a:hover]:text-white [&_a_svg]:hidden">{parseInline(k.kilde)}</p>
+                  <p className={`mt-auto pt-4 text-[0.65rem] leading-relaxed text-brand-200 ${DARK_LINKS}`}>{parseInline(k.kilde)}</p>
                 </>
               }
             />
