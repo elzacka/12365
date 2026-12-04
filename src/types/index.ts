@@ -98,6 +98,7 @@ export interface KiVurderingKort {
   svar: string        // back, what to do
   regler: string[]    // back, box «Regler og unntak»; inline markdown links allowed
   tiltak: string[]    // back, box «Tiltak»; empty hides the box
+  tiltakUnntak?: string[] // back, last in «Tiltak», under a divider titled «Hvis unntaket gjelder»
   kilde: string       // back, legal basis; inline markdown links to the AI Act Service Desk
 }
 

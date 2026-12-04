@@ -11,7 +11,7 @@ const DATA: KiVurderingData = {
   kort: ['A', 'B', 'C', 'D'].map(t => ({
     id: t.toLowerCase(), tittel: t, farge: 'rod' as const, sporsmal: `${t}?`, oppsummering: `${t} kort`, eksempler: [`${t} eksempel`],
     svar: `${t} svar`, regler: [`${t} regel`], tiltak: t === 'A' ? [] : [`${t} tiltak`], kilde: `${t} [art. 5](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5)`,
-    ...(t === 'B' && { etikett: 'Hele lista', lenke: '[Vedlegg III](https://ai-act-service-desk.ec.europa.eu/en/ai-act/annex-3)' }),
+    ...(t === 'B' && { tiltakUnntak: ['B unntakstiltak'], etikett: 'Hele lista', lenke: '[Vedlegg III](https://ai-act-service-desk.ec.europa.eu/en/ai-act/annex-3)' }),
   })),
 }
 
@@ -91,6 +91,15 @@ describe('KiVurdering', () => {
     expect(screen.queryByText('B regel')).toBeNull()
     expect(screen.getByText('B tiltak')).toBeInTheDocument()
     expect(regler).toHaveAttribute('aria-expanded', 'false')
+  })
+
+  it('lists the exception step last in «Tiltak», under its own heading', async () => {
+    await renderPage()
+    fireEvent.click(screen.getAllByRole('button', { name: 'Tiltak' })[0])
+    const heading = screen.getByText('Hvis unntaket gjelder')
+    const step = screen.getByText('B unntakstiltak')
+    expect(screen.getByText('B tiltak').compareDocumentPosition(heading) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
+    expect(heading.compareDocumentPosition(step) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
   })
 
   it('flips one card at a time with its own button', async () => {

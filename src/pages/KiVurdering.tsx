@@ -48,7 +48,7 @@ function Stripe({ farge }: { farge: KiVurderingData['kort'][number]['farge'] }) 
   return <span aria-hidden="true" className={`absolute inset-x-0 top-0 h-2 ${STRIPE[farge]}`} />
 }
 
-interface Section { tittel: string; punkter: string[]; lenke?: string }
+interface Section { tittel: string; punkter: string[]; lenke?: string; tillegg?: { tittel: string; punkter: string[] } }
 
 // Sections share one row of toggles, so a back face with two boxes stays as tall as a face with one.
 function CardBoxes({ id, sections, dark }: { id: string; sections: Section[]; dark?: boolean }) {
@@ -80,6 +80,14 @@ function CardBoxes({ id, sections, dark }: { id: string; sections: Section[]; da
             {shown.punkter.map(p => <li key={p}>{parseInline(p)}</li>)}
           </ul>
           {shown.lenke && <p className="mt-2">{parseInline(shown.lenke)}</p>}
+          {shown.tillegg && (
+            <div className={`mt-3 pt-2 border-t ${dark ? 'border-white/15' : 'border-slate-200'}`}>
+              <p className={`${LABEL} ${dark ? 'text-brand-200' : 'text-slate-500'}`}>{shown.tillegg.tittel}</p>
+              <ul className="mt-1.5 list-disc pl-4 space-y-1.5">
+                {shown.tillegg.punkter.map(p => <li key={p}>{parseInline(p)}</li>)}
+              </ul>
+            </div>
+          )}
         </div>
       )}
     </div>
@@ -118,7 +126,7 @@ export function KiVurdering() {
                     id={`ki-kort-${k.id}-bakside`}
                     sections={[
                       { tittel: 'Regler og unntak', punkter: k.regler },
-                      { tittel: 'Tiltak', punkter: k.tiltak },
+                      { tittel: 'Tiltak', punkter: k.tiltak, ...(k.tiltakUnntak && { tillegg: { tittel: 'Hvis unntaket gjelder', punkter: k.tiltakUnntak } }) },
                     ].filter(sec => sec.punkter.length > 0)}
                     dark
                   />
