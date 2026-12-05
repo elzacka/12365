@@ -94,6 +94,7 @@ describe('Hurtigtaster', () => {
     expect(screen.getByText('Trykk på Alt+F, slipp tastene og trykk på X')).toBeTruthy()
     expect(screen.getByText(/^Tastene gjelder en bærbar PC med norsk tastatur uten talltastatur, og Microsoft 365 på norsk\./)).toBeTruthy()
     expect(screen.getByText('I Word og Outlook: Skriv koden og trykk på Alt+X')).toBeTruthy()
+    expect(screen.getByText(/^Mange hurtigtaster slår noe av når du trykker på dem en gang til/)).toBeTruthy()
   })
 
   it('finds an international character under its app name too', async () => {
