@@ -10171,9 +10171,11 @@
   {
     "id": "wysiwyg",
     "tittel": "WYSIWYG",
-    "forklaring": "Egenskap ved programvare som viser et dokument på skjermen slik det faktisk vil se ut på papir eller på trykk. Det krever blant annet at skrifttyper og farger på skjermen samsvarer med utskriften. Kilde: [Store norske leksikon](https://snl.no/wysiwyg).",
+    "forklaring": "Prinsippet om at det du redigerer på skjermen, ser ut slik det blir ferdig, på papir, på trykk eller på skjerm. Forkortelse for «what you see is what you get», «det du ser er det du får». Motsatsen er å skrive koder eller markeringsspråk og se resultatet først når det vises.\nI dag brukes ordet særlig om:\n◦ **Publisering**: Når du lager en SharePoint-side eller skriver i et CMS, skriver og formaterer du teksten der den skal stå på den publiserte siden. Verktøyet lager HTML-koden i bakgrunnen.\n◦ **Koding**: HTML-attributtet «contenteditable» gjør et område på en nettside redigerbart, og WYSIWYG-redigeringsverktøy i nettleseren bygger på det. Alternativet er å skrive HTML eller Markdown selv.\n◦ **Lavkode**: Microsoft kaller Power Apps Studio et WYSIWYG-verktøy. Du drar komponenter inn på et lerret og ser appen slik brukerne vil se den.\nPå nettet er WYSIWYG en tilnærming: En side tilpasser seg skjermen og ser ulik ut på PC og mobil. Kilde: [Store norske leksikon](https://snl.no/wysiwyg), [Microsoft Learn: SharePoint](https://learn.microsoft.com/sharepoint/dev/design/authoring-pages), [Microsoft Learn: Power Apps](https://learn.microsoft.com/power-apps/maker/model-driven-apps/embed-canvas-app-in-form), [WHATWG HTML](https://html.spec.whatwg.org/multipage/interaction.html#editing-2).",
     "tags": [
       "datateknologi",
+      "programmering",
+      "lavkode",
       "begrep"
     ],
     "alias": [
