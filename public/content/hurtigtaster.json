@@ -2638,15 +2638,6 @@
     "undergruppe": "Båndet, menyer og ruter"
   },
   {
-    "id": "klassisk-outlook-aapne-soek-fanen",
-    "tittel": "Åpne Søk-fanen",
-    "forklaring": "Ctrl+E",
-    "tags": [
-      "outlook"
-    ],
-    "undergruppe": "Søke og erstatte"
-  },
-  {
     "id": "klassisk-outlook-gaa-til-soekefeltet-fortell-meg-det",
     "tittel": "Gå til søkefeltet Fortell meg det",
     "forklaring": "ALT+Q",
@@ -4105,15 +4096,6 @@
     "undergruppe": "Kalender og møter"
   },
   {
-    "id": "klassisk-outlook-hopp-til-soek",
-    "tittel": "Gå til søk",
-    "forklaring": "Ctrl+E",
-    "tags": [
-      "outlook"
-    ],
-    "undergruppe": "Søke og erstatte"
-  },
-  {
     "id": "klassisk-outlook-vis-den-valgte-tidsplanen-i-et-vannrett-opp",
     "tittel": "Vise tidsplanen vannrett for å sammenligne kalendere",
     "forklaring": "ALT+H, S, V eller CTRL+ALT+5",
@@ -4922,15 +4904,6 @@
       "outlook"
     ],
     "undergruppe": "Oppgaver"
-  },
-  {
-    "id": "klassisk-outlook-soeke-etter-en-oppgave-eller-et-annet-eleme",
-    "tittel": "Søke etter oppgave eller annet element",
-    "forklaring": "Ctrl+E",
-    "tags": [
-      "outlook"
-    ],
-    "undergruppe": "Søke og erstatte"
   },
   {
     "id": "klassisk-outlook-aapne-dialogboksen-gaa-til-mappe",
