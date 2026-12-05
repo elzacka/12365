@@ -16399,6 +16399,19 @@
     ]
   },
   {
+    "id": "mvp",
+    "tittel": "MVP",
+    "forklaring": "Den første versjonen av et nytt produkt eller en ny løsning som lar et team lære mest mulig om brukerne med minst mulig innsats. Målet er å teste en antakelse, ikke å lage et ferdig produkt i miniatyr. Begrepet ble kjent gjennom Eric Ries og Lean Startup-metoden.\nRammeverk som bruker MVP i dag:\n◦ **Lean Startup**: MVP-en er første runde i en løkke der teamet bygger, måler og lærer. Det teamet lærer, avgjør om det fortsetter i samme retning eller endrer kurs.\n◦ **SAFe**: En tidlig og minimal versjon av en ny løsning som er nok til å bekrefte eller avkrefte hypotesen bak et stort initiativ (epic). Hvert slikt initiativ må ha en definert MVP.\nVanlige feil er å legge all vekt på «minimum» og glemme at produktet må være levedyktig, eller å la være å endre produktet etter tilbakemeldingene. En MVP handler om læring og er ikke det samme som den minste funksjonen som er verdt å lansere (MMF, minimum marketable feature). Kilde: [Agile Alliance](https://www.agilealliance.org/glossary/mvp/), [Eric Ries](https://leanstartup.co/what-is-an-mvp/), [SAFe](https://framework.scaledagile.com/glossary).",
+    "tags": [
+      "metode",
+      "programvareutvikling",
+      "begrep"
+    ],
+    "alias": [
+      "Minimum viable product"
+    ]
+  },
+  {
     "id": "lagge",
     "tittel": "Lagge",
     "forklaring": "*Verb* (lagger, lagget, har lagget)\n1. Når maskinen eller nettet henger etter virkeligheten. Du trykker, og ingenting skjer. Så skjer alt på én gang.\n2. *(overført, om mennesker)* Tilstanden mandag morgen før den første databrusen.\n**Opphav:** Av engelsk *lag*. Ble norsk så fort at ingen rakk å protestere. Det lagget for Språkrådet.\n**Eksempel:** «Jeg døde ikke. Jeg lagget.»",
