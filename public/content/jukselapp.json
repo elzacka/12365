@@ -356,6 +356,17 @@
     ]
   },
   {
+    "id": "autoritativ",
+    "tittel": "Autoritativ",
+    "forklaring": "Om noe eller noen som viser autoritet, altså anerkjent definisjonsmakt innenfor et tema eller fagfelt. En autoritativ kilde eller tekst støtter seg på en slik autoritet og er sikker og troverdig. Ikke det samme som autoritær, som betyr å befale uten naturlig eller rettslig grunnlag. Kilde: [Store norske leksikon](https://snl.no/autoritativ).",
+    "tags": [
+      "begrep"
+    ],
+    "alias": [
+      "Authoritative"
+    ]
+  },
+  {
     "id": "avidentifisert-personopplysning",
     "tittel": "Avidentifisert personopplysning",
     "forklaring": "Personopplysning der navn, fødselsnummer eller andre personentydige kjennetegn er fjernet, men opplysningen kan i prinsippet kobles tilbake til personen.",
@@ -10155,6 +10166,19 @@
       "ki",
       "asr",
       "verktøy"
+    ]
+  },
+  {
+    "id": "wysiwyg",
+    "tittel": "WYSIWYG",
+    "forklaring": "Egenskap ved programvare som viser et dokument på skjermen slik det faktisk vil se ut på papir eller på trykk. Det krever blant annet at skrifttyper og farger på skjermen samsvarer med utskriften. Kilde: [Store norske leksikon](https://snl.no/wysiwyg).",
+    "tags": [
+      "datateknologi",
+      "begrep"
+    ],
+    "alias": [
+      "What you see is what you get",
+      "Det du ser er det du får"
     ]
   },
   {
