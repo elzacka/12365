@@ -13187,6 +13187,366 @@
     "undergruppe": "Lage, åpne og lagre"
   },
   {
+    "id": "loop-avsnitt",
+    "tittel": "Gjøre om til avsnitt (brødtekst)",
+    "forklaring": "Ctrl+Alt+9",
+    "tags": [
+      "loop"
+    ],
+    "undergruppe": "Avsnitt, overskrifter og lister"
+  },
+  {
+    "id": "loop-skjulbart-avsnitt",
+    "tittel": "Gjøre om til skjulbart avsnitt",
+    "forklaring": "Ctrl+Alt+0",
+    "tags": [
+      "loop"
+    ],
+    "undergruppe": "Avsnitt, overskrifter og lister"
+  },
+  {
+    "id": "loop-overskrift-1",
+    "tittel": "Bruke Overskrift 1",
+    "forklaring": "Ctrl+Alt+1",
+    "tags": [
+      "loop"
+    ],
+    "undergruppe": "Avsnitt, overskrifter og lister"
+  },
+  {
+    "id": "loop-overskrift-2",
+    "tittel": "Bruke Overskrift 2",
+    "forklaring": "Ctrl+Alt+2",
+    "tags": [
+      "loop"
+    ],
+    "undergruppe": "Avsnitt, overskrifter og lister"
+  },
+  {
+    "id": "loop-overskrift-3",
+    "tittel": "Bruke Overskrift 3",
+    "forklaring": "Ctrl+Alt+3",
+    "tags": [
+      "loop"
+    ],
+    "undergruppe": "Avsnitt, overskrifter og lister"
+  },
+  {
+    "id": "loop-overskrift-4",
+    "tittel": "Bruke Overskrift 4",
+    "forklaring": "Ctrl+Alt+4",
+    "tags": [
+      "loop"
+    ],
+    "undergruppe": "Avsnitt, overskrifter og lister"
+  },
+  {
+    "id": "loop-skjulbar-overskrift-1",
+    "tittel": "Bruke skjulbar overskrift 1",
+    "forklaring": "Ctrl+Alt+5",
+    "tags": [
+      "loop"
+    ],
+    "undergruppe": "Avsnitt, overskrifter og lister"
+  },
+  {
+    "id": "loop-skjulbar-overskrift-2",
+    "tittel": "Bruke skjulbar overskrift 2",
+    "forklaring": "Ctrl+Alt+6",
+    "tags": [
+      "loop"
+    ],
+    "undergruppe": "Avsnitt, overskrifter og lister"
+  },
+  {
+    "id": "loop-skjulbar-overskrift-3",
+    "tittel": "Bruke skjulbar overskrift 3",
+    "forklaring": "Ctrl+Alt+7",
+    "tags": [
+      "loop"
+    ],
+    "undergruppe": "Avsnitt, overskrifter og lister"
+  },
+  {
+    "id": "loop-skjulbar-overskrift-4",
+    "tittel": "Bruke skjulbar overskrift 4",
+    "forklaring": "Ctrl+Alt+8",
+    "tags": [
+      "loop"
+    ],
+    "undergruppe": "Avsnitt, overskrifter og lister"
+  },
+  {
+    "id": "loop-punktliste",
+    "tittel": "Lage en punktliste",
+    "forklaring": "Ctrl+Punktum (.)",
+    "tags": [
+      "loop"
+    ],
+    "undergruppe": "Avsnitt, overskrifter og lister"
+  },
+  {
+    "id": "loop-nummerert-liste",
+    "tittel": "Lage en nummerert liste",
+    "forklaring": "Ctrl+Skråstrek (/)",
+    "tags": [
+      "loop"
+    ],
+    "undergruppe": "Avsnitt, overskrifter og lister"
+  },
+  {
+    "id": "loop-sjekkliste",
+    "tittel": "Lage en sjekkliste",
+    "forklaring": "Ctrl+1",
+    "tags": [
+      "loop"
+    ],
+    "undergruppe": "Avsnitt, overskrifter og lister"
+  },
+  {
+    "id": "loop-oeke-innrykk",
+    "tittel": "Øke innrykket",
+    "forklaring": "Tab",
+    "tags": [
+      "loop"
+    ],
+    "undergruppe": "Avsnitt, overskrifter og lister"
+  },
+  {
+    "id": "loop-redusere-innrykk",
+    "tittel": "Redusere innrykket",
+    "forklaring": "Skift+Tab",
+    "tags": [
+      "loop"
+    ],
+    "undergruppe": "Avsnitt, overskrifter og lister"
+  },
+  {
+    "id": "loop-fet",
+    "tittel": "Bruke fet skrift",
+    "forklaring": "Ctrl+F",
+    "tags": [
+      "loop"
+    ],
+    "undergruppe": "Formatere tekst"
+  },
+  {
+    "id": "loop-kursiv",
+    "tittel": "Bruke kursiv",
+    "forklaring": "Ctrl+I",
+    "tags": [
+      "loop"
+    ],
+    "undergruppe": "Formatere tekst"
+  },
+  {
+    "id": "loop-understreking",
+    "tittel": "Bruke understreking",
+    "forklaring": "Ctrl+U",
+    "tags": [
+      "loop"
+    ],
+    "undergruppe": "Formatere tekst"
+  },
+  {
+    "id": "loop-venstre-mot-hoeyre",
+    "tittel": "Skrive fra venstre mot høyre",
+    "forklaring": "Ctrl+Skift+Alt+L",
+    "tags": [
+      "loop"
+    ],
+    "undergruppe": "Formatere tekst"
+  },
+  {
+    "id": "loop-hoeyre-mot-venstre",
+    "tittel": "Skrive fra høyre mot venstre",
+    "forklaring": "Ctrl+Skift+Alt+R",
+    "tags": [
+      "loop"
+    ],
+    "undergruppe": "Formatere tekst"
+  },
+  {
+    "id": "loop-nevne-person",
+    "tittel": "Nevne en person og varsle vedkommende",
+    "forklaring": "@",
+    "tags": [
+      "loop"
+    ],
+    "undergruppe": "Sette inn"
+  },
+  {
+    "id": "loop-oppdag-menyen",
+    "tittel": "Åpne Oppdag-menyen med komponenter",
+    "forklaring": "/",
+    "tags": [
+      "loop"
+    ],
+    "undergruppe": "Sette inn"
+  },
+  {
+    "id": "loop-innebygd-kommentar",
+    "tittel": "Sette inn en innebygd kommentar med navnet ditt",
+    "forklaring": "Ctrl+Alt+M",
+    "tags": [
+      "loop"
+    ],
+    "undergruppe": "Sette inn"
+  },
+  {
+    "id": "loop-emoji",
+    "tittel": "Sette inn en emoji",
+    "forklaring": "Windows-tast+Punktum (.)",
+    "tags": [
+      "loop"
+    ],
+    "undergruppe": "Sette inn"
+  },
+  {
+    "id": "loop-kobling",
+    "tittel": "Sette inn en kobling",
+    "forklaring": "Ctrl+K",
+    "tags": [
+      "loop"
+    ],
+    "undergruppe": "Sette inn"
+  },
+  {
+    "id": "loop-tabellrad",
+    "tittel": "Sette inn en tabellrad (fra siste celle i tabellen)",
+    "forklaring": "Tab",
+    "tags": [
+      "loop"
+    ],
+    "undergruppe": "Sette inn"
+  },
+  {
+    "id": "loop-stoerre-bilde",
+    "tittel": "Gjøre bildet større",
+    "forklaring": "Ctrl+Skift+Større enn-tegn (>)",
+    "tags": [
+      "loop"
+    ],
+    "undergruppe": "Sette inn"
+  },
+  {
+    "id": "loop-mindre-bilde",
+    "tittel": "Gjøre bildet mindre",
+    "forklaring": "Ctrl+Skift+Mindre enn-tegn (<)",
+    "tags": [
+      "loop"
+    ],
+    "undergruppe": "Sette inn"
+  },
+  {
+    "id": "loop-slette-ord-bakover",
+    "tittel": "Slette ordet til venstre",
+    "forklaring": "Ctrl+Backspace",
+    "tags": [
+      "loop"
+    ],
+    "undergruppe": "Skrive, merke og slette tekst"
+  },
+  {
+    "id": "loop-slette-ord-fremover",
+    "tittel": "Slette ordet til høyre",
+    "forklaring": "Ctrl+Delete",
+    "tags": [
+      "loop"
+    ],
+    "undergruppe": "Skrive, merke og slette tekst"
+  },
+  {
+    "id": "loop-ord-venstre",
+    "tittel": "Flytte markøren ett ord til venstre",
+    "forklaring": "Ctrl+Pil venstre",
+    "tags": [
+      "loop"
+    ],
+    "undergruppe": "Flytte i teksten"
+  },
+  {
+    "id": "loop-ord-hoeyre",
+    "tittel": "Flytte markøren ett ord til høyre",
+    "forklaring": "Ctrl+Pil høyre",
+    "tags": [
+      "loop"
+    ],
+    "undergruppe": "Flytte i teksten"
+  },
+  {
+    "id": "loop-avsnitt-opp",
+    "tittel": "Flytte markøren opp ett avsnitt",
+    "forklaring": "Ctrl+Pil opp",
+    "tags": [
+      "loop"
+    ],
+    "undergruppe": "Flytte i teksten"
+  },
+  {
+    "id": "loop-avsnitt-ned",
+    "tittel": "Flytte markøren ned ett avsnitt",
+    "forklaring": "Ctrl+Pil ned",
+    "tags": [
+      "loop"
+    ],
+    "undergruppe": "Flytte i teksten"
+  },
+  {
+    "id": "loop-angre",
+    "tittel": "Angre den siste handlingen",
+    "forklaring": "Ctrl+Z",
+    "tags": [
+      "loop"
+    ],
+    "undergruppe": "Kopiere, lime inn og angre"
+  },
+  {
+    "id": "loop-gjoere-om",
+    "tittel": "Gjøre om den siste handlingen",
+    "forklaring": "Ctrl+Y",
+    "tags": [
+      "loop"
+    ],
+    "undergruppe": "Kopiere, lime inn og angre"
+  },
+  {
+    "id": "loop-lime-inn-tekst",
+    "tittel": "Lime inn som ren tekst, eller som formatert tekst hvis du limer inn Markdown",
+    "forklaring": "Ctrl+Skift+V",
+    "tags": [
+      "loop"
+    ],
+    "undergruppe": "Kopiere, lime inn og angre"
+  },
+  {
+    "id": "loop-kommandooverflaten",
+    "tittel": "Åpne formateringsmenyen",
+    "forklaring": "Skift+F10",
+    "tags": [
+      "loop"
+    ],
+    "undergruppe": "Menyer og ruter"
+  },
+  {
+    "id": "loop-seksprikksmenyen",
+    "tittel": "Åpne menyen med seks prikker i margen",
+    "forklaring": "Alt+Skift+F10",
+    "tags": [
+      "loop"
+    ],
+    "undergruppe": "Menyer og ruter"
+  },
+  {
+    "id": "loop-hovedomraader",
+    "tittel": "Gå mellom hovedområdene i appen (lerretet, venstre rute og topplinjen)",
+    "forklaring": "Ctrl+F6",
+    "tags": [
+      "loop"
+    ],
+    "undergruppe": "Menyer og ruter"
+  },
+  {
     "id": "onedrive-gi-det-merkede-elementet-nytt-navn",
     "tittel": "Gi det merkede elementet nytt navn",
     "forklaring": "F2",

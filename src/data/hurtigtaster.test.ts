@@ -31,13 +31,13 @@ describe('hurtigtaster.json', () => {
 
   it('lists Teams first, the other apps alphabetically with Chrome after PowerPoint, then the general sections', () => {
     const apps = GROUPS.filter(g => !GENERAL_TAGS.includes(g.tag)).map(g => g.title)
-    expect(apps).toEqual(['Teams', 'Edge', 'Excel', 'OneDrive', 'OneNote', 'Outlook', 'PowerPoint', 'Chrome', 'Word'])
+    expect(apps).toEqual(['Teams', 'Edge', 'Excel', 'Loop', 'OneDrive', 'OneNote', 'Outlook', 'PowerPoint', 'Chrome', 'Word'])
     expect(GROUPS.slice(-GENERAL_TAGS.length).map(g => g.tag)).toEqual(GENERAL_TAGS)
   })
 
   it('sorts gated apps in among the others', () => {
     const titles = hurtigtastGroups([{ tag: 'testapp', title: 'Testapp' }]).map(g => g.title)
-    expect(titles.slice(0, 10)).toEqual(['Teams', 'Edge', 'Excel', 'OneDrive', 'OneNote', 'Outlook', 'PowerPoint', 'Chrome', 'Testapp', 'Word'])
+    expect(titles.slice(0, 11)).toEqual(['Teams', 'Edge', 'Excel', 'Loop', 'OneDrive', 'OneNote', 'Outlook', 'PowerPoint', 'Chrome', 'Testapp', 'Word'])
   })
 
   it('holds one line of keys that shows at least one key', () => {
