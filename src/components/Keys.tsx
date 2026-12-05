@@ -54,20 +54,28 @@ export function KeyLegend() {
   )
 }
 
-const NOTATION: [string, string][] = [
-  ['Alt+F', 'Hold inne Alt og trykk på F'],
-  ['Alt+F, X', 'Trykk på Alt+F, slipp tastene og trykk på X'],
-  ['Fn+Pil opp', 'Erstatter Page up. Fn+Pil ned erstatter Page down.'],
-  ['Fn+Pil venstre', 'Erstatter Home. Fn+Pil høyre erstatter End.'],
-  ['00AB, Alt+X', 'I Word og Outlook: Skriv koden og trykk på Alt+X'],
-  ['Windows-tast+punktum (.)', 'I andre apper: Velg Symboler og finn tegnet'],
-]
+const ROWS = {
+  trykk: [
+    ['Alt+F', 'Hold inne Alt og trykk på F'],
+    ['Alt+F, X', 'Trykk på Alt+F, slipp tastene og trykk på X'],
+  ],
+  fn: [
+    ['Fn+Pil opp', 'Page up'],
+    ['Fn+Pil ned', 'Page down'],
+    ['Fn+Pil venstre', 'Home'],
+    ['Fn+Pil høyre', 'End'],
+  ],
+  tegn: [
+    ['00AB, Alt+X', 'I Word og Outlook: Skriv koden og trykk på Alt+X'],
+    ['Windows-tast+punktum (.)', 'I andre apper: Velg Symboler og finn tegnet'],
+  ],
+} satisfies Record<string, [string, string][]>
 
-// What «+» and «,» between keys mean.
-export function KeyNotation() {
+// Keys and what they mean, one row each.
+export function KeyNotation({ set }: { set: keyof typeof ROWS }) {
   return (
     <ul className="space-y-1.5">
-      {NOTATION.map(([keys, meaning]) => (
+      {ROWS[set].map(([keys, meaning]) => (
         <li key={keys} className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-slate-500">
           <Keys text={keys} />
           <span>{meaning}</span>

@@ -213,7 +213,7 @@ export function AltIE5OgE7() {
             >
               <div className="space-y-3 text-xs">
                 <div>
-                  <p className="text-slate-500 font-medium mb-1.5">Eksempler på søk:</p>
+                  <p className="text-slate-500 font-medium mb-1.5">Søk</p>
                   <div className="space-y-2">
                     {([
                       { kode: 'engage', beskrivelse: 'finner kategorien «Viva Engage» og alle funksjonene under den' },

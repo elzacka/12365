@@ -405,8 +405,11 @@ export function OppslagView({ ord, placeholderWords, searchLabel, examples, rese
               className="mt-1 bg-white rounded-xl border border-slate-200 shadow-sm px-4 py-3"
             >
               <div className="space-y-3 text-xs">
-                <div>
-                  <p className="text-slate-500 font-medium mb-1.5">Eksempler på søk:</p>
+                {keys && (
+                  <p className="text-slate-500">Tastene gjelder Windows med norsk tastatur og Microsoft 365 på norsk. På engelsk er noen taster annerledes, for eksempel Ctrl+B for fet skrift. På Mac og i nettleseren kan tastene være andre.</p>
+                )}
+                <div className={keys ? 'pt-2 border-t border-slate-100' : undefined}>
+                  <p className="text-slate-500 font-medium mb-1.5">Søk</p>
                   <div className="space-y-2">
                     {examples.map(({ kode, beskrivelse }) => (
                       <div key={kode} className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
@@ -418,24 +421,32 @@ export function OppslagView({ ord, placeholderWords, searchLabel, examples, rese
                     ))}
                   </div>
                 </div>
-                {keys && (
+                {keys ? (
+                  <>
+                    <div className="pt-2 border-t border-slate-100">
+                      <p className="text-slate-500 font-medium mb-1.5">Slik leser du tastene</p>
+                      <KeyLegend />
+                      <div className="mt-3">
+                        <KeyNotation set="trykk" />
+                      </div>
+                      <p className="text-slate-500 mt-1.5">Mange hurtigtaster slår noe av når du trykker på dem en gang til, for eksempel fet skrift, en rute eller mikrofonen.</p>
+                    </div>
+                    <div className="pt-2 border-t border-slate-100">
+                      <p className="text-slate-500 font-medium mb-1.5">Uten Page up, Page down, Home og End</p>
+                      <KeyNotation set="fn" />
+                      <p className="text-slate-500 mt-1.5">Du kan bruke tastene Page up, Page down, Home og End hvis tastaturet har dem.</p>
+                    </div>
+                    <div className="pt-2 border-t border-slate-100">
+                      <p className="text-slate-500 font-medium mb-1.5">Spesialtegn</p>
+                      <KeyNotation set="tegn" />
+                    </div>
+                  </>
+                ) : (
                   <div className="pt-2 border-t border-slate-100">
-                    <p className="text-slate-500 font-medium mb-1.5">Symbolene på tastene</p>
-                    <KeyLegend />
-                    <p className="text-slate-500 font-medium mt-3 mb-1">Slik trykker du</p>
-                    <p className="text-slate-500 mb-1.5">Tastene gjelder en bærbar PC med norsk tastatur uten talltastatur, og Microsoft 365 på norsk. På engelsk er noen taster annerledes, for eksempel Ctrl+B for fet skrift. Du kan bruke egne taster for Page up, Page down, Home og End hvis tastaturet har dem.</p>
-                    <p className="text-slate-500 mb-1.5">Mange hurtigtaster slår noe av når du trykker på dem en gang til, for eksempel fet skrift, en rute eller mikrofonen.</p>
-                    <KeyNotation />
+                    <p className="text-slate-500 font-medium mb-1.5">I listen</p>
+                    <p className="text-slate-500">Trykk på et oppslag for å se hele forklaringen, eller på en emneknagg (#) for å filtrere. Trykk på flere emneknagger for å se oppslagene som har alle.</p>
                   </div>
                 )}
-                <div className="pt-2 border-t border-slate-100">
-                  <p className="text-slate-500 font-medium mb-1.5">I listen</p>
-                  <p className="text-slate-500">
-                    {keys
-                      ? 'Åpne «Filtrer på app» og trykk på en app, for eksempel «Excel», for å se bare hurtigtastene i den. Trykk på den igjen for å se alle.'
-                      : 'Trykk på et oppslag for å se hele forklaringen, eller på en emneknagg (#) for å filtrere. Trykk på flere emneknagger for å se oppslagene som har alle.'}
-                  </p>
-                </div>
               </div>
             </div>
           )}

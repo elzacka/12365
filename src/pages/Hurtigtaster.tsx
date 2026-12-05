@@ -6,9 +6,9 @@ import { useMergedHurtigtaster } from '../auth/merge'
 const PLACEHOLDER_WORDS = ['handling', 'tast', 'app']
 
 const EXAMPLES: SearchExample[] = [
-  { kode: 'mikrofon', beskrivelse: 'viser alle hurtigtaster med «mikrofon» i beskrivelsen' },
-  { kode: 'skift', beskrivelse: 'viser alle hurtigtaster med Skift-tasten' },
-  { kode: 'outlook', beskrivelse: 'viser alle hurtigtaster i Outlook' },
+  { kode: 'mikrofon', beskrivelse: 'hurtigtaster med «mikrofon» i teksten' },
+  { kode: 'skift', beskrivelse: 'hurtigtaster med Skift-tasten' },
+  { kode: 'outlook', beskrivelse: 'hurtigtastene i Outlook' },
 ]
 
 export function Hurtigtaster() {
