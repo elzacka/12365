@@ -35,7 +35,7 @@ Push til `main` bygger og publiserer automatisk via GitHub Pages.
 
 ## Innhold
 
-Redigerbart innhold ligger i `public/content/` (JSON). `OM-APPEN.md` og `PERSONVERN.md` i rotmappen vises i appen gjennom en innebygd markdown-renderer.
+Redigerbart innhold ligger i `public/content/` (JSON). Du kan redigere det i et skjema i nettleseren: Kjør `npm run dev` og åpne `localhost:5173/12365/cms/` i Chrome eller Edge. `OM-APPEN.md` og `PERSONVERN.md` i rotmappen vises i appen gjennom en innebygd markdown-renderer.
 
 ## Versjonering
 

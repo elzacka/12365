@@ -1,7 +1,8 @@
-import { defineConfig } from 'vite'
+import { defineConfig, type Plugin } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import { VitePWA } from 'vite-plugin-pwa'
+import { readFileSync } from 'node:fs'
 
 // Repoet ligger på elzacka.github.io/12365/, så bygget må prefikse alle assets.
 const base = '/12365/'
@@ -36,12 +37,27 @@ const securityHeadersPlugin = {
   },
 }
 
+// Sveltia CMS at /12365/cms/, dev server only. Served raw, without the Vite
+// client, whose reload on file change would interrupt a save.
+const cmsPagePlugin: Plugin = {
+  name: 'cms-page',
+  apply: 'serve',
+  configureServer(server) {
+    server.middlewares.use(`${base}cms`, (req, res, next) => {
+      if (!['/', '/index.html'].includes(req.url?.split('?')[0] ?? '')) return next()
+      res.setHeader('Content-Type', 'text/html; charset=utf-8')
+      res.end(readFileSync('cms/index.html'))
+    })
+  },
+}
+
 export default defineConfig({
   base,
   plugins: [
     react(),
     tailwindcss(),
     securityHeadersPlugin,
+    cmsPagePlugin,
     VitePWA({
       registerType: 'prompt',
       injectRegister: false,

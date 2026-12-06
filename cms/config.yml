@@ -1,0 +1,324 @@
+# Sveltia CMS, local mode only: npm run dev, then localhost:5173/12365/cms/ in Chrome or Edge.
+# Field order must match the key order in the JSON files, or a save reorders keys.
+backend:
+  name: github
+  repo: elzacka/12365
+  branch: main
+
+media_folder: public/articles
+public_folder: articles
+
+output:
+  omit_empty_optional_fields: true
+  json:
+    indent_style: space
+    indent_size: 2
+
+collections:
+  - name: innhold
+    label: Innhold
+    files:
+      - name: kort
+        label: Appkort
+        file: public/content/cards.json
+        fields:
+          - name: kort
+            label: Kort
+            widget: list
+            root: true
+            summary: '{{navn}}'
+            fields:
+              - { name: navn, label: Navn }
+              - { name: tagline, label: Forsiden }
+              - { name: alene, label: Hva den gjør, widget: text }
+              - { name: sammen, label: Sammen med andre, widget: text }
+              - { name: fotnote, label: Fotnote, widget: text, required: false }
+              - { name: kategori, label: Kategori }
+              - { name: oppsummering, label: Oppsummering i Sammenligne }
+              - { name: overlapper, label: Overlapper med, widget: list, required: false }
+              - name: lenke
+                label: Lenke
+                widget: object
+                fields:
+                  - { name: tekst, label: Lenketekst }
+                  - { name: url, label: Adresse }
+
+      - name: artikler
+        label: Artikler
+        file: public/content/articles.json
+        fields:
+          - name: kategorier
+            label: Kategorier
+            widget: list
+            root: true
+            summary: '{{tittel}}'
+            fields:
+              - { name: id, label: Id, hint: Brukes i lenker. Endre bare hvis du vet at ingen lenker peker hit. }
+              - { name: tittel, label: Tittel }
+              - { name: beskrivelse, label: Beskrivelse }
+              - name: artikler
+                label: Artikler
+                widget: list
+                summary: '{{tittel}}'
+                fields:
+                  - { name: id, label: Id, hint: Brukes i lenker. Endre bare hvis du vet at ingen lenker peker hit. }
+                  - { name: tittel, label: Tittel }
+                  - { name: ingress, label: Ingress, widget: text }
+                  - { name: kategori, label: Kategori-id }
+                  - { name: tags, label: Søkeord, widget: list }
+                  - { name: alias, label: Andre navn, widget: list, required: false }
+                  - name: steg
+                    label: Steg
+                    widget: list
+                    summary: '{{tittel}}'
+                    fields:
+                      - { name: tittel, label: Tittel }
+                      - { name: innhold, label: Innhold, widget: markdown, modes: [raw] }
+                      - name: bilde
+                        label: Bilde
+                        widget: object
+                        required: false
+                        fields:
+                          - { name: src, label: Filsti, hint: Sti fra mappen public/ }
+                          - { name: alt, label: Alternativ tekst }
+                          - { name: bildetekst, label: Bildetekst, required: false }
+                          - { name: kreditering, label: Kreditering, required: false }
+                  - { name: relaterte, label: Relaterte artikler (id), widget: list, required: false }
+                  - { name: notat, label: Notat, widget: text, required: false }
+              - { name: kollapset, label: Lukket som standard, widget: boolean, required: false }
+
+      - name: ki-vurdering
+        label: KI-vurdering
+        file: public/content/ki-vurdering.json
+        fields:
+          - name: bokser
+            label: Mer om vurderingen
+            widget: list
+            summary: '{{tittel}}'
+            fields:
+              - { name: id, label: Id }
+              - { name: tittel, label: Tittel }
+              - { name: tekst, label: Tekst, widget: markdown, modes: [raw] }
+          - name: kort
+            label: Kort
+            widget: list
+            summary: '{{tittel}}'
+            fields:
+              - { name: id, label: Id }
+              - { name: tittel, label: Tittel }
+              - { name: farge, label: Farge }
+              - { name: sporsmal, label: Spørsmål }
+              - { name: oppsummering, label: Oppsummering }
+              - { name: etikett, label: Overskrift over eksemplene, required: false, hint: Viser «Eksempler» hvis feltet er tomt }
+              - { name: eksempler, label: Eksempler, widget: list }
+              - { name: lenke, label: Lenke under eksemplene, required: false, widget: markdown, modes: [raw] }
+              - { name: svar, label: Svar, widget: text }
+              - { name: regler, label: Regler og unntak, widget: list }
+              - { name: tiltak, label: Tiltak, widget: list, required: false }
+              - { name: tiltakUnntak, label: Hvis unntaket gjelder, widget: list, required: false }
+              - { name: kilde, label: Kilde, widget: markdown, modes: [raw] }
+
+      - name: videoer
+        label: Videoer
+        file: public/content/videos.json
+        fields:
+          - name: videoer
+            label: Videoer
+            widget: list
+            root: true
+            summary: '{{tittel}}'
+            fields:
+              - { name: id, label: Id }
+              - { name: fil, label: Videofil eller adresse }
+              - { name: tittel, label: Tittel }
+              - { name: beskrivelse, label: Beskrivelse, widget: text }
+              - { name: kilde, label: Kilde, required: false }
+              - { name: fotnote, label: Fotnote, required: false }
+              - { name: thumbnail, label: Miniatyrbilde (filsti) }
+
+      - name: kurs
+        label: Kurs
+        file: public/content/courses.json
+        fields:
+          - name: kurs
+            label: Kurs
+            widget: list
+            root: true
+            summary: '{{tittel}}'
+            fields:
+              - { name: id, label: Id }
+              - { name: tittel, label: Tittel }
+              - { name: beskrivelse, label: Beskrivelse, widget: text }
+              - { name: kilde, label: Kilde }
+              - { name: oppdatert, label: Sist oppdatert, hint: ÅÅÅÅ-MM-DD }
+              - { name: fotnote, label: Fotnote, required: false }
+              - { name: lenke, label: Adresse }
+              - { name: thumbnail, label: Miniatyrbilde (filsti) }
+
+      - name: lisenser
+        label: Lisensoversikt
+        file: public/content/license-overview.json
+        fields:
+          - { name: kilde, label: Kilde }
+          - { name: kildeUrl, label: Adresse til kilden }
+          - name: tema
+            label: Tema
+            widget: list
+            summary: '{{navn}}'
+            fields:
+              - { name: id, label: Id }
+              - { name: navn, label: Navn }
+              - { name: beskrivelse, label: Beskrivelse, widget: text }
+          - name: kategorier
+            label: Kategorier
+            widget: list
+            summary: '{{navn}}'
+            fields:
+              - { name: id, label: Id }
+              - { name: navn, label: Navn }
+              - { name: tema, label: Tema-id }
+              - name: funksjoner
+                label: Funksjoner
+                widget: list
+                summary: '{{navn}}'
+                fields:
+                  - { name: navn, label: Navn }
+                  - name: status
+                    label: Status
+                    widget: object
+                    fields:
+                      - { name: e5, label: E5 }
+                      - { name: e7, label: E7 }
+                  - { name: beskrivelse, label: Beskrivelse, widget: text }
+
+      - name: jukselapp
+        label: Jukselapp
+        file: public/content/jukselapp.json
+        fields:
+          - name: ord
+            label: Ord
+            widget: list
+            root: true
+            summary: '{{tittel}}'
+            fields:
+              - { name: id, label: Id }
+              - { name: tittel, label: Ord }
+              - { name: undertittel, label: Undertittel, required: false }
+              - { name: forklaring, label: Forklaring, widget: markdown, modes: [raw] }
+              - { name: tags, label: Emner, widget: list }
+              - { name: alias, label: Andre navn, widget: list, required: false }
+
+      - name: hurtigtaster
+        label: Hurtigtaster
+        file: public/content/hurtigtaster.json
+        fields:
+          - name: taster
+            label: Hurtigtaster
+            widget: list
+            root: true
+            summary: '{{tittel}}: {{forklaring}}'
+            fields: &hurtigtast
+              - { name: id, label: Id, hint: Brukes i lenker. Endre bare hvis du vet at ingen lenker peker hit. }
+              - { name: tittel, label: Handling }
+              - { name: forklaring, label: Taster }
+              - { name: tags, label: Gruppe, widget: list }
+              - { name: undergruppe, label: Undergruppe, required: false }
+
+  - name: laast
+    label: Låst innhold
+    files:
+      - name: kilde
+        label: Kilde for låst innhold (kjør npm run lock etterpå)
+        file: dev_only/locked-content.source.json
+        fields:
+          - name: cards
+            label: Appkort
+            widget: list
+            required: false
+            summary: '{{navn}}'
+            fields:
+            - {name: navn, label: Navn}
+            - {name: tagline, label: Forsiden}
+            - {name: alene, label: Hva den gjør, widget: text}
+            - {name: sammen, label: Sammen med andre, widget: text}
+            - {name: fotnote, label: Fotnote, widget: text, required: false}
+            - {name: kategori, label: Kategori}
+            - {name: oppsummering, label: Oppsummering i Sammenligne}
+            - {name: overlapper, label: Overlapper med, widget: list, required: false}
+            - name: lenke
+              label: Lenke
+              widget: object
+              fields:
+              - {name: tekst, label: Lenketekst}
+              - {name: url, label: Adresse}
+            - &id001 {name: laast, widget: hidden, default: true}
+          - name: articles
+            label: Artikler
+            widget: list
+            required: false
+            summary: '{{tittel}}'
+            fields:
+            - {name: id, label: Id, hint: Brukes i lenker. Endre bare hvis du vet at ingen lenker peker hit.}
+            - {name: tittel, label: Tittel}
+            - {name: beskrivelse, label: Beskrivelse}
+            - name: artikler
+              label: Artikler
+              widget: list
+              summary: '{{tittel}}'
+              fields:
+              - {name: id, label: Id, hint: Brukes i lenker. Endre bare hvis du vet at ingen lenker peker hit.}
+              - {name: tittel, label: Tittel}
+              - {name: ingress, label: Ingress, widget: text}
+              - {name: kategori, label: Kategori-id}
+              - {name: tags, label: Søkeord, widget: list}
+              - {name: alias, label: Andre navn, widget: list, required: false}
+              - name: steg
+                label: Steg
+                widget: list
+                summary: '{{tittel}}'
+                fields:
+                - {name: tittel, label: Tittel}
+                - name: innhold
+                  label: Innhold
+                  widget: markdown
+                  modes: [raw]
+                - name: bilde
+                  label: Bilde
+                  widget: object
+                  required: false
+                  fields:
+                  - {name: src, label: Filsti, hint: Sti fra mappen public/}
+                  - {name: alt, label: Alternativ tekst}
+                  - {name: bildetekst, label: Bildetekst, required: false}
+                  - {name: kreditering, label: Kreditering, required: false}
+              - {name: relaterte, label: Relaterte artikler (id), widget: list, required: false}
+              - {name: notat, label: Notat, widget: text, required: false}
+              - *id001
+            - {name: kollapset, label: Lukket som standard, widget: boolean, required: false}
+          - name: videos
+            label: Videoer
+            widget: list
+            required: false
+            summary: '{{tittel}}'
+            fields:
+            - {name: id, label: Id}
+            - {name: fil, label: Videofil eller adresse}
+            - {name: tittel, label: Tittel}
+            - {name: beskrivelse, label: Beskrivelse, widget: text}
+            - {name: kilde, label: Kilde, required: false}
+            - {name: fotnote, label: Fotnote, required: false}
+            - {name: thumbnail, label: Miniatyrbilde (filsti)}
+            - *id001
+          - name: hurtigtaster
+            label: Hurtigtaster
+            widget: list
+            required: false
+            summary: '{{tittel}}: {{forklaring}}'
+            fields: *hurtigtast
+          - name: hurtigtasterGrupper
+            label: Grupper av hurtigtaster
+            widget: list
+            required: false
+            fields:
+              - { name: tag, label: Gruppe }
+              - { name: title, label: Tittel }
