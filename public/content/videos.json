@@ -4,8 +4,6 @@
     "fil": "videos/microsoft-365-for-oss.mp4",
     "tittel": "M365 for oss",
     "beskrivelse": "En kort og lett introduksjon til M365, med eksempler på hvordan det kan gjøre arbeidshverdagen enklere.",
-    "kilde": "",
-    "fotnote": "",
     "thumbnail": "videos/thumbnails/microsoft-365-for-oss.png"
   },
   {
@@ -13,8 +11,6 @@
     "fil": "videos/microsoft-graph-grafbasert-arkitektur.mp4",
     "tittel": "Graph i M365",
     "beskrivelse": "Fra mapper til grafbasert arkitektur, og hvordan arbeidshverdagen blir mer automatisert og klar for KI.",
-    "kilde": "",
-    "fotnote": "",
     "thumbnail": "videos/thumbnails/microsoft-graph-grafbasert-arkitektur.png"
   }
 ]

@@ -61,14 +61,13 @@ export interface ArticleCategory {
   artikler: Article[]
 }
 
-// Shared text body for video and course tiles. All four fields are required so
-// JSON files keep stable placeholders; the renderer hides each field when its
-// value is the empty string.
+// Shared text body for video and course tiles. The renderer hides a missing or
+// empty field; the CMS (cms/config.yml) omits empty optional fields on save.
 export interface SeOgHorBody {
   tittel: string      // heading
   beskrivelse: string // one or two sentences under the heading
-  kilde: string       // provider or origin, e.g. "Digital Norway"
-  fotnote: string     // smaller italic note shown last
+  kilde?: string      // provider or origin, e.g. "Digital Norway"
+  fotnote?: string    // smaller italic note shown last
 }
 
 export interface Video extends SeOgHorBody {
@@ -97,7 +96,7 @@ export interface KiVurderingKort {
   lenke?: string      // front, inline markdown link under eksempler, e.g. to the official list
   svar: string        // back, what to do
   regler: string[]    // back, box «Regler og unntak»; inline markdown links allowed
-  tiltak: string[]    // back, box «Tiltak»; empty hides the box
+  tiltak?: string[]   // back, box «Tiltak»; missing or empty hides the box
   tiltakUnntak?: string[] // back, last in «Tiltak», under a divider titled «Hvis unntaket gjelder»
   kilde: string       // back, legal basis; inline markdown links to the AI Act Service Desk
 }

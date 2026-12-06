@@ -28,6 +28,7 @@
       "farge": "rod",
       "sporsmal": "Er det forbudt?",
       "oppsummering": "Formål som er så skadelige at ingen tiltak kan gjøre dem akseptable",
+      "etikett": "Hele lista",
       "eksempler": [
         "Manipulere folk med skjulte eller villedende teknikker, slik at de tar valg som kan føre til betydelig skade",
         "Utnytte at folk er sårbare på grunn av alder, funksjonsnedsettelse eller sosial eller økonomisk situasjon, slik at det kan føre til betydelig skade",
@@ -46,9 +47,7 @@
         "Forbudene gjelder uansett hvem som har laget verktøyet",
         "[Unntakene](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5) er få og snevre, for eksempel å tolke følelser av medisinske grunner eller sikkerhetsgrunner"
       ],
-      "tiltak": [],
-      "kilde": "KI-forordningen [art. 5](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5)",
-      "etikett": "Hele lista"
+      "kilde": "KI-forordningen [art. 5](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5)"
     },
     {
       "id": "hoy-risiko",

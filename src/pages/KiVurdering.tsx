@@ -126,7 +126,7 @@ export function KiVurdering() {
                     id={`ki-kort-${k.id}-bakside`}
                     sections={[
                       { tittel: 'Regler og unntak', punkter: k.regler },
-                      { tittel: 'Tiltak', punkter: k.tiltak, ...(k.tiltakUnntak && { tillegg: { tittel: 'Hvis unntaket gjelder', punkter: k.tiltakUnntak } }) },
+                      { tittel: 'Tiltak', punkter: k.tiltak ?? [], ...(k.tiltakUnntak && { tillegg: { tittel: 'Hvis unntaket gjelder', punkter: k.tiltakUnntak } }) },
                     ].filter(sec => sec.punkter.length > 0)}
                     dark
                   />

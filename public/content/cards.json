@@ -4,7 +4,6 @@
     "tagline": "Hovedinngang til arbeidsdagen din",
     "alene": "Samler chat, møter, filer og samarbeid i arbeidsrom (kanaler).",
     "sammen": "Du kan bruke de andre M365-appene herfra, også de du kjenner fra før, som Word.",
-    "fotnote": "",
     "kategori": "snakk-og-mot",
     "oppsummering": "Hovedinngang til arbeidsdagen, med møter, chat, deling og samarbeid på ett sted",
     "overlapper": [
@@ -21,7 +20,6 @@
     "tagline": "Lag video og ta opp skjermen",
     "alene": "Lager og redigerer video med ferdige maler, tekst og effekter.",
     "sammen": "Du deler videoen som lenke i Teams eller publiserer den på en SharePoint-side.",
-    "fotnote": "",
     "kategori": "visualiser",
     "oppsummering": "Lag video, ta opp skjermen og legg til tekst og effekter",
     "overlapper": [
@@ -37,7 +35,6 @@
     "tagline": "KI-chat for skriving, oppsummering og søk",
     "alene": "Følger med E5 og E7. Svarer på spørsmål og lager utkast og oppsummeringer fra nettet og fra filer og tekst du gir den. Du kan tilpasse instruksjonene, så den svarer slik du vil.",
     "sammen": "I Outlook kan den bruke e-post, kalender og møter. Med Microsoft Copilot-lisens henter den svar fra alt du har tilgang til.",
-    "fotnote": "",
     "kategori": "ki",
     "oppsummering": "KI-chat med nettsøk. Følger med E5 og E7",
     "overlapper": [
@@ -69,10 +66,8 @@
     "tagline": "Nettleser for arbeidshverdagen",
     "alene": "Har Copilot i sidepanelet og en avansert PDF-leser.",
     "sammen": "Copilot i sidepanelet kan oppsummere siden du har åpen, for eksempel en SharePoint-side.",
-    "fotnote": "",
     "kategori": "nettleser",
     "oppsummering": "Nettleser med Copilot i sidepanelet",
-    "overlapper": [],
     "lenke": {
       "tekst": "Se mulighetene",
       "url": "https://support.microsoft.com/nb-no/edge/"
@@ -100,7 +95,6 @@
     "tagline": "Spør, samle inn og få svar",
     "alene": "Samler inn svar med spørreundersøkelser, påmeldinger og enkle quizer.",
     "sammen": "Du kan analysere svarene videre i Excel.",
-    "fotnote": "",
     "kategori": "spor-og-planlegg",
     "oppsummering": "Spørreundersøkelser, påmeldinger og enkle quizer",
     "overlapper": [
@@ -116,7 +110,6 @@
     "tagline": "Oversikter som er enkle å følge opp",
     "alene": "Holder orden på saker, utstyr, oppgaver og registreringer.",
     "sammen": "Kan ligge som fane i Teams og starte flyter i Power Automate.",
-    "fotnote": "",
     "kategori": "spor-og-planlegg",
     "oppsummering": "Orden på saker, utstyr, oppgaver og registreringer",
     "overlapper": [
@@ -134,7 +127,6 @@
     "tagline": "Samme innhold, flere steder, alltid oppdatert",
     "alene": "Flere jobber i sanntid på tvers av apper. Tabeller, lister og statusoversikter holder seg oppdatert overalt der de er limt inn.",
     "sammen": "Du kan bruke komponentene som møtenotater i Teams eller lime dem inn i en Teams-chat eller en e-post i Outlook.",
-    "fotnote": "",
     "kategori": "notater-og-tavler",
     "oppsummering": "Komponenter som holder seg oppdatert på tvers av apper",
     "overlapper": [
@@ -151,7 +143,6 @@
     "tagline": "Ditt personlige hjemmeområde i M365",
     "alene": "Lagrer utkast og filer du ikke er klar til å dele.",
     "sammen": "Du deler lenker, ikke filer. Utkastet flytter du til kanalen dere samarbeider i når andre skal bidra, og den ferdige filen deler du der målgruppen har tilgang.",
-    "fotnote": "",
     "kategori": "lagre-og-del",
     "oppsummering": "Personlig lagring for utkast og filer du ikke er klar til å dele",
     "overlapper": [
@@ -167,7 +158,6 @@
     "tagline": "Alle notatene samlet",
     "alene": "Samler notater, bilder og skisser i strukturerte notatblokker.",
     "sammen": "Kan ligge som fane i en Teams-kanal.",
-    "fotnote": "",
     "kategori": "notater-og-tavler",
     "oppsummering": "Notater, bilder og skisser i strukturerte notatblokker",
     "overlapper": [
@@ -184,7 +174,6 @@
     "tagline": "E-post, kalender og møter",
     "alene": "Samler e-post, kalender, oppgaver og kontakter på ett sted.",
     "sammen": "Kobler sammen Teams-møter, Bookings og oppgaver.",
-    "fotnote": "",
     "kategori": "snakk-og-mot",
     "oppsummering": "E-post, kalender, oppgaver og kontakter samlet",
     "overlapper": [
@@ -203,7 +192,6 @@
     "tagline": "Finn folk, plasser og møterom",
     "alene": "Gir oversikt over kontorplasser, møterom og hvor kolleger skal jobbe.",
     "sammen": "Hjelper deg å planlegge arbeidsdagene i Outlook og Teams.",
-    "fotnote": "",
     "kategori": "snakk-og-mot",
     "oppsummering": "Oversikt over kontorplasser, møterom og kolleger",
     "overlapper": [
@@ -219,7 +207,6 @@
     "tagline": "Planlegg og fordel arbeid",
     "alene": "Holder styr på oppgaver, ansvar og fremdrift, fra egne gjøremål til hele prosjekter.",
     "sammen": "Flaggede e-poster fra Outlook dukker opp som oppgaver, og planer kan vises som fane i Teams-kanaler.",
-    "fotnote": "",
     "kategori": "spor-og-planlegg",
     "oppsummering": "Oppgaver, ansvar og fremdrift i team",
     "overlapper": [
@@ -238,7 +225,6 @@
     "fotnote": "Dataverse og koblinger til fagsystemer krever premiumlisens",
     "kategori": "bygg-og-automatiser",
     "oppsummering": "Nye og tilpassede apper, med eller uten koding",
-    "overlapper": [],
     "lenke": {
       "tekst": "Se mulighetene",
       "url": "https://www.microsoft.com/nb-no/power-platform/products/power-apps?market=no#tabs-pill-bar-accordian_tab1"
@@ -252,7 +238,6 @@
     "fotnote": "Robotautomatisering fra skyflyter og premiumkoblinger krever Power Automate Premium. KI-funksjonene (AI Builder) følger ikke med E5.",
     "kategori": "bygg-og-automatiser",
     "oppsummering": "Automatiserte arbeidsflyter mellom apper",
-    "overlapper": [],
     "lenke": {
       "tekst": "Se mulighetene",
       "url": "https://www.microsoft.com/nb-NO/power-platform/products/power-automate/?culture=nb-no&country=no&market=no#Features"
@@ -263,7 +248,6 @@
     "tagline": "Gjør data om til innsikt",
     "alene": "Viser data i rapporter og dashbord som gir grunnlag for raske beslutninger.",
     "sammen": "Henter data fra mange kilder, i skyen eller lokalt, og samler dem på ett sted.",
-    "fotnote": "",
     "kategori": "visualiser",
     "oppsummering": "Rapporter og dashbord som gjør data om til innsikt",
     "overlapper": [
@@ -295,7 +279,6 @@
     "tagline": "Intranett, filer og samarbeid",
     "alene": "Samler informasjon, filer og ressurser på teamområder.",
     "sammen": "Lagrer filene i Teams-kanalene.",
-    "fotnote": "",
     "kategori": "lagre-og-del",
     "oppsummering": "Lagrer teamfiler og publiserer informasjon og sider",
     "overlapper": [
@@ -331,7 +314,6 @@
     "tagline": "Del erfaringer på tvers",
     "alene": "Samler faglige fellesskap, diskusjoner og erfaringsdeling i et internt sosialt nettverk.",
     "sammen": "Supplerer Teams med åpne samtaler på tvers av virksomheten.",
-    "fotnote": "",
     "kategori": "snakk-og-mot",
     "oppsummering": "Faglige fellesskap, diskusjoner og erfaringsdeling",
     "overlapper": [
@@ -348,7 +330,6 @@
     "tagline": "Bedre oversikt over arbeidsdagen",
     "alene": "Gir personlige råd om fokusarbeid, møter, samarbeid og arbeidsvaner.",
     "sammen": "Bruker data fra Outlook, Teams og kalenderen din.",
-    "fotnote": "",
     "kategori": "laer-og-trives",
     "oppsummering": "Personlige råd om fokusarbeid, møter og arbeidsvaner",
     "overlapper": [
