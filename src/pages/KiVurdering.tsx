@@ -136,7 +136,7 @@ export function KiVurdering() {
                 <>
                   <Stripe farge={k.farge} />
                   <p className={`${LABEL} text-brand-200`}>{i + 1} · {k.tittel}</p>
-                  <p className="mt-1 text-base font-semibold text-white leading-snug">{k.svar}</p>
+                  <h3 className="mt-1 text-base font-semibold text-white leading-snug">{k.svar}</h3>
                   <CardBoxes
                     id={`ki-kort-${k.id}-bakside`}
                     sections={[
