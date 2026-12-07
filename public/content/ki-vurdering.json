@@ -50,7 +50,7 @@
       "tittel": "Høy risiko",
       "farge": "oransje",
       "sporsmal": "Står formålet på høyrisikolista?",
-      "oppsummering": "Tillatt med strenge krav, i åtte områder der KI kan skade helse, sikkerhet eller grunnleggende rettigheter",
+      "oppsummering": "Åtte områder der KI kan skade helse, sikkerhet eller grunnleggende rettigheter. Bruken er lov, men kravene er strenge.",
       "etikett": "Hele lista",
       "eksempler": [
         "**Biometri**: Identifisere folk på avstand, sortere dem etter sensitive egenskaper eller tolke følelser ut fra biometri, når det ikke er forbudt. Gjelder ikke å bekrefte at noen er den de sier, som ved innlogging",
