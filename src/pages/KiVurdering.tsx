@@ -1,4 +1,4 @@
-import { use, useState } from 'react'
+import { use, useLayoutEffect, useRef, useState } from 'react'
 import { fetchKiVurdering } from '../data/loader'
 import { FlipFrame } from '../components/FlipCard'
 import { ExpandIcon } from '../components/Icons'
@@ -96,16 +96,31 @@ function CardBoxes({ id, sections, dark }: { id: string; sections: Section[]; da
 
 export function KiVurdering() {
   const { bokser, kort } = use(fetchKiVurdering())
+  const gridRef = useRef<HTMLDivElement>(null)
+
+  // Collapsed cards share one row height (auto-rows-fr). An open box frees the rows,
+  // and the last shared height keeps the other cards from shrinking.
+  useLayoutEffect(() => {
+    const grid = gridRef.current
+    if (!grid) return
+    const ro = new ResizeObserver(() => {
+      if (grid.querySelector('[aria-expanded="true"]')) return
+      grid.style.setProperty('--ki-kort-h', `${(grid.firstElementChild as HTMLElement).offsetHeight}px`)
+    })
+    ro.observe(grid)
+    return () => ro.disconnect()
+  }, [])
 
   return (
     <main className="flex-1 bg-slate-50 px-4 pt-4 pb-8">
       <div className="max-w-2xl mx-auto">
-        <div className="grid grid-cols-1 sm:grid-cols-2 items-start gap-3">
+        <div ref={gridRef} className="grid grid-cols-1 sm:grid-cols-2 auto-rows-fr gap-3 has-[[aria-expanded=true]]:auto-rows-auto has-[[aria-expanded=true]]:items-start">
           {kort.map((k, i) => (
             <FlipFrame
               key={k.id}
               label={`Snu kort ${i + 1}, ${k.tittel}`}
               flipOnCardClick={false}
+              className="min-h-(--ki-kort-h) flex flex-col [&>.flip-card-inner]:flex-1"
               frontClassName="bg-white border border-slate-200 shadow-sm flex flex-col p-4 pt-6 text-left"
               backClassName="bg-brand-700 flex flex-col p-4 pt-6 text-left"
               front={
