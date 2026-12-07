@@ -1187,7 +1187,7 @@
   {
     "id": "datasystem",
     "tittel": "Datasystem",
-    "forklaring": "Én eller flere datamaskiner, programvare og utstyr, inkludert IoT-enheter, som er koblet sammen og kommuniserer digitalt.",
+    "forklaring": "Én eller flere datamaskiner, programvare og utstyr, inkludert IoT-enheter, som er koblet sammen og kommuniserer digitalt. IT-system er det vanligste ordet i vanlig tekst. I lov- og sikkerhetssammenheng er informasjonssystem mer presist.",
     "tags": [
       "digitalisering",
       "begrep"
@@ -2572,15 +2572,10 @@
   {
     "id": "digital-sikkerhet",
     "tittel": "Digital sikkerhet",
-    "forklaring": "Beskyttelse av alt som er sårbart fordi det er koblet til eller avhenger av informasjons- og kommunikasjonsteknologi (IKT). Regjeringen bruker begrepet synonymt med IKT-sikkerhet og cybersikkerhet. Andre avgrenser cybersikkerhet til angrep fra trusselaktører. Kilde: [Regjeringen](https://www.regjeringen.no/contentassets/c57a0733652f47688294934ffd93fc53/nasjonal-strategi-for-digital-sikkerhet.pdf).",
+    "forklaring": "Beskyttelse av alt som er sårbart fordi det er koblet til eller avhenger av IKT. Det er det norske samlebegrepet for fagfeltet, og loven om fagfeltet heter digitalsikkerhetsloven. Nasjonal strategi for digital sikkerhet bruker det om det samme som IKT-sikkerhet og cybersikkerhet. Ellers brukes de to mer avgrenset: IKT-sikkerhet viser særlig til NSMs grunnprinsipper, og cybersikkerhet er EU-rettens begrep. Kilde: [Regjeringen](https://www.regjeringen.no/contentassets/c57a0733652f47688294934ffd93fc53/nasjonal-strategi-for-digital-sikkerhet.pdf).",
     "tags": [
       "sikkerhet",
       "begrep"
-    ],
-    "alias": [
-      "IKT-sikkerhet",
-      "ICT security",
-      "Cybersecurity"
     ]
   },
   {
@@ -2635,17 +2630,14 @@
   {
     "id": "it",
     "tittel": "IT",
-    "forklaring": "Samlebetegnelse for teknologi som behandler, lagrer og overfører informasjon digitalt.",
+    "forklaring": "Informasjonsteknologi: Maskinvare, programvare og drift for å behandle, lagre og overføre informasjon digitalt. Ordet brukes gjerne smalt, som i IT-avdeling og IT-drift. Ekomloven skiller for eksempel mellom IT-utstyr og nettverksutstyr. IKT er mer presist når nettverk og kommunikasjon skal med.",
     "tags": [
       "digitalisering",
       "begrep"
     ],
     "alias": [
       "Informasjonsteknologi",
-      "IKT",
-      "Information Technology",
-      "ICT",
-      "Information and Communication Technology"
+      "Information Technology"
     ]
   },
   {
@@ -3814,7 +3806,7 @@
   {
     "id": "ki-system-ki",
     "tittel": "KI-system",
-    "forklaring": "Maskinbasert system som er konstruert for å operere med varierende grad av autonomi, som vil kunne vise tilpasningsdyktighet etter idriftsetting, og som, for eksplisitte eller implisitte mål, ut fra inndataene det mottar, utleder hvordan man genererer utdata som prediksjoner, innhold og anbefalinger, eller beslutninger som kan påvirke fysiske eller virtuelle miljøer (KI-forordningen art. 3 nr. 1).\nEU-kommisjonens retningslinjer deler definisjonen i syv hovedelementer:\n1. Maskinbasert system\n2. Designet for varierende autonomi\n3. Kan vise tilpasningsdyktighet etter idriftsetting\n4. Har eksplisitte eller implisitte mål\n5. Utleder fra input hvordan output skal genereres\n6. Output som prediksjoner, innhold, anbefalinger eller beslutninger\n7. Output kan påvirke fysiske eller virtuelle miljøer\nKilde: [Nkom](https://nkom.no/ki/regulering/definisjon-ki-system#de_syv_hovedelementene_i_definisjonen_av_kisystem).",
+    "forklaring": "Maskinbasert system som er konstruert for å operere med varierende grad av autonomi, som vil kunne vise tilpasningsdyktighet etter idriftsetting, og som, for eksplisitte eller implisitte mål, ut fra inndataene det mottar, utleder hvordan man genererer utdata som prediksjoner, innhold og anbefalinger, eller beslutninger som kan påvirke fysiske eller virtuelle miljøer (KI-forordningen art. 3 nr. 1). Det er KI-systemet, ikke modellen, som klassifiseres etter risiko. KI-modeller for allmenne formål har egne regler.\nEU-kommisjonens retningslinjer deler definisjonen i syv hovedelementer:\n1. Maskinbasert system\n2. Designet for varierende autonomi\n3. Kan vise tilpasningsdyktighet etter idriftsetting\n4. Har eksplisitte eller implisitte mål\n5. Utleder fra input hvordan output skal genereres\n6. Output som prediksjoner, innhold, anbefalinger eller beslutninger\n7. Output kan påvirke fysiske eller virtuelle miljøer\nKilde: [Nkom](https://nkom.no/ki/regulering/definisjon-ki-system#de_syv_hovedelementene_i_definisjonen_av_kisystem).",
     "tags": [
       "ki",
       "begrep"
@@ -5064,13 +5056,14 @@
   },
   {
     "id": "modell",
-    "tittel": "Modell",
-    "forklaring": "Program trent til å gjenkjenne mønstre i data og bruke dem til svar eller beslutninger.",
+    "tittel": "KI-modell",
+    "forklaring": "Program trent til å gjenkjenne mønstre i data og bruke dem til å lage utdata, for eksempel svar, prediksjoner eller beslutninger. En KI-modell er en kjernekomponent i et KI-system, men ikke et KI-system alene. KI-forordningen sier at den trenger flere komponenter, for eksempel et brukergrensesnitt, for å bli et KI-system. Kilde: [OECD](https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/03/explanatory-memorandum-on-the-updated-oecd-definition-of-an-ai-system_3c815e51/623da898-en.pdf).",
     "tags": [
       "ki",
       "begrep"
     ],
     "alias": [
+      "Modell",
       "AI model",
       "Model"
     ]
@@ -6347,7 +6340,7 @@
   {
     "id": "sårbarhet",
     "tittel": "Sårbarhet",
-    "forklaring": "Mangel på evne et system har til å tåle påkjenninger som kan føre til skader og tap. Definisjonene varierer. Her brukes risikofagets. I IT-sikkerhet er en sårbarhet en kjent svakhet som en angriper kan utnytte. Kilde: [Store norske leksikon](https://snl.no/s%C3%A5rbarhet).",
+    "forklaring": "Mangel på evne et system har til å tåle påkjenninger som kan føre til skader og tap. Definisjonene varierer. Her brukes risikofagets. I digital sikkerhet er en sårbarhet en kjent svakhet som en angriper kan utnytte. Kilde: [Store norske leksikon](https://snl.no/s%C3%A5rbarhet).",
     "tags": [
       "risiko",
       "sikkerhet",
@@ -6908,7 +6901,7 @@
   {
     "id": "sprakmodell",
     "tittel": "Språkmodell",
-    "forklaring": "KI-system trent til å forstå og generere menneskelig tekst. Store språkmodeller (LLM) er trent på enorme tekstmengder.",
+    "forklaring": "KI-modell trent til å forstå og generere menneskelig tekst. Store språkmodeller (LLM) er trent på enorme tekstmengder.",
     "tags": [
       "ki",
       "llm",
@@ -16449,6 +16442,159 @@
     "forklaring": "*Substantiv, hankjønn* (en flytmodus, flytmodusen)\n1. Tilstand der hjernen og tastaturet blir enige. Koden skriver seg nesten selv, tiden forsvinner, og kaffen blir kald uten at du merker det.\n2. *(teknisk)* Den eneste modusen som ikke finnes i Innstillinger. Du kan ikke slå den på. Du kan bare la være å slå den av.\n**Redet**\nIngen vet hvem som skjønte det først. Trolig en introvert i en kjeller som oppdaget at det ble lettere å tenke når taklampen var av. Så kom resten, én dings om gangen. I dag er nerdens rede like nøye planlagt som en fuglekasse, bare med flere ledninger.\n◦ **Dempet lys**: Taklampen er fienden. Rommet lyses i stedet opp av en LED-stripe bak skjermen, en lampe som skifter farge og et tastatur som gløder. Stemningen ligger et sted mellom romskip og akvarium.\n◦ **Støykansellerende hodetelefoner**: Verden forsvinner. Igjen er bare flytmodusmusikk: Lo-fi, filmmusikk eller seks timer med regn på et blikktak. Hodetelefonene betyr også «ikke snakk til meg». Alle forstår det.\n◦ **Gamingstol**: Ergonomi som kan måle seg med et cockpitsete. Mer justerbar enn eieren.\n◦ **Mekanisk tastatur**: Hvert tastetrykk sier klikk. Det er ikke støy. Det er fremdrift.\n◦ **Musematte**: Dekker hele pulten. Er egentlig en duk.\n◦ **Buet skjerm**: Gedigen, og eksepsjonelt snill mot øynene. Den buer seg rundt deg som en klem fra en maskin.\n◦ **Pomodoro**: En tomatformet tidtaker som bestemmer når du får lov til å reise deg. Du hører ikke på den.\n◦ **Drikke**: Databrus eller mørkbrent traktekaffe.\n**Inngang:** Gå inn i redet. Lukk døren. Hodetelefonene på.\n**Utgang:** Noen sier «har du et lite øyeblikk?». Du hadde det. Nå er det borte.\n**Kjennetegn:**\n◦ Du glemmer å spise, men husker navnet på hver variabel.\n◦ Du ser opp, og det er mørkt ute. Det var mørkt inne hele tiden, så du merket det ikke.\n◦ Du har løst problemet og vet ikke helt hvordan. Det står i commit-meldingen som «fiks».\n**Fiender:** Taklamper, møteinnkallelser, oppdateringer som krever omstart, kollegaer med «bare et kjapt spørsmål».\n**Ikke forveksle med:** *flymodus*. Men den kan hjelpe deg inn i flytmodus.\n**Motsatt:** datasint. Samme person, samme rede, bare en annen dag.\n**Kommentar fra redaktøren:** Andre bygger hytter. Nerder bygger rede med RGB-belysning. Begge deler handler om det samme: Et sted der verden er stille nok til at du kan høre deg selv tenke.",
     "tags": [
       "nerdevenn"
+    ]
+  },
+  {
+    "id": "system",
+    "tittel": "System",
+    "forklaring": "Avgrenset helhet av deler som virker sammen og til sammen gir en atferd eller betydning som delene ikke har hver for seg. Delene kan være maskinvare, programvare, data, mennesker, prosesser og tjenester. Et system har en livssyklus og noen som eier, drifter og sikrer det. Ordet brukes om det som lages, mens løsning brukes om svaret på et behov. Kilde: [SEBoK](https://sebokwiki.org/wiki/System_%28glossary%29).",
+    "tags": [
+      "digitalisering",
+      "begrep"
+    ]
+  },
+  {
+    "id": "losning",
+    "tittel": "Løsning",
+    "forklaring": "Måte å dekke ett eller flere behov på i en bestemt sammenheng. En løsning kan være et nytt system, en endring i et system, en tjeneste, en ny rutine eller flere av disse sammen. Ordet er ikke definert i lov eller i standardene for systemutvikling. Ordet blir tydelig først når du nevner hvilket behov som dekkes, og hva løsningen består av. System, tjeneste eller verktøy er mer presist hvis du bare mener det tekniske. I OT-standarden IEC 62443 er Automation Solution et definert begrep: Et styringssystem med tilhørende maskinvare og programvare, installert og konfigurert for ett bestemt anlegg. Kilde: [IIBA](https://www.iiba.org/career-resources/a-business-analysis-professionals-foundation-for-success/babok/glossary/).",
+    "tags": [
+      "digitalisering",
+      "begrep",
+      "ot"
+    ],
+    "alias": [
+      "Solution",
+      "Automation Solution"
+    ]
+  },
+  {
+    "id": "ikt",
+    "tittel": "IKT",
+    "forklaring": "Informasjons- og kommunikasjonsteknologi: IT sammen med nettverk og overføring av data. Likestillings- og diskrimineringsloven sier: «Med IKT menes teknologi og systemer av teknologi som brukes til å uttrykke, skape, omdanne, utveksle, lagre, mangfoldiggjøre og publisere informasjon, eller som på annen måte gjør informasjon anvendbar.» EU-regelverket bruker IKT om IKT-produkter, IKT-tjenester og IKT-risiko, og der er overføring av informasjon med. Ingen norsk lovdefinisjon nevner nettverk uttrykkelig, så skriv «IKT, inkludert nettverk» når det betyr noe. Kilde: [Lovdata](https://lovdata.no/lov/2017-06-16-51/§18).",
+    "tags": [
+      "digitalisering",
+      "nettverk",
+      "begrep"
+    ],
+    "alias": [
+      "Informasjons- og kommunikasjonsteknologi",
+      "ICT",
+      "Information and Communication Technology"
+    ]
+  },
+  {
+    "id": "ikt-system",
+    "tittel": "IKT-system",
+    "forklaring": "Maskinvare, programvare og tilknyttet infrastruktur. Ordet er rent teknisk. Informasjonssystem tar også med data, bruk og menneskene som bruker systemet. NSM bruker ordet i grunnprinsippene for IKT-sikkerhet, men det er sjeldent i lovverket. Kilde: [NSM](https://nsm.no/regelverk-og-hjelp/rad-og-anbefalinger/introduksjon/begreper/).",
+    "tags": [
+      "digitalisering",
+      "sikkerhet",
+      "begrep"
+    ],
+    "alias": [
+      "ICT system"
+    ]
+  },
+  {
+    "id": "informasjonssystem",
+    "tittel": "Informasjonssystem",
+    "forklaring": "IKT-system, data og tjenestene det tilbyr, bruken av dette, samt menneskers interaksjon med IKT-systemet for å støtte opp under virksomhetsprosesser. Det er lovverkets hovedord, blant annet i sikkerhetsloven og arkivlova. Digitalsikkerhetsloven bruker nettverks- og informasjonssystemer, som også omfatter elektroniske kommunikasjonsnett. Kilde: [NSM](https://nsm.no/regelverk-og-hjelp/rad-og-anbefalinger/introduksjon/begreper/).",
+    "tags": [
+      "digitalisering",
+      "sikkerhet",
+      "begrep"
+    ],
+    "alias": [
+      "Nettverks- og informasjonssystem",
+      "Information system",
+      "Network and information system"
+    ]
+  },
+  {
+    "id": "digital-losning",
+    "tittel": "Digital løsning",
+    "forklaring": "Samlebetegnelse for noe digitalt som dekker et behov, for eksempel en app, et nettsted eller en selvbetjeningstjeneste. Ordet er ikke definert i lov og passer i strategier og i tekst til innbyggere. Regelverket om universell utforming bruker IKT-løsning, som heller ikke er definert der. IT-system, informasjonssystem eller tjeneste er bedre når presisjon kreves.",
+    "tags": [
+      "digitalisering",
+      "begrep"
+    ],
+    "alias": [
+      "IKT-løsning",
+      "Digital solution"
+    ]
+  },
+  {
+    "id": "digitalt-system",
+    "tittel": "Digitalt system",
+    "forklaring": "Ikke et etablert fagbegrep, og nesten fraværende i lovverket. Bruk IT-system i vanlig tekst og informasjonssystem i lov- og sikkerhetssammenheng.",
+    "tags": [
+      "digitalisering",
+      "begrep"
+    ],
+    "alias": [
+      "Digital system"
+    ]
+  },
+  {
+    "id": "ikt-sikkerhet",
+    "tittel": "IKT-sikkerhet",
+    "forklaring": "Sikring av IKT-systemer: Maskinvare, programvare og tilknyttet infrastruktur. NSM bruker ordet i Grunnprinsipper for IKT-sikkerhet, og det står blant annet i samfunnssikkerhetsinstruksen og kraftberedskapsforskriften. Utenfor slike sammenhenger er digital sikkerhet det vanlige samlebegrepet. IT-sikkerhet er en eldre og smalere variant som nesten ikke brukes i lovverket. Kilde: [NSM](https://nsm.no/regelverk-og-hjelp/rad-og-anbefalinger/grunnprinsipper-for-ikt-sikkerhet/).",
+    "tags": [
+      "sikkerhet",
+      "begrep"
+    ],
+    "alias": [
+      "IT-sikkerhet",
+      "ICT security"
+    ]
+  },
+  {
+    "id": "cybersikkerhet",
+    "tittel": "Cybersikkerhet",
+    "forklaring": "De aktivitetene som er nødvendige for å beskytte nett- og informasjonssystemer, brukerne av slike systemer og andre personer som berøres av cybertrusler (cybersikkerhetsforordningen art. 2 nr. 1). Det er EU-rettens begrep og brukes særlig om trusler, angrep og sertifisering. Informasjonssikkerhet er bredere og dekker også uhell og feil. Kilde: [NSM](https://nsm.no/getfile.php/1314837-1766059696/NSM/Filer/Dokumenter/Cybersikkerhetsforordningen%20%28norsk%20oversettelse%29.PDF).",
+    "tags": [
+      "sikkerhet",
+      "begrep"
+    ],
+    "alias": [
+      "Cybersecurity",
+      "Cyber security"
+    ]
+  },
+  {
+    "id": "ki-verktoy",
+    "tittel": "KI-verktøy",
+    "forklaring": "Hverdagsord for et KI-system som folk bruker i arbeidet, for eksempel en KI-assistent. Ordet er ikke definert i lov eller standarder. I en vurdering etter KI-forordningen er KI-system det presise ordet.",
+    "tags": [
+      "ki",
+      "begrep"
+    ],
+    "alias": [
+      "AI tool"
+    ]
+  },
+  {
+    "id": "ki-losning",
+    "tittel": "KI-løsning",
+    "forklaring": "Hverdagsord for en helhet der KI dekker et behov: Ett eller flere KI-systemer sammen med prosesser, avtaler og opplæring. Ordet er ikke definert i lov, standarder eller forskning. I en vurdering etter KI-forordningen skjuler det hvilket KI-system som vurderes, så der er KI-system det riktige ordet.",
+    "tags": [
+      "ki",
+      "begrep"
+    ],
+    "alias": [
+      "AI solution"
+    ]
+  },
+  {
+    "id": "ki-tjeneste",
+    "tittel": "KI-tjeneste",
+    "forklaring": "KI-system som tilbys brukere som en tjeneste, ofte over nett, for eksempel en KI-samtalebot. Ordet er ikke definert i lov eller standarder.",
+    "tags": [
+      "ki",
+      "begrep"
+    ],
+    "alias": [
+      "AI service"
     ]
   }
 ]
