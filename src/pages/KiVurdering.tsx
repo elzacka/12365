@@ -127,9 +127,11 @@ export function KiVurdering() {
                 <>
                   <Stripe farge={k.farge} />
                   <p className={`${LABEL} text-brand-400`}>{i + 1} · {k.tittel}</p>
-                  {/* Two-line slot keeps the example boxes level across a two-column row. */}
-                  <h3 className="mt-1 md:min-h-[2lh] text-[0.9375rem] font-semibold text-slate-800 leading-snug">{k.sporsmal}</h3>
-                  <p className="mt-1 text-xs text-slate-600 leading-snug">{k.oppsummering}</p>
+                  {/* Room for a two-line question keeps the example boxes level across a two-column row. */}
+                  <div className="mt-1 md:min-h-[calc(2*0.9375rem*1.375+0.25rem+0.75rem*1.375)]">
+                    <h3 className="text-[0.9375rem] font-semibold text-slate-800 leading-snug">{k.sporsmal}</h3>
+                    <p className="mt-1 text-xs text-slate-600 leading-snug">{k.oppsummering}</p>
+                  </div>
                   <CardBoxes id={`ki-kort-${k.id}-forside`} sections={[{ tittel: k.etikett ?? 'Eksempler', punkter: k.eksempler, lenke: k.lenke }]} />
                 </>
               }
