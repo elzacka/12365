@@ -48,7 +48,7 @@ export function Home() {
           to="/ki-vurdering"
           icon={<ScaleIcon size={40} />}
           title="KI-vurdering"
-          tagline="Fire risikokategorier"
+          tagline="Fire kort om KI-forordningen"
           beta
           className="col-span-2 justify-self-center w-[calc(50%-0.375rem)]"
         />
