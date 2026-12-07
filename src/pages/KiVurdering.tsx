@@ -114,20 +114,20 @@ export function KiVurdering() {
   return (
     <main className="flex-1 bg-slate-50 px-4 pt-4 pb-8">
       <div className="max-w-2xl mx-auto">
-        <div ref={gridRef} className="grid grid-cols-1 sm:grid-cols-2 auto-rows-fr gap-3 has-[[aria-expanded=true]]:auto-rows-auto has-[[aria-expanded=true]]:items-start">
+        <div ref={gridRef} className="grid grid-cols-1 md:grid-cols-2 auto-rows-fr gap-3 has-[[aria-expanded=true]]:auto-rows-auto has-[[aria-expanded=true]]:items-start">
           {kort.map((k, i) => (
             <FlipFrame
               key={k.id}
               label={`Snu kort ${i + 1}, ${k.tittel}`}
               flipOnCardClick={false}
               className="min-h-(--ki-kort-h) flex flex-col [&>.flip-card-inner]:flex-1"
-              frontClassName="bg-white border border-slate-200 shadow-sm flex flex-col p-4 pt-6 text-left"
-              backClassName="bg-brand-700 flex flex-col p-4 pt-6 text-left"
+              frontClassName="bg-white border border-slate-200 shadow-sm flex flex-col px-3.5 pt-6 pb-4 text-left"
+              backClassName="bg-brand-700 flex flex-col px-3.5 pt-6 pb-4 text-left"
               front={
                 <>
                   <Stripe farge={k.farge} />
                   <p className={`${LABEL} text-brand-400`}>{i + 1} · {k.tittel}</p>
-                  <h3 className="mt-1 text-base font-semibold text-slate-800 leading-snug">{k.sporsmal}</h3>
+                  <h3 className="mt-1 text-[0.9375rem] font-semibold text-slate-800 leading-snug">{k.sporsmal}</h3>
                   <p className="mt-1 text-xs text-slate-600 leading-snug">{k.oppsummering}</p>
                   <CardBoxes id={`ki-kort-${k.id}-forside`} sections={[{ tittel: k.etikett ?? 'Eksempler', punkter: k.eksempler, lenke: k.lenke }]} />
                 </>
@@ -136,7 +136,7 @@ export function KiVurdering() {
                 <>
                   <Stripe farge={k.farge} />
                   <p className={`${LABEL} text-brand-200`}>{i + 1} · {k.tittel}</p>
-                  <h3 className="mt-1 text-base font-semibold text-white leading-snug">{k.svar}</h3>
+                  <h3 className="mt-1 text-[0.9375rem] font-semibold text-white leading-snug">{k.svar}</h3>
                   <CardBoxes
                     id={`ki-kort-${k.id}-bakside`}
                     sections={[
