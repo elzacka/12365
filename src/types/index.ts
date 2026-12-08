@@ -28,7 +28,7 @@ export interface ArticleImage {
   src: string         // path relative to BASE_URL, e.g. "articles/viva-learning-sharepoint/01-dataflow.png"
   alt: string         // screen-reader description
   bildetekst: string  // caption explaining what the image shows
-  kreditering: string // source / credit line
+  kreditering?: string // source / credit line; omitted for the app's own images
 }
 
 export interface ArticleStep {

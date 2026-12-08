@@ -63,7 +63,7 @@ export function ImageLightbox({ image, onClose }: ImageLightboxProps) {
             />
             <figcaption className="mt-3 sm:mt-4 px-3 py-2 bg-white/95 rounded-lg text-sm text-slate-700 leading-snug max-w-2xl text-center">
               {image.bildetekst}
-              <span className="block text-xs text-slate-500 mt-1">{image.kreditering}</span>
+              {image.kreditering && <span className="block text-xs text-slate-500 mt-1">{image.kreditering}</span>}
             </figcaption>
           </figure>
         </div>

@@ -492,7 +492,9 @@ export function ArticlePage() {
                         </button>
                         <figcaption className="px-3 py-2 text-xs text-slate-600 leading-snug">
                           {step.bilde.bildetekst}
-                          <span className="block text-[11px] text-slate-500 mt-1">{step.bilde.kreditering}</span>
+                          {step.bilde.kreditering && (
+                            <span className="block text-[11px] text-slate-500 mt-1">{step.bilde.kreditering}</span>
+                          )}
                         </figcaption>
                       </figure>
                     )}
