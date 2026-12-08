@@ -81,7 +81,7 @@ function StatusBadge({ status }: { status: LicenseStatus }) {
 
 export function AltIE5OgE7() {
   const data = use(fetchLicenseOverview())
-  const [license, setLicense] = useState<LicenseId>('e5')
+  const [license, setLicense] = useState<LicenseId>('e7')
   const [activeFilter, setActiveFilter] = useState<FilterId>('alle')
   const [query, setQuery] = useState('')
   const [expanded, setExpanded] = useState<Set<string>>(new Set())
