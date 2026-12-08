@@ -6,7 +6,6 @@ import { useMergedArticles } from '../auth/merge'
 import { useAuth } from '../auth/useAuth'
 import { LockModal } from '../components/LockModal'
 import { ChevronRightIcon, ExternalLinkIcon, GlassesIcon, HeartShareIcon, ZoomInIcon } from '../components/Icons'
-import { UntestedWarning } from '../components/UntestedWarning'
 import { CopyableCommand } from '../components/CopyableCommand'
 import { ImageLightbox } from '../components/ImageLightbox'
 import { useSwipe } from '../hooks/useSwipe'
@@ -534,10 +533,7 @@ export function ArticlePage() {
                   <div className="flex-1">
                     <p className="flex items-center gap-1.5 text-sm font-medium text-slate-800">
                       {relArticle.laast && (
-                        <>
-                          <GlassesIcon size={13} className="shrink-0 text-slate-400" />
-                          <UntestedWarning />
-                        </>
+                        <GlassesIcon size={13} className="shrink-0 text-slate-400" />
                       )}
                       <span>{relArticle.tittel}</span>
                     </p>

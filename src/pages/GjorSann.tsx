@@ -7,7 +7,6 @@ import { useRotatingPlaceholder } from '../hooks/useRotatingPlaceholder'
 import { useSearchShortcut } from '../hooks/useSearchShortcut'
 import { ChevronRightIcon, SearchIcon, CloseIcon, GlassesIcon } from '../components/Icons'
 import { SearchShortcutHint } from '../components/SearchShortcutHint'
-import { UntestedWarning } from '../components/UntestedWarning'
 
 const SEARCH_WORDS = ['tittel', 'innhold', 'emneknagg']
 
@@ -303,10 +302,7 @@ export function GjorSann() {
                           <div className="flex-1 min-w-0">
                             <p className="flex items-center gap-1.5 text-sm font-medium text-slate-800 leading-snug group-hover:text-brand-700 transition-colors">
                               {article.laast && (
-                                <>
-                                  <GlassesIcon size={13} className="shrink-0 text-slate-400" />
-                                  <UntestedWarning />
-                                </>
+                                <GlassesIcon size={13} className="shrink-0 text-slate-400" />
                               )}
                               <span>{article.tittel}</span>
                             </p>
