@@ -1,5 +1,5 @@
 {
-  "kilde": "Modern Work Plan Comparison Enterprise (01.11.26)",
+  "kilde": "Modern Work Plan Comparison Enterprise (01.12.26)",
   "kildeUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/education/Modern-Work-Plan-Comparison-Enterprise.pdf",
   "tema": [
     {
@@ -1414,7 +1414,7 @@
           "beskrivelse": "Vern for Windows- og Linux-servere. Hvert operativsystemmiljø, også virtuelle maskiner, trenger egen lisens."
         },
         {
-          "navn": "Microsoft Defender Experts for Hunting",
+          "navn": "Microsoft Defender Experts Hunting",
           "status": {
             "e5": "tillegg",
             "e7": "tillegg"
@@ -1422,12 +1422,12 @@
           "beskrivelse": "Microsofts sikkerhetseksperter leter aktivt etter trusler i Defender-dataene og varsler virksomheten."
         },
         {
-          "navn": "Microsoft Defender Experts for XDR",
+          "navn": "Microsoft Defender Experts MDR P1",
           "status": {
             "e5": "tillegg",
             "e7": "tillegg"
           },
-          "beskrivelse": "Microsofts sikkerhetsanalytikere overvåker, etterforsker og håndterer hendelser døgnet rundt."
+          "beskrivelse": "Microsofts sikkerhetsanalytikere overvåker, etterforsker og håndterer hendelser i Defender døgnet rundt. Trusseljakten i Defender Experts Hunting følger med."
         },
         {
           "navn": "Microsoft Defender Vulnerability Management",
@@ -1443,7 +1443,7 @@
             "e5": "tillegg",
             "e7": "tillegg"
           },
-          "beskrivelse": "Samler Defender Experts for XDR, Microsoft Incident Response og Enhanced Designated Engineering. Krever minst 1 500 lisenser."
+          "beskrivelse": "Samler Defender Experts MDR, Microsoft Incident Response og Enhanced Designated Engineering. Krever minst 1 500 lisenser."
         }
       ]
     },
@@ -1544,7 +1544,7 @@
             "e5": "inkludert",
             "e7": "inkludert"
           },
-          "beskrivelse": "Grunnpakken for identitet: Enkel pålogging (SSO), flerfaktorautentisering (MFA) og betinget tilgang."
+          "beskrivelse": "Grunnpakken for identitet: Enkel pålogging (SSO), flerfaktorautentisering (MFA) og betinget tilgang. Entra Internet Access for Microsoft Services følger med og sikrer trafikken til Microsoft 365 via Global Secure Access."
         },
         {
           "navn": "Microsoft Entra ID Plan 2",
@@ -1569,14 +1569,6 @@
             "e7": "inkludert"
           },
           "beskrivelse": "Oppdager risiko ved brukere og pålogginger ved hjelp av maskinlæring."
-        },
-        {
-          "navn": "Entra Internet Access for Microsoft Services",
-          "status": {
-            "e5": "inkludert",
-            "e7": "inkludert"
-          },
-          "beskrivelse": "Sikker nettverkstilgang til Microsoft-tjenestene (Security Service Edge for M365)."
         },
         {
           "navn": "Brukerprovisjonering",
