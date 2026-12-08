@@ -62,7 +62,7 @@ export interface ArticleCategory {
 }
 
 // Shared text body for video and course tiles. The renderer hides a missing or
-// empty field; the CMS (cms/config.yml) omits empty optional fields on save.
+// empty field; the CMS (cms/config.mjs) omits empty optional fields on save.
 export interface SeOgHorBody {
   tittel: string      // heading
   beskrivelse: string // one or two sentences under the heading

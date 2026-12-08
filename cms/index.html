@@ -8,8 +8,10 @@
   </head>
   <body>
     <script type="module">
-      import { init } from '/12365/node_modules/@sveltia/cms/dist/sveltia-cms.mjs'
-      init()
+      import CMS from '/12365/node_modules/@sveltia/cms/dist/sveltia-cms.mjs'
+      import { config, preSave } from '/12365/cms/config.mjs'
+      CMS.registerEventListener(preSave)
+      CMS.init({ config })
     </script>
   </body>
 </html>
