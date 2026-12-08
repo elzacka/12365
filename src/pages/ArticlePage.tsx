@@ -3,6 +3,8 @@ import { flushSync } from 'react-dom'
 import { useParams, Link, Navigate, useLocation } from 'react-router-dom'
 import { fetchArticles } from '../data/loader'
 import { useMergedArticles } from '../auth/merge'
+import { useAuth } from '../auth/useAuth'
+import { LockModal } from '../components/LockModal'
 import { ChevronRightIcon, ExternalLinkIcon, GlassesIcon, HeartShareIcon, ZoomInIcon } from '../components/Icons'
 import { UntestedWarning } from '../components/UntestedWarning'
 import { CopyableCommand } from '../components/CopyableCommand'
@@ -195,6 +197,8 @@ function stepForQuery(query: string, article: Article | undefined): number {
 export function ArticlePage() {
   const publicCategories = use(fetchArticles())
   const categories = useMergedArticles(publicCategories)
+  const { unlocked, restoring } = useAuth()
+  const [lockOpen, setLockOpen] = useState(false)
   const { kategoriId, artikkelId } = useParams()
   const location = useLocation()
 
@@ -320,7 +324,37 @@ export function ArticlePage() {
   if (!article || !category || article.skjult) {
     // Shared links outlive a move to another category.
     const movedTo = categories.find(k => k.artikler.some(a => a.id === artikkelId && !a.skjult))
-    return <Navigate to={movedTo ? `/gjor-sann/${movedTo.id}/${artikkelId}` : '/gjor-sann'} replace />
+    if (movedTo) return <Navigate to={`/gjor-sann/${movedTo.id}/${artikkelId}`} replace />
+    if (restoring) return null
+    if (unlocked) return <Navigate to="/gjor-sann" replace />
+    // A gated link opened while locked. Says nothing about whether the id exists.
+    return (
+      <main className="flex-1 px-4 py-8 max-w-2xl mx-auto w-full">
+        <div className="bg-white rounded-xl border border-slate-200 shadow-sm px-5 py-5">
+          <h1 className="text-lg font-semibold text-slate-800">Fant ikke veiledningen</h1>
+          <p className="mt-2 text-sm text-slate-600">
+            Noen veiledninger vises bare når innholdet er låst opp
+          </p>
+          <div className="mt-4 flex flex-wrap gap-2">
+            <button
+              type="button"
+              onClick={() => setLockOpen(true)}
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-brand-700 hover:bg-brand-800 text-white text-sm font-medium transition-colors"
+            >
+              <GlassesIcon size={18} />
+              Lås opp
+            </button>
+            <Link
+              to="/gjor-sann"
+              className="inline-flex items-center px-4 py-2 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-sm text-slate-700 transition-colors"
+            >
+              Til Gjør sånn
+            </Link>
+          </div>
+        </div>
+        {lockOpen && <LockModal onClose={() => setLockOpen(false)} />}
+      </main>
+    )
   }
 
   const related = (article.relaterte ?? []).flatMap(relId => {
@@ -337,7 +371,8 @@ export function ArticlePage() {
   const canShare = typeof navigator !== 'undefined' && 'share' in navigator
   const handleShare = () => {
     const url = `${window.location.origin}${import.meta.env.BASE_URL}gjor-sann/${category.id}/${article.id}`
-    navigator.share({ title: article.tittel, text: article.ingress, url }).catch(() => {})
+    // A gated article is shared as a bare link: its title and lead stay behind the lock.
+    navigator.share(article.laast ? { url } : { title: article.tittel, text: article.ingress, url }).catch(() => {})
   }
 
   return (

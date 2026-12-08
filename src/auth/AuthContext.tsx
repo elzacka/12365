@@ -46,20 +46,24 @@ async function openWith(saved: SavedKeys, remember: boolean): Promise<LockedCont
 
 export function AuthProvider({ children }: { children: ReactNode }) {
   const [locked, setLocked] = useState<LockedContent | null>(null)
+  const [restoring, setRestoring] = useState(true)
 
   // Auto-unlock from saved keys. Runs once on mount.
   useEffect(() => {
     let cancelled = false
     ;(async () => {
-      const saved = (await takeLegacyPassphrase()) ?? (await readKeys())
-      if (!saved) return
       try {
-        const content = await openWith(saved, true)
-        if (!cancelled) setLocked(content)
+        const saved = (await takeLegacyPassphrase()) ?? (await readKeys())
+        if (saved) {
+          const content = await openWith(saved, true)
+          if (!cancelled) setLocked(content)
+        }
       } catch {
         // The saved key no longer fits the deployed payload (rotated passphrase,
         // or the payload is unavailable). Clear it so we don't retry on every load.
         await writeKeys(null)
+      } finally {
+        if (!cancelled) setRestoring(false)
       }
     })()
     return () => {
@@ -81,11 +85,12 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const value = useMemo<AuthContextValue>(
     () => ({
       unlocked: locked !== null,
+      restoring,
       locked,
       unlock,
       lock: lockNow,
     }),
-    [locked, unlock, lockNow],
+    [locked, restoring, unlock, lockNow],
   )
 
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>
