@@ -85,4 +85,10 @@ describe('ArticlePage, gated links', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Del veiledningen' }))
     expect(share).toHaveBeenLastCalledWith(expect.objectContaining({ title: 'Åpen', text: 'Åpen ingress' }))
   })
+
+  it('shows step chips only with more than one step', async () => {
+    await renderAt('/gjor-sann/teams/apen', {})
+    expect(screen.queryByRole('navigation', { name: 'Steg-oversikt' })).toBeNull()
+    expect(screen.queryByText(/Steg 1 av 1/)).toBeNull()
+  })
 })

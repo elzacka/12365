@@ -399,32 +399,35 @@ export function ArticlePage() {
             </div>
           </header>
 
-          {/* Step overview (chips) */}
-          {/* The chip row scrolls sideways, so it must not change step. */}
-          <nav
-            ref={setChipsEl}
-            aria-label="Steg-oversikt"
-            className="relative shrink-0 flex gap-2 py-3 overflow-x-auto hide-scrollbar"
-            data-noswipe
-          >
-            {article.steg.map((_, idx) => (
-              <button
-                key={idx}
-                onClick={() => goToStep(idx)}
-                className={`flex-shrink-0 inline-flex items-center justify-center w-8 h-8 rounded-full text-xs font-medium transition-all ${
-                  idx === activeStep
-                    ? 'bg-brand-700 text-white shadow-sm'
-                    : idx < activeStep
-                    ? 'bg-brand-100 text-brand-700'
-                    : 'bg-white border border-slate-200 text-slate-500'
-                }`}
-                aria-current={idx === activeStep ? 'step' : undefined}
-                aria-label={`Gå til steg ${idx + 1} av ${totalSteps}`}
-              >
-                {idx + 1}
-              </button>
-            ))}
-          </nav>
+          {/* Step overview (chips), only with more than one step. It scrolls sideways, so it must not change step. */}
+          {totalSteps > 1 ? (
+            <nav
+              ref={setChipsEl}
+              aria-label="Steg-oversikt"
+              className="relative shrink-0 flex gap-2 py-3 overflow-x-auto hide-scrollbar"
+              data-noswipe
+            >
+              {article.steg.map((_, idx) => (
+                <button
+                  key={idx}
+                  onClick={() => goToStep(idx)}
+                  className={`flex-shrink-0 inline-flex items-center justify-center w-8 h-8 rounded-full text-xs font-medium transition-all ${
+                    idx === activeStep
+                      ? 'bg-brand-700 text-white shadow-sm'
+                      : idx < activeStep
+                      ? 'bg-brand-100 text-brand-700'
+                      : 'bg-white border border-slate-200 text-slate-500'
+                  }`}
+                  aria-current={idx === activeStep ? 'step' : undefined}
+                  aria-label={`Gå til steg ${idx + 1} av ${totalSteps}`}
+                >
+                  {idx + 1}
+                </button>
+              ))}
+            </nav>
+          ) : (
+            <div aria-hidden="true" className="shrink-0 h-3" />
+          )}
 
           {/* Step content. On touch devices the edge of a card behind it marks
               each side there is a step to swipe to. */}
@@ -448,7 +451,7 @@ export function ArticlePage() {
                 >
                   <div className="flex items-center px-4 py-3 bg-brand-50 border-b border-brand-100">
                     <h2 className="text-base font-semibold text-slate-800 leading-snug">
-                      <span className="sr-only">Steg {idx + 1} av {totalSteps}: </span>
+                      {totalSteps > 1 && <span className="sr-only">Steg {idx + 1} av {totalSteps}: </span>}
                       {applyHighlight(step.tittel, hl)}
                     </h2>
                   </div>
