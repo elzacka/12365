@@ -1689,6 +1689,19 @@
     ]
   },
   {
+    "id": "etterlevelsesgjeld",
+    "tittel": "Etterlevelsesgjeld",
+    "forklaring": "Krav fra lover, regler og interne retningslinjer som en virksomhet har skjøvet foran seg. Gjelden vokser over tid, som teknisk gjeld: Jo lenger kravene venter, desto dyrere blir det å oppfylle dem, og desto større blir risikoen for avvik og sanksjoner. Ordet er ikke definert i lov eller standarder.",
+    "tags": [
+      "personvern",
+      "sikkerhet",
+      "begrep"
+    ],
+    "alias": [
+      "Compliance debt"
+    ]
+  },
+  {
     "id": "eus-ki-forordning",
     "tittel": "KI-forordningen",
     "forklaring": "EUs risikobaserte regelverk for kunstig intelligens, forordning (EU) 2024/1689, endret ved forordning (EU) 2026/1744. Forordningen er EØS-relevant, men gjelder ikke i Norge før den er tatt inn i EØS-avtalen. Den skal gjennomføres i norsk rett gjennom KI-loven.",
@@ -1829,6 +1842,30 @@
     "alias": [
       "Cognitive sloth",
       "Cognitive surrender"
+    ]
+  },
+  {
+    "id": "kognitiv-gjeld",
+    "tittel": "Kognitiv gjeld",
+    "forklaring": "Svekket forståelse som bygger seg opp når KI gjør mer av arbeidet. Utviklere og team mister oversikten over hvordan og hvorfor løsningene virker, og dermed kontrollen over dem. Teknisk gjeld ligger i koden, kognitiv gjeld i hodene til dem som jobber med den. En studie fra MIT bruker begrepet om enkeltpersoner: Hjernen jobber mindre og husker mindre av teksten når KI skriver for deg. Kilde: [Margaret-Anne Storey](https://margaretstorey.com/blog/2026/02/09/cognitive-debt/), [MIT Media Lab](https://www.media.mit.edu/publications/your-brain-on-chatgpt/).",
+    "tags": [
+      "ki",
+      "begrep"
+    ],
+    "alias": [
+      "Cognitive debt"
+    ]
+  },
+  {
+    "id": "forstaelsesgjeld",
+    "tittel": "Forståelsesgjeld",
+    "forklaring": "Gapet mellom det KI lager, og det menneskene faktisk forstår av det. Jo større gapet er, desto vanskeligere er det å kontrollere og videreutvikle løsningen. Brukes ofte om hverandre med kognitiv gjeld. Kilde: [kode24](https://www.kode24.no/artikkel/advarer-mot-forstaelses-gjeld/280011), [Digital Norway](https://digitalnorway.com/aktuelt/ma-du-forsta-hva-ki-gjor-for-deg-slik-handterer-du-forstaelsesgjeld).",
+    "tags": [
+      "ki",
+      "begrep"
+    ],
+    "alias": [
+      "Comprehension debt"
     ]
   },
   {
@@ -15458,6 +15495,19 @@
     ],
     "alias": [
       "Technical property management"
+    ]
+  },
+  {
+    "id": "teknisk-gjeld",
+    "tittel": "Teknisk gjeld",
+    "forklaring": "Svakheter og kompromisser i tekniske løsninger som gjør et IT-system dyrere og mer arbeidskrevende å vedlikeholde og videreutvikle. Gjelden oppstår ofte når noen velger raske og billige løsninger fremfor dem som er best på lang sikt. Programmereren Ward Cunningham innførte begrepet i 1992. Kilde: [Store norske leksikon](https://snl.no/teknisk_gjeld).",
+    "tags": [
+      "programmering",
+      "digitalisering",
+      "begrep"
+    ],
+    "alias": [
+      "Technical debt"
     ]
   },
   {
