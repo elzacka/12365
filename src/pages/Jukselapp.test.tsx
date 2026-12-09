@@ -11,6 +11,7 @@ const ORD: Oppslag[] = [
   { id: 'e', tittel: 'Epsilon', forklaring: 'Kilde.', tags: ['analyse'] },
   { id: 'd', tittel: 'Delta', forklaring: 'Femte med en lang forklaring om noe helt annet. Kilde.', tags: ['analyse'] },
   { id: 'k', tittel: 'Kildekritikk', forklaring: 'Sjette.', tags: ['analyse'] },
+  { id: 'z', tittel: 'Zeta', forklaring: 'Sjuende.', kilde: 'SNL', tags: ['annet'], alias: ['Z'], seOgsa: ['b'] },
 ]
 
 // One stable promise: `use()` suspends again on every new one.
@@ -82,5 +83,17 @@ describe('Jukselapp', () => {
     await renderPage()
     fireEvent.change(screen.getByRole('searchbox'), { target: { value: 'G' } })
     expect(summary()).toBe('1 treff på «G»')
+  })
+
+  it('shows source, other names and «Se også» under the text, and opens the related entry', async () => {
+    await renderPage()
+    fireEvent.change(screen.getByRole('searchbox'), { target: { value: 'zeta' } })
+    expand('Zeta')
+    const meta = document.querySelector('#ord-body-z dl')?.textContent
+    expect(meta).toBe('Kilde: SNLOgså kalt: ZSe også: Beta')
+
+    fireEvent.click(screen.getByRole('button', { name: 'Beta' }))
+    expect(screen.getByRole('searchbox')).toHaveValue('')
+    expect(screen.getByRole('button', { name: /^Beta/ })).toHaveAttribute('aria-expanded', 'true')
   })
 })

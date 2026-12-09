@@ -156,13 +156,17 @@ export interface OppslagGroup {
 }
 
 // `tittel` is the most established form; `undertittel` holds its acronym for
-// search only. `alias` makes an entry findable by other names and shows as «Også:».
+// search only. `alias` makes an entry findable by other names and shows as «Også kalt:».
+// `kilde`, `nettsted` (inline markup) and `seOgsa` (entry ids) show as label lines under `forklaring`.
 export interface Oppslag {
   id: string
   tittel: string
   undertittel?: string
   forklaring: string
+  kilde?: string
+  nettsted?: string
   tags: string[]
   alias?: string[]
+  seOgsa?: string[]
   undergruppe?: string
 }

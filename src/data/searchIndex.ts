@@ -45,7 +45,7 @@ export function buildIndex(ord: Oppslag[]): MiniSearch<IndexedOrd> {
       tittel: o.tittel,
       undertittel: o.undertittel ?? '',
       alias: (o.alias ?? []).join(' '),
-      forklaring: stripLinks(o.forklaring),
+      forklaring: stripLinks([o.forklaring, o.kilde, o.nettsted].filter(Boolean).join('\n')),
       tags: o.tags.join(' '),
     }))
   )

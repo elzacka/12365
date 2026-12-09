@@ -221,9 +221,15 @@ export const config = {
             id(),
             { name: 'tittel', label: 'Ord' },
             { name: 'undertittel', label: 'Forkortelse', required: false, hint: 'Vises ikke, men gir treff i søket' },
-            markupText('forklaring', 'Forklaring', `${INLINE}. Tom linje mellom avsnitt`),
+            markupText('forklaring', 'Forklaring', `${INLINE}. Tom linje mellom avsnitt. Bare setninger: kilde, nettsted og henvisninger har egne felt`),
+            { name: 'kilde', label: 'Kilde', required: false, hint: `${INLINE}. Uten punktum` },
+            { name: 'nettsted', label: 'Nettsted', required: false, hint: `${INLINE}. Uten punktum` },
             { name: 'tags', label: 'Emner', widget: 'list' },
-            { name: 'alias', label: 'Også', widget: 'list', required: false },
+            { name: 'alias', label: 'Også kalt', widget: 'list', required: false },
+            {
+              name: 'seOgsa', label: 'Se også', widget: 'relation', multiple: true, required: false,
+              collection: 'innhold', file: 'jukselapp', value_field: 'ord.*.id', display_fields: ['ord.*.tittel'],
+            },
           ], { root: true })],
         },
         {

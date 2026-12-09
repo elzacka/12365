@@ -1,4 +1,4 @@
-import { Fragment, memo, useState, useMemo, useEffect, useCallback, useId, useRef } from 'react'
+import { Fragment, memo, useState, useMemo, useEffect, useCallback, useId, useRef, type ReactNode } from 'react'
 import { buildIndex, searchOrd } from '../data/searchIndex'
 import { useRotatingPlaceholder } from '../hooks/useRotatingPlaceholder'
 import { useSearchShortcut } from '../hooks/useSearchShortcut'
@@ -272,6 +272,8 @@ export function OppslagView({ ord, placeholderWords, searchLabel, examples, rese
                   keys={keys}
                   expandedId={expandedId}
                   onExpand={handleExpand}
+                  onOpen={handleOpen}
+                  byId={byId}
                   onTagClick={handleTagClick}
                   activeTags={activeTags}
                 />
@@ -286,6 +288,17 @@ export function OppslagView({ ord, placeholderWords, searchLabel, examples, rese
   const handleExpand = useCallback((id: string) => {
     setExpandedId(prev => (prev === id ? null : id))
   }, [])
+
+  // «Se også» may point outside the current search or filter: clear both, then open the entry.
+  const handleOpen = useCallback((id: string) => {
+    setQuery('')
+    setTags([])
+    setExpandedId(id)
+    // A click flushes the state before the next frame, so the cleared list holds the entry by then.
+    requestAnimationFrame(() => {
+      document.getElementById(`ord-${id}`)?.scrollIntoView({ block: 'start' })
+    })
+  }, [setTags])
 
   // The clicked entry has the tag, so it stays in the filtered list: keep it
   // open and in view so more tags can be picked from it.
@@ -567,6 +580,8 @@ export function OppslagView({ ord, placeholderWords, searchLabel, examples, rese
               keys={keys}
               expandedId={expandedId}
               onExpand={handleExpand}
+              onOpen={handleOpen}
+              byId={byId}
               onTagClick={handleTagClick}
               activeTags={activeTags}
             />
@@ -618,6 +633,8 @@ interface OppslagListProps {
   keys: boolean
   expandedId: string | null
   onExpand: (id: string) => void
+  onOpen: (id: string) => void
+  byId: Map<string, Oppslag>
   onTagClick: (id: string, tag: string) => void
   activeTags: string[]
 }
@@ -625,7 +642,7 @@ interface OppslagListProps {
 // Only the open row shows tags: the rest keep a stable prop and skip re-rendering.
 const NO_TAGS: string[] = []
 
-function OppslagList({ ord, keys, expandedId, onExpand, onTagClick, activeTags }: OppslagListProps) {
+function OppslagList({ ord, keys, expandedId, onExpand, onOpen, byId, onTagClick, activeTags }: OppslagListProps) {
   return (
     <div className="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden">
       {ord.map((o, idx) => (
@@ -637,6 +654,8 @@ function OppslagList({ ord, keys, expandedId, onExpand, onTagClick, activeTags }
             ord={o}
             isExpanded={expandedId === o.id}
             onExpand={onExpand}
+            onOpen={onOpen}
+            byId={byId}
             onTagClick={onTagClick}
             activeTags={expandedId === o.id ? activeTags : NO_TAGS}
             withBorder={idx < ord.length - 1}
@@ -712,17 +731,30 @@ interface OppslagRowProps {
   ord: Oppslag
   isExpanded: boolean
   onExpand: (id: string) => void
+  onOpen: (id: string) => void
+  byId: Map<string, Oppslag>
   onTagClick: (id: string, tag: string) => void
   activeTags: string[]
   withBorder: boolean
 }
 
-const OppslagRow = memo(function OppslagRow({ ord, isExpanded, onExpand, onTagClick, activeTags, withBorder }: OppslagRowProps) {
+function MetaLine({ label, children }: { label: string; children: ReactNode }) {
+  return (
+    <div>
+      <dt className="inline font-medium">{label}: </dt>
+      <dd className="inline">{children}</dd>
+    </div>
+  )
+}
+
+const OppslagRow = memo(function OppslagRow({ ord, isExpanded, onExpand, onOpen, byId, onTagClick, activeTags, withBorder }: OppslagRowProps) {
   const previewText = useMemo(() => {
     const firstLine = stripLinks(ord.forklaring.split('\n')[0])
     return firstLine.length > 140 ? firstLine.slice(0, 140).trim() + '…' : firstLine
   }, [ord.forklaring])
   const aliases = visibleAliases(ord)
+  const related = (ord.seOgsa ?? []).flatMap(id => byId.get(id) ?? [])
+  const hasMeta = Boolean(ord.kilde || ord.nettsted || aliases.length || related.length)
 
   return (
     <div
@@ -758,11 +790,28 @@ const OppslagRow = memo(function OppslagRow({ ord, isExpanded, onExpand, onTagCl
                 <p key={i}>{parseInline(line)}</p>
               ))}
           </div>
-          {aliases.length > 0 && (
-            <p className="mt-3 text-xs text-slate-500">
-              <span className="font-medium">Også: </span>
-              {aliases.join(', ')}
-            </p>
+          {hasMeta && (
+            <dl className="mt-3 space-y-1 text-xs text-slate-500">
+              {ord.kilde && <MetaLine label="Kilde">{parseInline(ord.kilde)}</MetaLine>}
+              {ord.nettsted && <MetaLine label="Nettsted">{parseInline(ord.nettsted)}</MetaLine>}
+              {aliases.length > 0 && <MetaLine label="Også kalt">{aliases.join(', ')}</MetaLine>}
+              {related.length > 0 && (
+                <MetaLine label="Se også">
+                  {related.map((r, i) => (
+                    <Fragment key={r.id}>
+                      {i > 0 && ', '}
+                      <button
+                        type="button"
+                        onClick={() => onOpen(r.id)}
+                        className="text-brand-400 hover:text-brand-600 transition-colors"
+                      >
+                        {r.tittel}
+                      </button>
+                    </Fragment>
+                  ))}
+                </MetaLine>
+              )}
+            </dl>
           )}
           {ord.tags.length > 0 && (
             <div className="flex flex-wrap gap-1.5 mt-3">
