@@ -1691,7 +1691,7 @@
   {
     "id": "etterlevelsesgjeld",
     "tittel": "Etterlevelsesgjeld",
-    "forklaring": "Oppsamlede, uløste avvik og mangler i en virksomhets etterlevelse av lover, forskrifter, bransjestandarder eller interne retningslinjer. KI kan forsterke risikoen. Et eksempel er flytting fra filserver til M365: Dokumenter som skulle vært slettet eller lagret et annet sted, blir med over. Copilot finner og bruker alt brukeren har tilgang til, og kan dermed hente frem personopplysninger eller utdatert innhold i svarene sine. Kilde: Ukjent. Se også: *Teknisk gjeld*.",
+    "forklaring": "Oppsamlede, uløste avvik og mangler i en virksomhets etterlevelse av lover, forskrifter, bransjestandarder eller interne retningslinjer. KI kan forsterke risikoen. Et eksempel er flytting fra filserver til M365: Copilot henter og bruker alt du har tilgang til, inkludert dokumenter som burde vært slettet eller flyttet. Dermed kan den dra frem utdatert informasjon, personopplysninger eller annet som skulle vært skjermet, og legge dette til grunn for svarene og oppgavene den utfører. Kilde: Ukjent. Se også: Teknisk gjeld.",
     "tags": [
       "personvern",
       "sikkerhet",
