@@ -109,7 +109,7 @@ function renderBlock(block: string, idx: number, hl: string): ReactNode {
       else if (sub && items.length > 0) items[items.length - 1].children.push(sub[1])
     }
     return (
-      <ol key={idx} className="space-y-1 list-none pl-0">
+      <ol key={idx} className="space-y-0.5 leading-snug list-none pl-0">
         {items.map((item, i) => (
           <li key={i} className="flex gap-2.5">
             <span

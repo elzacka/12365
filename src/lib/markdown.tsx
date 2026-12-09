@@ -35,7 +35,7 @@ function renderBlock(block: string, idx: number): ReactNode {
     return (
       <BulletList
         key={`ul-${idx}`}
-        className="my-3 text-sm text-slate-700 leading-relaxed"
+        className="my-3 text-sm text-slate-700"
         items={items.map(item => parseInline(item))}
       />
     )
@@ -46,7 +46,7 @@ function renderBlock(block: string, idx: number): ReactNode {
     return (
       <ol
         key={`ol-${idx}`}
-        className="list-decimal pl-5 space-y-1 my-3 text-sm text-slate-700 leading-relaxed"
+        className="list-decimal pl-5 space-y-0.5 my-3 text-sm text-slate-700 leading-snug"
       >
         {items.map((item, i) => (
           <li key={`ol-${idx}-${i}`}>{parseInline(item)}</li>

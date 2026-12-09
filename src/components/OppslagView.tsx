@@ -805,7 +805,7 @@ const OppslagRow = memo(function OppslagRow({ ord, isExpanded, onExpand, onOpen,
               if (typeof b === 'string') return <p key={i}>{parseInline(b)}</p>
               if (!b.ordered) return <BulletList key={i} items={b.items.map(l => parseInline(l))} />
               return (
-                <ol key={i} className="space-y-1 list-decimal pl-5">
+                <ol key={i} className="space-y-0.5 leading-snug list-decimal pl-5">
                   {b.items.map((l, j) => <li key={j}>{parseInline(l)}</li>)}
                 </ol>
               )
