@@ -1691,7 +1691,7 @@
   {
     "id": "etterlevelsesgjeld",
     "tittel": "Etterlevelsesgjeld",
-    "forklaring": "Krav fra lover, regler og interne retningslinjer som en virksomhet har skjøvet foran seg. Gjelden vokser over tid, som teknisk gjeld: Jo lenger kravene venter, desto dyrere blir det å oppfylle dem, og desto større blir risikoen for avvik og sanksjoner. Ordet er ikke definert i lov eller standarder.",
+    "forklaring": "Oppsamlede, uløste avvik og mangler i en virksomhets etterlevelse av lover, forskrifter, bransjestandarder eller interne retningslinjer. Ordet er laget etter mønster av *teknisk gjeld*: Jo lenger manglene står, desto dyrere blir de å rette. Kilde: Ukjent.",
     "tags": [
       "personvern",
       "sikkerhet",
@@ -1866,6 +1866,16 @@
     ],
     "alias": [
       "Comprehension debt"
+    ]
+  },
+  {
+    "id": "whiteboard-defense",
+    "tittel": "Whiteboard defense",
+    "forklaring": "Metode der alle i et team skal kunne gå til en tavle og tegne hvordan systemet virker. Brukes for å holde kognitiv gjeld nede når KI lager mye av løsningen. Kilde: [Digital Norway](https://digitalnorway.com/aktuelt/ma-du-forsta-hva-ki-gjor-for-deg-slik-handterer-du-forstaelsesgjeld).",
+    "tags": [
+      "ki",
+      "programmering",
+      "metode"
     ]
   },
   {
@@ -16159,6 +16169,18 @@
     ],
     "alias": [
       "Generation 6: Transparent and Eco-Conscious"
+    ]
+  },
+  {
+    "id": "gevinstrealisering",
+    "tittel": "Gevinstrealisering",
+    "forklaring": "Prosess som skal sikre at et prosjekt når effektmålene sine. En gevinst er en effekt som minst én interessent ser som positiv, for eksempel spart tid eller bedre kvalitet. I staten er gevinstrealisering en del av nyttestyring. Kilde: [Store norske leksikon](https://snl.no/gevinstrealisering_-_prosjektledelse).",
+    "tags": [
+      "digitalisering",
+      "metode"
+    ],
+    "alias": [
+      "Benefits realisation"
     ]
   },
   {
