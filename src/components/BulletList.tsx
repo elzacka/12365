@@ -4,7 +4,7 @@ export function BulletDot() {
   return (
     <span
       aria-hidden="true"
-      className="flex-shrink-0 mt-[0.55em] w-1.5 h-1.5 rounded-full bg-current"
+      className="flex-shrink-0 mt-[0.62em] w-1 h-1 rounded-full bg-current"
     />
   )
 }
