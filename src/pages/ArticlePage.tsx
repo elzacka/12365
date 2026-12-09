@@ -6,6 +6,7 @@ import { useMergedArticles } from '../auth/merge'
 import { useAuth } from '../auth/useAuth'
 import { LockModal } from '../components/LockModal'
 import { ChevronRightIcon, ExternalLinkIcon, GlassesIcon, HeartShareIcon, ZoomInIcon } from '../components/Icons'
+import { BulletList } from '../components/BulletList'
 import { CopyableCommand } from '../components/CopyableCommand'
 import { ImageLightbox } from '../components/ImageLightbox'
 import { useSwipe } from '../hooks/useSwipe'
@@ -78,15 +79,6 @@ function parseInline(text: string, hl: string): ReactNode[] {
   })
 }
 
-function BulletDot() {
-  return (
-    <span
-      aria-hidden="true"
-      className="flex-shrink-0 mt-[0.55em] w-1.5 h-1.5 rounded-full bg-slate-400"
-    />
-  )
-}
-
 function renderBlock(block: string, idx: number, hl: string): ReactNode {
   const lines = block.split('\n')
 
@@ -102,14 +94,7 @@ function renderBlock(block: string, idx: number, hl: string): ReactNode {
   // Bullet list: every line starts with ◦
   if (lines.every(l => /^◦\s+/.test(l))) {
     return (
-      <ul key={idx} className="space-y-1 list-none pl-0">
-        {lines.map((l, i) => (
-          <li key={i} className="flex gap-2.5">
-            <BulletDot />
-            <span className="flex-1 min-w-0">{parseInline(l.replace(/^◦\s+/, ''), hl)}</span>
-          </li>
-        ))}
-      </ul>
+      <BulletList key={idx} items={lines.map(l => parseInline(l.replace(/^◦\s+/, ''), hl))} />
     )
   }
 
@@ -124,7 +109,7 @@ function renderBlock(block: string, idx: number, hl: string): ReactNode {
       else if (sub && items.length > 0) items[items.length - 1].children.push(sub[1])
     }
     return (
-      <ol key={idx} className="space-y-[5px] list-none pl-0">
+      <ol key={idx} className="space-y-1 list-none pl-0">
         {items.map((item, i) => (
           <li key={i} className="flex gap-2.5">
             <span
@@ -136,14 +121,7 @@ function renderBlock(block: string, idx: number, hl: string): ReactNode {
             <div className="flex-1 min-w-0">
               <div>{parseInline(item.text, hl)}</div>
               {item.children.length > 0 && (
-                <ul className="mt-2 space-y-[3px] list-none">
-                  {item.children.map((c, j) => (
-                    <li key={j} className="flex gap-2.5">
-                      <BulletDot />
-                      <span className="flex-1 min-w-0">{parseInline(c, hl)}</span>
-                    </li>
-                  ))}
-                </ul>
+                <BulletList className="mt-1" items={item.children.map(c => parseInline(c, hl))} />
               )}
             </div>
           </li>

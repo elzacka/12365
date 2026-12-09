@@ -6,7 +6,26 @@ import { SearchIcon, CloseIcon, ChevronRightIcon } from './Icons'
 import { SearchShortcutHint } from './SearchShortcutHint'
 import { KeyLegend, KeyNotation, Keys } from './Keys'
 import { parseInline, stripLinks } from '../lib/inline'
+import { BulletList } from './BulletList'
 import type { Oppslag, OppslagGroup } from '../types'
+
+// Lines of `forklaring`: a paragraph each; consecutive «◦ » or «1. » lines one list.
+type Block = string | { ordered: boolean; items: string[] }
+
+function forklaringBlocks(text: string): Block[] {
+  const blocks: Block[] = []
+  for (const line of text.split('\n').map(l => l.trim()).filter(Boolean)) {
+    const bullet = line.match(/^◦\s+(.*)$/)?.[1]
+    const numbered = line.match(/^\d+\.\s+(.*)$/)?.[1]
+    const item = bullet ?? numbered
+    const ordered = numbered !== undefined
+    const last = blocks[blocks.length - 1]
+    if (item === undefined) blocks.push(line)
+    else if (typeof last === 'object' && last.ordered === ordered) last.items.push(item)
+    else blocks.push({ ordered, items: [item] })
+  }
+  return blocks
+}
 
 function firstLetter(s: string): string {
   return s.charAt(0).toLocaleUpperCase('nb')
@@ -782,13 +801,15 @@ const OppslagRow = memo(function OppslagRow({ ord, isExpanded, onExpand, onOpen,
           className="px-4 pb-4 pt-0 text-sm text-slate-700 leading-relaxed"
         >
           <div className="space-y-2">
-            {ord.forklaring
-              .split('\n')
-              .map(l => l.trim())
-              .filter(Boolean)
-              .map((line, i) => (
-                <p key={i}>{parseInline(line)}</p>
-              ))}
+            {forklaringBlocks(ord.forklaring).map((b, i) => {
+              if (typeof b === 'string') return <p key={i}>{parseInline(b)}</p>
+              if (!b.ordered) return <BulletList key={i} items={b.items.map(l => parseInline(l))} />
+              return (
+                <ol key={i} className="space-y-1 list-decimal pl-5">
+                  {b.items.map((l, j) => <li key={j}>{parseInline(l)}</li>)}
+                </ol>
+              )
+            })}
           </div>
           {hasMeta && (
             <dl className="mt-3 space-y-1 text-xs text-slate-500">

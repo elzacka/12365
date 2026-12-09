@@ -1,5 +1,6 @@
 import { use, useLayoutEffect, useRef, useState } from 'react'
 import { fetchKiVurdering } from '../data/loader'
+import { BulletList } from '../components/BulletList'
 import { FlipFrame } from '../components/FlipCard'
 import { ExpandIcon } from '../components/Icons'
 import { Markdown } from '../lib/markdown'
@@ -76,16 +77,12 @@ function CardBoxes({ id, sections, dark }: { id: string; sections: Section[]; da
       </div>
       {shown && (
         <div id={`${id}-${open}`} className={`pb-1 text-xs leading-snug ${dark ? `text-white ${DARK_LINKS}` : 'text-slate-600'}`}>
-          <ul className="list-disc pl-4 space-y-1.5">
-            {shown.punkter.map(p => <li key={p}>{parseInline(p)}</li>)}
-          </ul>
+          <BulletList items={shown.punkter.map(p => parseInline(p))} />
           {shown.lenke && <p className="mt-2">{parseInline(shown.lenke)}</p>}
           {shown.tillegg && (
             <div className={`mt-3 pt-2 border-t ${dark ? 'border-white/15' : 'border-slate-200'}`}>
               <p className={`${LABEL} ${dark ? 'text-brand-200' : 'text-slate-500'}`}>{shown.tillegg.tittel}</p>
-              <ul className="mt-1.5 list-disc pl-4 space-y-1.5">
-                {shown.tillegg.punkter.map(p => <li key={p}>{parseInline(p)}</li>)}
-              </ul>
+              <BulletList className="mt-1.5" items={shown.tillegg.punkter.map(p => parseInline(p))} />
             </div>
           )}
         </div>

@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react'
+import { BulletList } from '../components/BulletList'
 import { parseInline } from './inline'
 
 // Minimal markdown for «Om» and «Personvern»: #–####, lists, `---` rule, inline from inline.tsx.
@@ -32,14 +33,11 @@ function renderBlock(block: string, idx: number): ReactNode {
   if (lines.every(l => /^[-*]\s+/.test(l))) {
     const items = lines.map(l => l.replace(/^[-*]\s+/, ''))
     return (
-      <ul
+      <BulletList
         key={`ul-${idx}`}
-        className="list-disc pl-5 space-y-1.5 my-3 text-sm text-slate-700 leading-relaxed"
-      >
-        {items.map((item, i) => (
-          <li key={`ul-${idx}-${i}`}>{parseInline(item)}</li>
-        ))}
-      </ul>
+        className="my-3 text-sm text-slate-700 leading-relaxed"
+        items={items.map(item => parseInline(item))}
+      />
     )
   }
 
@@ -48,7 +46,7 @@ function renderBlock(block: string, idx: number): ReactNode {
     return (
       <ol
         key={`ol-${idx}`}
-        className="list-decimal pl-5 space-y-1.5 my-3 text-sm text-slate-700 leading-relaxed"
+        className="list-decimal pl-5 space-y-1 my-3 text-sm text-slate-700 leading-relaxed"
       >
         {items.map((item, i) => (
           <li key={`ol-${idx}-${i}`}>{parseInline(item)}</li>
