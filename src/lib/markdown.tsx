@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react'
 import { parseInline } from './inline'
 
-// Minimal markdown for «Om» and «Personvern»: #–####, lists, inline from inline.tsx.
+// Minimal markdown for «Om» and «Personvern»: #–####, lists, `---` rule, inline from inline.tsx.
 // A paragraph starting with <sup> is a footnote; one with every line starting with `> ` is muted. No dependencies; for more, use react-markdown.
 
 const headingClasses: Record<number, string> = {
@@ -26,6 +26,8 @@ function renderBlock(block: string, idx: number): ReactNode {
     if (level === 3) return <h3 key={key} className={className}>{parseInline(content)}</h3>
     return <h4 key={key} className={className}>{parseInline(content)}</h4>
   }
+
+  if (block.trim() === '---') return <hr key={`hr-${idx}`} className="my-4 border-slate-200" />
 
   if (lines.every(l => /^[-*]\s+/.test(l))) {
     const items = lines.map(l => l.replace(/^[-*]\s+/, ''))

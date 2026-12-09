@@ -37,6 +37,12 @@ describe('Markdown', () => {
     expect(note.textContent).toBe('*Eller PC')
   })
 
+  it('renders --- as a horizontal rule', () => {
+    const { container } = renderMarkdown('Over\n\n---\n\nUnder')
+    expect(container.querySelector('hr')).not.toBeNull()
+    expect(container.querySelectorAll('p')).toHaveLength(2)
+  })
+
   it('renders a paragraph of > lines as muted, line breaks kept', () => {
     const { container } = renderMarkdown('> **Psst…**\n> KI kan bomme.')
     const p = container.querySelector('p')
