@@ -2161,6 +2161,10 @@
     "alias": [
       "MFA",
       "Multi-factor authentication"
+    ],
+    "seOgsa": [
+      "phishingresistente-autentiseringsmekanismer",
+      "ikke-phishingresistente-autentiseringsmekanismer"
     ]
   },
   {
@@ -5750,14 +5754,61 @@
   {
     "id": "phishing",
     "tittel": "Phishing",
-    "forklaring": "Svindel der falske meldinger lurer mottakeren til selv å oppgi opplysninger som passord, PIN-kode eller kortnummer, ofte via en lenke til en falsk nettside. Phishing sendes ofte ut i stort omfang. Målrettet phishing mot enkeltpersoner kalles spear-phishing.",
-    "kilde": "[Store norske leksikon](https://snl.no/nettfiske)",
+    "forklaring": "Svindel der falske meldinger lurer mottakeren til selv å oppgi opplysninger som passord, PIN-kode eller kortnummer, ofte via en lenke til en falsk nettside. Phishing sendes ofte ut i stort omfang. Målrettet phishing mot enkeltpersoner kalles spear-phishing.\nNSM ser phishingkampanjer mot norske virksomheter som er ute etter penger, ofte gjennom fakturasvindel. Kampanjene lykkes fordi virksomhetene ikke krever phishingresistent autentisering. Microsoft 365 er den mest utsatte plattformen.\nPhishing brukes også til å komme forbi flerfaktorautentisering. NSM sier at flerfaktorautentisering må tåle slike forsøk.",
+    "kilde": "[Store norske leksikon](https://snl.no/nettfiske), [NSM](https://nsm.no/aktuelt/nsm-hever-det-nasjonale-cyberrisikonivaet-til-hoyt), [NSM](https://nsm.no/fagomrader/digital-sikkerhet/digital-hendelseshandtering/varsler-fra-nsm/nsm-anbefaler-overgang-til-phishingresistent-autentisering)",
     "tags": [
+      "m365",
       "sikkerhet",
       "begrep"
     ],
     "alias": [
       "Nettfiske"
+    ],
+    "seOgsa": [
+      "spear-phishing",
+      "phishingresistente-autentiseringsmekanismer",
+      "ikke-phishingresistente-autentiseringsmekanismer"
+    ]
+  },
+  {
+    "id": "phishingresistente-autentiseringsmekanismer",
+    "tittel": "Phishingresistente autentiseringsmekanismer",
+    "forklaring": "Innloggingsmetoder som ikke kan lures ut av brukeren. Nøkkelen ligger på enheten, et smartkort eller en sikkerhetsnøkkel, og brukeren kjenner den ikke selv. Dermed finnes det ingen passord eller kode som angriperen kan stjele eller lure brukeren til å oppgi.\nNSM nevner disse eksemplene:\n◦ Passnøkler (FIDO2)\n◦ Windows Hello for Business\n◦ Sertifikatbasert autentisering fra flåtestyrte enheter med sikker innrullering\n◦ Smartkort (PKI)\n◦ Andre FIDO2-løsninger, for eksempel fysiske sikkerhetsnøkler\nDe beskytter mot eller reduserer risikoen for:\n◦ **Phishing**: Falske meldinger og nettsider som lurer brukeren til å logge inn\n◦ **Varselutmattelse**: Angriperen sender varsel på varsel til brukeren godkjenner en innlogging\n◦ **Angriper-i-midten (AitM)**: En falsk side sender innloggingen videre til den ekte tjenesten og stjeler økten\n◦ **Brute force**: Angriperen prøver mange passord til ett virker\n◦ **Svake og gjenbrukte passord**: Angriperen bruker passord som er lette å gjette eller har lekket fra andre tjenester\nNSM anbefaler å starte med Microsoft 365 og andre skytjenester, identitetsløsninger og tjenester som er eksponert mot internett. Brukerne med høyest risiko bør få det først: Økonomiansvarlige, ledere og systemadministratorer. Til slutt bør passord og tradisjonell flerfaktorautentisering slås av.",
+    "kilde": "[NSM](https://nsm.no/fagomrader/digital-sikkerhet/digital-hendelseshandtering/varsler-fra-nsm/nsm-anbefaler-overgang-til-phishingresistent-autentisering)",
+    "tags": [
+      "m365",
+      "sikkerhet",
+      "identitet",
+      "metode"
+    ],
+    "alias": [
+      "Phishingresistent autentisering",
+      "Phishing-resistant authentication"
+    ],
+    "seOgsa": [
+      "ikke-phishingresistente-autentiseringsmekanismer",
+      "phishing",
+      "flerfaktorautentisering"
+    ]
+  },
+  {
+    "id": "ikke-phishingresistente-autentiseringsmekanismer",
+    "tittel": "Ikke-phishingresistente autentiseringsmekanismer",
+    "forklaring": "Innloggingsmetoder der brukeren kan lures til å gi fra seg et passord eller en kode, eller til å godkjenne en innlogging som angriperen har startet. NSM nevner disse eksemplene:\n◦ Passord\n◦ Tidsbasert engangskode (TOTP)\n◦ Engangskode (OTP) på SMS eller e-post\n◦ Nummermatching, for eksempel i Microsoft Authenticator\n◦ Passordløs autentisering, for eksempel med Microsoft Authenticator\nEt eksempel er nummermatching i Microsoft Authenticator. Brukeren logger inn på en falsk side, som sender innloggingen videre til Microsoft 365. Når brukeren taster inn tallet som vises, godkjenner brukeren angriperens innlogging.\nTrusselaktører kommer stadig oftere forbi tradisjonell flerfaktorautentisering. NSM anbefaler derfor å slå av disse mekanismene og kreve phishingresistent autentisering.",
+    "kilde": "[NSM](https://nsm.no/fagomrader/digital-sikkerhet/digital-hendelseshandtering/varsler-fra-nsm/nsm-anbefaler-overgang-til-phishingresistent-autentisering)",
+    "tags": [
+      "m365",
+      "sikkerhet",
+      "identitet",
+      "metode"
+    ],
+    "alias": [
+      "Tradisjonelle autentiseringsmekanismer"
+    ],
+    "seOgsa": [
+      "phishingresistente-autentiseringsmekanismer",
+      "phishing",
+      "flerfaktorautentisering"
     ]
   },
   {
@@ -7030,6 +7081,9 @@
     ],
     "alias": [
       "Spear phishing"
+    ],
+    "seOgsa": [
+      "phishing"
     ]
   },
   {
