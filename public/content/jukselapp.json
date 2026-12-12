@@ -2,7 +2,7 @@
   {
     "id": "apen-kildekode",
     "tittel": "Åpen kildekode",
-    "forklaring": "Programvare eller KI-systemer med vilkår som gir alle frihet til å bruke, studere, endre og dele dem, til ethvert formål. For KI krever OSI også tilgang til koden, parametrene og detaljert informasjon om treningsdataene. Definisjonene varierer, og mange modeller som kalles åpne, har bare åpne vekter. Her brukes OSIs definisjon.",
+    "forklaring": "Programvare eller KI-systemer med vilkår som gir alle frihet til å bruke, studere, endre og dele dem, til ethvert formål. For KI kreves også tilgang til koden, parametrene og detaljert informasjon om treningsdataene. Definisjonene varierer, og mange modeller som kalles åpne, har bare åpne vekter.",
     "kilde": "[Open Source Initiative](https://opensource.org/ai/open-source-ai-definition)",
     "tags": [
       "programmering",
@@ -17,7 +17,7 @@
   {
     "id": "apne-offentlige-data",
     "tittel": "Åpne data",
-    "forklaring": "Eksterne data som er gjort tilgjengelige slik at både mennesker og maskiner kan lese og tolke dem, og som alle kan få tilgang til, bruke og dele. De trenger ikke komme fra offentlig sektor.",
+    "forklaring": "Data en virksomhet har gjort tilgjengelige for andre, slik at både mennesker og maskiner kan lese og tolke dem, og som alle kan få tilgang til, bruke og dele. De trenger ikke komme fra offentlig sektor.",
     "kilde": "[Digdir](https://data.norge.no/guide/veileder-apne-data)",
     "tags": [
       "dataforvaltning",
@@ -83,7 +83,7 @@
   {
     "id": "aktuator",
     "tittel": "Aktuator",
-    "forklaring": "Enhet som beveger eller styrer en mekanisme, for eksempel en motor som åpner et spjeld eller en ventil, eller leddet som beveger en robotarm. Den drives som regel av strøm, hydraulikk eller trykkluft og gjør energien om til bevegelse. Det er gjennom aktuatoren at styringssystemet påvirker omgivelsene.",
+    "forklaring": "Enhet som beveger eller styrer en mekanisme, for eksempel en motor som åpner et spjeld eller en ventil, eller leddet som beveger en robotarm. Den drives som regel av strøm, hydraulikk eller trykkluft og gjør energien om til bevegelse. Styringssystemet påvirker omgivelsene gjennom aktuatoren.",
     "kilde": "[NIST](https://csrc.nist.gov/pubs/sp/800/82/r4/ipd)",
     "tags": [
       "iot",
@@ -172,7 +172,7 @@
   {
     "id": "anonymisering",
     "tittel": "Anonymisering",
-    "forklaring": "Bearbeiding av personopplysninger slik at de ikke lenger kan knyttes til en identifisert eller identifiserbar person. Prosessen skal være irreversibel. Anonyme opplysninger faller utenfor GDPR, men selve anonymiseringen er behandling av personopplysninger. Det er krevende å oppnå i praksis.",
+    "forklaring": "Bearbeiding av personopplysninger slik at de ikke lenger kan knyttes til en identifisert eller identifiserbar person. Det skal ikke være mulig å gjøre den om. Anonyme opplysninger faller utenfor GDPR, men selve anonymiseringen er behandling av personopplysninger. Anonymisering er krevende å få til i praksis.",
     "kilde": "[Helsedirektoratet](https://www.helsedirektoratet.no/normen/personvern-og-informasjonssikkerhet-i-forsknings-og-kvalitetsprosjekter/personopplysninger/anonyme-opplysninger)",
     "tags": [
       "personvern",
@@ -300,7 +300,7 @@
   {
     "id": "autentisering",
     "tittel": "Autentisering",
-    "forklaring": "Bekreftelse av en påstått identitet, for en person eller en maskin. Ordet brukes også om å bekrefte at informasjon er ekte og uendret, men det kalles oftere integritet. Autentisering er grunnlaget for å gi riktige tilganger.",
+    "forklaring": "Bekreftelse av en påstått identitet, for en person eller en maskin. Ordet brukes også om å bekrefte at informasjon er ekte og uendret, men da er integritet det vanlige ordet. Autentisering er grunnlaget for å gi riktige tilganger.",
     "kilde": "[Store norske leksikon](https://snl.no/autentisering)",
     "tags": [
       "sikkerhet",
@@ -1023,7 +1023,7 @@
   {
     "id": "dataforvaltning",
     "tittel": "Dataforvaltning",
-    "forklaring": "Arbeidet med å utvikle, gjennomføre og følge opp planer, retningslinjer og praksis som leverer, kontrollerer, beskytter og øker verdien av data gjennom hele livssyklusen. Begrepet overlapper ofte med datastyring. Her brukes DAMAs definisjon av data management.",
+    "forklaring": "Arbeidet med å utvikle, gjennomføre og følge opp planer, retningslinjer og praksis som sørger for at data blir levert, kontrollert og beskyttet, og at verdien av dem øker gjennom hele livssyklusen. Begrepet overlapper ofte med datastyring.",
     "kilde": "[DAMA International](https://dama.org/what-is-data-management/)",
     "tags": [
       "dataforvaltning",
@@ -1060,7 +1060,7 @@
   {
     "id": "datakvalitet",
     "tittel": "Datakvalitet",
-    "forklaring": "Hvor godt dataene passer til bruken de skal ha. Digdir beskriver datakvalitet med dimensjoner som nøyaktighet, kompletthet, aktualitet og relevans, alltid for en bestemt brukskontekst. Nøyaktighet er i hvilken grad dataene korrekt representerer virkeligheten.",
+    "forklaring": "Hvor godt dataene passer til bruken de skal ha. Kvaliteten beskrives med dimensjoner som nøyaktighet, kompletthet, aktualitet og relevans, alltid for en bestemt bruk. Nøyaktighet er hvor godt dataene gjengir virkeligheten.",
     "kilde": "[Digdir](https://data.norge.no/specification/spesifikasjon-for-beskrivelse-av-kvalitet-pa-datasett)",
     "tags": [
       "dataforvaltning",
@@ -1384,7 +1384,7 @@
   {
     "id": "digital-forestillingsevne",
     "tittel": "Digital forestillingsevne",
-    "forklaring": "Evnen til å forestille seg hvordan digitale teknologier kan brukes på nye måter i arbeid, tjenester og samfunn. Uttrykket er blant annet tatt i bruk av Kompetansebehovsutvalget, som beskriver digital forestillingsevne som en nødvendig kompetanse for at Norge skal lykkes med digital omstilling.",
+    "forklaring": "Evnen til å forestille seg hvordan digitale teknologier kan brukes på nye måter i arbeid, tjenester og samfunn. Kompetansebehovsutvalget bruker uttrykket og regner evnen som nødvendig for at Norge skal lykkes med digital omstilling.",
     "kilde": "[Teknologirådet](https://teknologiradet.no/ordliste-for-kunstig-intelligens-nye-ord-og-uttrykk/)",
     "tags": [
       "digitalisering",
@@ -1412,7 +1412,7 @@
   {
     "id": "digital-transformasjon",
     "tittel": "Digital transformasjon",
-    "forklaring": "Prosess der en virksomhet endrer hvordan den utfører oppgaver, og tenker nytt om hvordan den kan løse samfunnsoppdraget bedre med teknologi. Endringen treffer hele virksomheten og handler like mye om ledelse, kompetanse og kultur som om teknologi. Ordet brukes ofte om hverandre med digitalisering, og her brukes Digdirs definisjon.",
+    "forklaring": "Prosess der en virksomhet endrer hvordan den utfører oppgaver, og tenker nytt om hvordan den kan løse samfunnsoppdraget bedre med teknologi. Endringen treffer hele virksomheten og handler like mye om ledelse, kompetanse og kultur som om teknologi. Ordet brukes ofte om hverandre med digitalisering.",
     "kilde": "[Digdir](https://www.digdir.no/digitalisering-og-samordning/digital-transformasjon/3297)",
     "tags": [
       "digitalisering",
@@ -1468,7 +1468,7 @@
   {
     "id": "digitalisering",
     "tittel": "Digitalisering",
-    "forklaring": "Det å legge til rette for å lage, håndtere og utnytte digital informasjon ved hjelp av informasjonsteknologi. Definisjonene varierer, fra ren omforming av analoge data til digitale (digitisering) til fornyelse av prosesser og tjenester. Her brukes Store norske leksikons.",
+    "forklaring": "Det å legge til rette for å lage, håndtere og utnytte digital informasjon ved hjelp av informasjonsteknologi. Definisjonene varierer, fra ren omforming av analoge data til digitale (digitisering) til fornyelse av prosesser og tjenester.",
     "kilde": "[Store norske leksikon](https://snl.no/digitalisering)",
     "tags": [
       "digitalisering",
@@ -1576,7 +1576,7 @@
   {
     "id": "drittifisering",
     "tittel": "Drittifisering",
-    "forklaring": "Gradvis forringelse av digitale tjenester eller plattformer som konsekvens av selskapenes ønske om å maksimere brukerengasjement og profitt. Uttrykket ble først tatt i bruk av forfatteren Cory Doctorow. Drittifiseringen skjer ofte stegvis. Først lokkes du inn med gode (og ofte gratis) tjenester. Senere tilpasses tjenesten til fordel for betalende brukere. Til slutt synker kvaliteten for alle, mens selskapene maksimerer fortjenesten.",
+    "forklaring": "Gradvis forringelse av digitale tjenester eller plattformer fordi selskapene vil maksimere brukerengasjement og profitt. Uttrykket ble først tatt i bruk av forfatteren Cory Doctorow. Drittifiseringen skjer ofte stegvis. Først lokkes du inn med gode (og ofte gratis) tjenester. Senere tilpasses tjenesten til fordel for betalende brukere. Til slutt synker kvaliteten for alle, mens selskapene maksimerer fortjenesten.",
     "kilde": "[Teknologirådet](https://teknologiradet.no/ordliste-for-kunstig-intelligens-nye-ord-og-uttrykk/)",
     "tags": [
       "digitalisering",
@@ -1756,7 +1756,7 @@
   {
     "id": "hjernerate",
     "tittel": "Hjerneråte",
-    "forklaring": "Mental sløvhet og nedsatt konsentrasjonsevne forårsaket av overdreven eksponering for digitalt innhold av lav intellektuell verdi på nett. Det engelske ordet brainrot ble kåret til årets ord i 2024 av Oxford University Press. I 2025 ble meme-varianten Italian brainrot populær. Dette fenomenet kjennetegnes av absurde KI-genererte skapninger med pseudo-italienske navn og uttrykk. Omtales også som digital hjernetåke.",
+    "forklaring": "Mental sløvhet og nedsatt konsentrasjonsevne forårsaket av overdreven eksponering for digitalt innhold av lav intellektuell verdi på nett. Oxford University Press kåret det engelske ordet brainrot til årets ord i 2024. I 2025 ble meme-varianten Italian brainrot populær, med absurde KI-genererte skapninger med pseudo-italienske navn og uttrykk.",
     "kilde": "[Teknologirådet](https://teknologiradet.no/ordliste-for-kunstig-intelligens-nye-ord-og-uttrykk/)",
     "tags": [
       "digitalisering",
@@ -1764,13 +1764,14 @@
     ],
     "alias": [
       "Brain rot",
-      "Brainrot"
+      "Brainrot",
+      "Digital hjernetåke"
     ]
   },
   {
     "id": "ki-avkledning",
     "tittel": "KI-avkledning",
-    "forklaring": "KI-basert manipulering av bilder eller videoer for å fremstille personer nakne eller i seksualiserte situasjoner. Fenomenet regnes som en form for dypforfalskning (deepfake) og har aktualisert debatter om seksuell trakassering og personvern. Tjenesten Grok har fått mye kritikk for å tillate generering av seksualiserte bilder av kvinner og barn.",
+    "forklaring": "KI-basert manipulering av bilder eller videoer for å fremstille personer nakne eller i seksualiserte situasjoner. Fenomenet regnes som en form for dypforfalskning (deepfake) og har skapt debatt om seksuell trakassering og personvern. Tjenesten Grok har fått mye kritikk for å tillate generering av seksualiserte bilder av kvinner og barn.",
     "kilde": "[Teknologirådet](https://teknologiradet.no/ordliste-for-kunstig-intelligens-nye-ord-og-uttrykk/)",
     "tags": [
       "ki",
@@ -1784,7 +1785,7 @@
   {
     "id": "ki-bloff",
     "tittel": "KI-bløff",
-    "forklaring": "Når et KI-system fremstiller egne evner som bedre enn de egentlig er. Uttrykket brukes i forbindelse med testing av KI-modellers kapasiteter og evner, og er det motsatte av strategisk underprestasjon (på engelsk sandbagging) der systemene underpresterer for å oppnå belønning.",
+    "forklaring": "Når et KI-system fremstiller egne evner som bedre enn de egentlig er. Uttrykket brukes når KI-modeller testes, og er det motsatte av strategisk underprestasjon.",
     "kilde": "[Teknologirådet](https://teknologiradet.no/ordliste-for-kunstig-intelligens-nye-ord-og-uttrykk/)",
     "tags": [
       "ki",
@@ -1792,12 +1793,15 @@
     ],
     "alias": [
       "AI bluffing"
+    ],
+    "seOgsa": [
+      "strategisk-underprestasjon"
     ]
   },
   {
     "id": "ki-generert-jobbskvip",
     "tittel": "KI-generert jobbskvip",
-    "forklaring": "KI-generert innhold på arbeidsplassen som fremstår profesjonelt, men som holder lav kvalitet og er til lite nytte. Arbeidsskvipet kan være alt fra tekst og kode til KI-agenter som genererer unyttige resultater. Konseptet ble beskrevet av Harvard Business Review, og spiller på uttrykket KI-skvip (på engelsk AI slop).",
+    "forklaring": "KI-generert innhold på arbeidsplassen som fremstår profesjonelt, men som holder lav kvalitet og er til lite nytte. Arbeidsskvipet kan være alt fra tekst og kode til KI-agenter som genererer unyttige resultater. Harvard Business Review beskrev fenomenet. Uttrykket spiller på uttrykket KI-skvip (på engelsk AI slop).",
     "kilde": "[Teknologirådet](https://teknologiradet.no/ordliste-for-kunstig-intelligens-nye-ord-og-uttrykk/)",
     "tags": [
       "ki",
@@ -1811,7 +1815,7 @@
   {
     "id": "ki-individualisme",
     "tittel": "KI-individualisme",
-    "forklaring": "Individualisme som oppstår når mennesker i økende grad bruker KI-tjenester til å fylle sosiale funksjoner som tidligere ble dekket av mellommenneskelige relasjoner. Uttrykket ble først tatt i bruk av norske forskere for å beskrive effekter av at mennesker i økende grad bruker KI-tjenester som personlig rådgiver, sparringspartner, venn, kjæreste og lignende. Ifølge forskerne vil økt bruk av KI-samtalebotter kunne gjøre mennesker mindre avhengige av samhandling med andre mennesker, og dermed føre til mer individualisme.",
+    "forklaring": "Individualisme som oppstår når mennesker bruker KI-tjenester til å dekke sosiale behov som andre mennesker dekket før. Norske forskere tok uttrykket i bruk om effekten av at stadig flere bruker KI-tjenester som rådgiver, sparringspartner, venn eller kjæreste. Ifølge forskerne kan mer bruk av KI-samtalebotter gjøre mennesker mindre avhengige av hverandre og dermed gi mer individualisme.",
     "kilde": "[Teknologirådet](https://teknologiradet.no/ordliste-for-kunstig-intelligens-nye-ord-og-uttrykk/)",
     "tags": [
       "ki",
@@ -1855,7 +1859,7 @@
   {
     "id": "ki-venn",
     "tittel": "KI-venn",
-    "forklaring": "KI-tjeneste som simulerer et personlig forhold med brukere, og derfor oppleves som en venn. Felles for de sosiale KI-tjenestene er at de alltid er tilgjengelige, på tilbudssiden og ofte smiskende og bekreftende overfor brukeren.",
+    "forklaring": "KI-tjeneste som etterligner et personlig forhold til brukeren og derfor oppleves som en venn. Slike sosiale KI-tjenester er alltid tilgjengelige, imøtekommende og ofte smiskende og bekreftende overfor brukeren.",
     "kilde": "[Teknologirådet](https://teknologiradet.no/ordliste-for-kunstig-intelligens-nye-ord-og-uttrykk/)",
     "tags": [
       "ki",
@@ -1886,7 +1890,7 @@
   {
     "id": "kognitiv-gjeld",
     "tittel": "Kognitiv gjeld",
-    "forklaring": "Svekket forståelse som bygger seg opp når KI gjør mer av arbeidet. Utviklere og team mister oversikten over hvordan og hvorfor løsningene virker, og dermed kontrollen over dem. Teknisk gjeld ligger i koden, kognitiv gjeld i hodene til dem som jobber med den. En studie fra MIT bruker begrepet om enkeltpersoner: Hjernen jobber mindre og husker mindre av teksten når KI skriver for deg.",
+    "forklaring": "Svekket forståelse som bygger seg opp når KI gjør mer av arbeidet. Utviklere og team mister oversikten over hvordan og hvorfor løsningene virker, og dermed kontrollen over dem. Teknisk gjeld ligger i koden, kognitiv gjeld i hodene til dem som jobber med den. Begrepet brukes også om enkeltpersoner: Hjernen jobber mindre og husker mindre av teksten når KI skriver for deg.",
     "kilde": "[Margaret-Anne Storey](https://margaretstorey.com/blog/2026/02/09/cognitive-debt/), [MIT Media Lab](https://www.media.mit.edu/publications/your-brain-on-chatgpt/)",
     "tags": [
       "ki",
@@ -1948,7 +1952,7 @@
   {
     "id": "noktern-ki",
     "tittel": "Nøktern KI",
-    "forklaring": "Tilnærming til utvikling og bruk av KI for å bruke minst mulig energi, data og beregningsressurser, uten at det går på bekostning av ytelse. Denne metoden for å utvikle KI-modeller er beskrevet av forskere, og det overordnede målet er å minimere miljøbelastning og gjøre KI lettere tilgjengelig i situasjoner med begrensede ressurser.",
+    "forklaring": "Måte å utvikle og bruke KI på som krever minst mulig energi, data og regnekraft, uten at ytelsen blir dårligere. Forskere har beskrevet metoden. Målet er å redusere miljøbelastningen og gjøre KI tilgjengelig også der ressursene er små.",
     "kilde": "[Teknologirådet](https://teknologiradet.no/ordliste-for-kunstig-intelligens-nye-ord-og-uttrykk/)",
     "tags": [
       "ki",
@@ -1962,7 +1966,7 @@
   {
     "id": "oppmerksomhetsutvinning",
     "tittel": "Oppmerksomhetsutvinning",
-    "forklaring": "Bevisst utforming av digitale plattformer eller KI-systemer for å maksimere brukernes oppmerksomhet og tidsbruk ved hjelp av designgrep, funksjoner og algoritmestyring. Uttrykket fracking viser til en metode i olje- og gassutvinning der man skaper sprekker i berggrunnen ved hjelp av høyt trykk for å frigjøre olje og gass (på norsk ofte omtalt som frakturering).",
+    "forklaring": "Bevisst utforming av digitale plattformer eller KI-systemer for å maksimere brukernes oppmerksomhet og tidsbruk ved hjelp av designgrep, funksjoner og algoritmestyring. Det engelske uttrykket spiller på fracking, en metode i olje- og gassutvinning der høyt trykk sprekker opp berggrunnen og frigjør olje og gass.",
     "kilde": "[Teknologirådet](https://teknologiradet.no/ordliste-for-kunstig-intelligens-nye-ord-og-uttrykk/)",
     "tags": [
       "ki",
@@ -1976,7 +1980,7 @@
   {
     "id": "smiskende-ki",
     "tittel": "Smiskende KI",
-    "forklaring": "KI-samtalebotter som tilpasser svarene sine til det brukeren ønsker å høre, ofte gjennom å være ettergivende, smiskende, bekreftende eller ukritiske i stedet for å gi nøkterne eller veloverveide svar og vurderinger.",
+    "forklaring": "KI-samtalebotter som tilpasser svarene sine til det brukeren vil høre. De er ettergivende, bekreftende eller ukritiske i stedet for å gi nøkterne og veloverveide svar og vurderinger.",
     "kilde": "[Teknologirådet](https://teknologiradet.no/ordliste-for-kunstig-intelligens-nye-ord-og-uttrykk/)",
     "tags": [
       "ki",
@@ -1990,7 +1994,7 @@
   {
     "id": "stiloverforing",
     "tittel": "Stiloverføring",
-    "forklaring": "Metode der generativ kunstig intelligens brukes til å overføre stil eller uttrykksform fra én kilde til en annen type digitalt innhold. For bilder kan det for eksempel bety å generere en illustrasjon med uttrykk fra en bestemt kunstretning eller kunstner gjennom farger, tekstur og penselstrøk, mens det i tekst kan bety omskriving til en spesifikk tone, sjanger eller språklig stil. Ordet ble særlig kjent gjennom «Studio Ghibli-bølgen», der KI-verktøy ble brukt til å generere bilder inspirert av de japanske animasjonsfilmene.",
+    "forklaring": "Metode der generativ kunstig intelligens brukes til å overføre stil eller uttrykksform fra én kilde til en annen type digitalt innhold. For bilder kan det for eksempel bety å generere en illustrasjon med uttrykk fra en bestemt kunstretning eller kunstner gjennom farger, tekstur og penselstrøk, mens det i tekst kan bety omskriving til en bestemt tone, sjanger eller språklig stil. Ordet ble særlig kjent gjennom «Studio Ghibli-bølgen», der KI-verktøy ble brukt til å generere bilder inspirert av de japanske animasjonsfilmene.",
     "kilde": "[Teknologirådet](https://teknologiradet.no/ordliste-for-kunstig-intelligens-nye-ord-og-uttrykk/)",
     "tags": [
       "ki",
@@ -2003,7 +2007,7 @@
   {
     "id": "strategisk-underprestasjon",
     "tittel": "Strategisk underprestasjon",
-    "forklaring": "Når et KI-system presterer dårligere enn det er i stand til, for å skjule egne evner under testing og evaluering. Slik systematferd kan oppstå når systemet belønnes for bestemte resultater, og det å skjule egne evner er en effektiv strategi for at systemet oppnår belønning. Slik type atferd i KI-systemer er det motsatte av strategisk KI-bløff (på engelsk AI bluffing).",
+    "forklaring": "Når et KI-system presterer dårligere enn det kan, for å skjule egne evner under testing og evaluering. Atferden kan oppstå når systemet belønnes for bestemte resultater, og det lønner seg å skjule hva det kan. Det motsatte er KI-bløff.",
     "kilde": "[Teknologirådet](https://teknologiradet.no/ordliste-for-kunstig-intelligens-nye-ord-og-uttrykk/)",
     "tags": [
       "ki",
@@ -2011,12 +2015,15 @@
     ],
     "alias": [
       "Sandbagging"
+    ],
+    "seOgsa": [
+      "ki-bloff"
     ]
   },
   {
     "id": "superintelligens",
     "tittel": "Superintelligens",
-    "forklaring": "Teoretisk idé om en type intelligens i maskiner som overgår menneskelig intelligens på alle eller de fleste områder, og kan løse komplekse oppgaver innenfor vitenskap, fysikk, teknologi, strategi og kreativitet, raskere og bedre enn mennesker. Det finnes mange ulike definisjoner av superintelligens, både hva det innebærer, og når og hvordan det eventuelt kan oppstå. Ekspertene er også uenige om i hvilken grad superintelligens i det hele tatt er mulig. Visjonen om superintelligens er nærmere beskrevet i Teknologirådets rapport Superintelligens, makt og menneskerettigheter.",
+    "forklaring": "Teoretisk idé om en type intelligens i maskiner som overgår menneskelig intelligens på alle eller de fleste områder, og kan løse komplekse oppgaver innenfor vitenskap, fysikk, teknologi, strategi og kreativitet, raskere og bedre enn mennesker. Det er ulike oppfatninger av hva superintelligens innebærer, og av når og hvordan den eventuelt kan oppstå. Ekspertene er også uenige om i hvilken grad superintelligens i det hele tatt er mulig.",
     "kilde": "[Teknologirådet](https://teknologiradet.no/ordliste-for-kunstig-intelligens-nye-ord-og-uttrykk/)",
     "tags": [
       "ki",
@@ -2029,7 +2036,7 @@
   {
     "id": "tekoligark",
     "tittel": "Tekoligark",
-    "forklaring": "Eier av teknologiselskap med betydelig kontroll over den digitale teknologien og dermed stor politisk og økonomisk innflytelse. Språkrådet kåret tekoligark til årets ord i 2025.",
+    "forklaring": "Eier av et teknologiselskap med stor kontroll over digital teknologi og dermed stor politisk og økonomisk makt. Språkrådet kåret tekoligark til årets ord i 2025.",
     "kilde": "[Teknologirådet](https://teknologiradet.no/ordliste-for-kunstig-intelligens-nye-ord-og-uttrykk/)",
     "tags": [
       "digitalisering",
@@ -2249,7 +2256,7 @@
     "id": "forklarbar-ki",
     "tittel": "Forklarbar KI",
     "undertittel": "XAI",
-    "forklaring": "KI-system som kan vise hvordan det kom frem til et resultat. Fagmiljøene bruker ordene ulikt. NIST skiller mellom forklarbarhet, som viser mekanismene bak hvordan systemet virker, og tolkbarhet, som viser hva resultatet betyr for formålet systemet er laget for. Forklarbarhet trengs særlig når beslutninger om helse, jus eller kreditt påvirker mennesker.",
+    "forklaring": "KI-system som kan vise hvordan det kom frem til et resultat. Fagmiljøene bruker ordene ulikt. Ett skille går mellom forklarbarhet, som viser mekanismene bak hvordan systemet virker, og tolkbarhet, som viser hva resultatet betyr for formålet systemet er laget for. Forklarbarhet trengs særlig når beslutninger om helse, jus eller kreditt påvirker mennesker.",
     "kilde": "[NIST](https://airc.nist.gov/airmf-resources/airmf/3-sec-characteristics/)",
     "tags": [
       "ki",
@@ -2355,7 +2362,7 @@
   {
     "id": "frontiermodell",
     "tittel": "Frontiermodell",
-    "forklaring": "KI-modell for allmenne formål som ligger i forkant av det som finnes. Definisjonene varierer. Her brukes Frontier Model Forums: Modellen gjør det bedre enn alle andre modeller som har vært i utstrakt bruk i minst 12 måneder, målt med vanlige referansetester eller vurderinger av høyrisikoevner.",
+    "forklaring": "KI-modell for allmenne formål som er blant de mest avanserte som finnes. Definisjonene varierer. Etter én definisjon gjør modellen det bedre enn alle modeller som har vært i utstrakt bruk i minst 12 måneder, målt med vanlige referansetester eller vurderinger av høyrisikoevner.",
     "kilde": "[Frontier Model Forum](https://www.frontiermodelforum.org/about-us/)",
     "tags": [
       "ki",
@@ -3084,7 +3091,7 @@
   {
     "id": "kpi",
     "tittel": "KPI",
-    "forklaring": "Målbar verdi som viser hvor godt en virksomhet når sine viktigste mål, for eksempel for drift, økonomi eller sikkerhet. For et bygg eller en tjeneste kan det være kvalitet, kostnader eller energibruk.",
+    "forklaring": "Målbar verdi som viser hvor godt en virksomhet når de viktigste målene sine, for eksempel for drift, økonomi eller sikkerhet. For et bygg eller en tjeneste kan det være kvalitet, kostnader eller energibruk.",
     "kilde": "[NIST](https://csrc.nist.gov/pubs/sp/800/82/r4/ipd)",
     "tags": [
       "analyse",
@@ -3592,7 +3599,7 @@
   {
     "id": "personopplysningsloven",
     "tittel": "Personopplysningsloven",
-    "forklaring": "Norsk lov som gjør personvernforordningen (GDPR) til norsk lov. Den gjelder når KI trenes på eller brukes med personopplysninger, også retten til ikke å være gjenstand for en avgjørelse som utelukkende er basert på automatisert behandling (GDPR art. 22).",
+    "forklaring": "Norsk lov som gjennomfører personvernforordningen (GDPR). Den gjelder når KI trenes på eller brukes med personopplysninger, også retten til ikke å være gjenstand for en avgjørelse som utelukkende er basert på automatisert behandling (GDPR art. 22).",
     "nettsted": "[lovdata.no](https://lovdata.no/lov/2018-06-15-38)",
     "tags": [
       "ki",
@@ -3949,7 +3956,7 @@
   {
     "id": "ki-slop",
     "tittel": "KI-skvip",
-    "forklaring": "KI-generert innhold av lav kvalitet som spres på nett. KI-skvip omtales også som KI-søppel eller KI-sørpe.",
+    "forklaring": "KI-generert innhold av lav kvalitet som spres på nett.",
     "kilde": "[Teknologirådet](https://teknologiradet.no/ordliste-for-kunstig-intelligens-nye-ord-og-uttrykk/)",
     "tags": [
       "ki",
@@ -3965,7 +3972,7 @@
   {
     "id": "ki-system-ki",
     "tittel": "KI-system",
-    "forklaring": "Maskinbasert system som er konstruert for å operere med varierende grad av autonomi, som vil kunne vise tilpasningsdyktighet etter idriftsetting, og som, for eksplisitte eller implisitte mål, ut fra inndataene det mottar, utleder hvordan man genererer utdata som prediksjoner, innhold og anbefalinger, eller beslutninger som kan påvirke fysiske eller virtuelle miljøer (KI-forordningen art. 3 nr. 1). Det er KI-systemet, ikke modellen, som klassifiseres etter risiko. KI-modeller for allmenne formål har egne regler.\nEU-kommisjonens retningslinjer deler definisjonen i syv hovedelementer:\n1. Maskinbasert system\n2. Designet for varierende autonomi\n3. Kan vise tilpasningsdyktighet etter idriftsetting\n4. Har eksplisitte eller implisitte mål\n5. Utleder fra input hvordan output skal genereres\n6. Output som prediksjoner, innhold, anbefalinger eller beslutninger\n7. Output kan påvirke fysiske eller virtuelle miljøer",
+    "forklaring": "Maskinbasert system som er konstruert for å operere med varierende grad av autonomi, som vil kunne vise tilpasningsdyktighet etter idriftsetting, og som, for eksplisitte eller implisitte mål, ut fra inndataene det mottar, utleder hvordan man genererer utdata som prediksjoner, innhold og anbefalinger, eller beslutninger som kan påvirke fysiske eller virtuelle miljøer (KI-forordningen art. 3 nr. 1). Det er KI-systemet, ikke modellen, som klassifiseres etter risiko. KI-modeller for allmenne formål har egne regler.\nEU-kommisjonens retningslinjer deler definisjonen i syv hovedelementer:\n1. Maskinbasert system\n2. Laget for varierende autonomi\n3. Kan vise tilpasningsdyktighet etter idriftsetting\n4. Har eksplisitte eller implisitte mål\n5. Utleder fra inndata hvordan utdata skal lages\n6. Utdata som prediksjoner, innhold, anbefalinger eller beslutninger\n7. Utdata kan påvirke fysiske eller virtuelle miljøer",
     "kilde": "[Nkom](https://nkom.no/ki/regulering/definisjon-ki-system#de_syv_hovedelementene_i_definisjonen_av_kisystem)",
     "tags": [
       "ki",
@@ -4235,7 +4242,7 @@
     "id": "kunstig-intelligens",
     "tittel": "Kunstig intelligens",
     "undertittel": "KI",
-    "forklaring": "Fagfelt innen informatikk som undersøker hvordan datasystemer kan utføre oppgaver som forbindes med intelligens, for eksempel å lære av erfaring, trekke slutninger, forstå språk og planlegge handlinger. Ordet brukes også om metodene og systemene i fagfeltet. Definisjonene varierer, og her brukes Store norske leksikons.",
+    "forklaring": "Fagfelt innen informatikk som undersøker hvordan datasystemer kan utføre oppgaver som forbindes med intelligens, for eksempel å lære av erfaring, trekke slutninger, forstå språk og planlegge handlinger. Ordet brukes også om metodene og systemene i fagfeltet. Definisjonene varierer.",
     "kilde": "[Store norske leksikon](https://snl.no/kunstig_intelligens)",
     "tags": [
       "ki",
@@ -5325,7 +5332,7 @@
   {
     "id": "nettskyen",
     "tittel": "Nettskyen",
-    "forklaring": "Modell for tilgang over nettet til en felles samling regneressurser, som nettverk, servere, lagring, programmer og tjenester. Du kan ta ressursene i bruk og frigi dem raskt, når du trenger dem, med lite administrasjon. Ordet brukes også løst om datasentrene som leverer tjenestene, og her brukes NISTs definisjon.",
+    "forklaring": "Modell for tilgang over nettet til en felles samling regneressurser, som nettverk, servere, lagring, programmer og tjenester. Du kan ta ressursene i bruk og frigi dem raskt, når du trenger dem, med lite administrasjon. Ordet brukes også løst om datasentrene som leverer tjenestene.",
     "kilde": "[NIST](https://csrc.nist.gov/glossary/term/cloud_computing)",
     "tags": [
       "sky",
@@ -5766,7 +5773,7 @@
   {
     "id": "phishing",
     "tittel": "Phishing",
-    "forklaring": "Svindel der falske meldinger lurer mottakeren til selv å oppgi opplysninger som passord, PIN-kode eller kortnummer, ofte via en lenke til en falsk nettside. Phishing sendes ofte ut i stort omfang. Målrettet phishing mot enkeltpersoner kalles spear-phishing.\nPhishingkampanjer mot norske virksomheter er ofte ute etter penger, gjerne gjennom fakturasvindel. Kampanjene lykkes fordi virksomhetene ikke krever phishingresistent autentisering. Microsoft 365 er den mest utsatte plattformen.\nPhishing brukes også til å komme forbi flerfaktorautentisering. Flerfaktorautentisering må derfor tåle slike forsøk.",
+    "forklaring": "Svindel der falske meldinger lurer mottakeren til selv å oppgi opplysninger som passord, PIN-kode eller kortnummer, ofte via en lenke til en falsk nettside. Phishing sendes ofte ut i stort omfang. Målrettet phishing mot enkeltpersoner kalles spear-phishing.\nPhishingkampanjer mot norske virksomheter er ofte ute etter penger, gjerne gjennom fakturasvindel. Kampanjene lykkes fordi virksomhetene ikke krever phishingresistent autentisering. Microsoft 365 er den mest utsatte plattformen.\nPhishing brukes også til å komme forbi flerfaktorautentisering, så den må tåle slike forsøk.",
     "kilde": "[Store norske leksikon](https://snl.no/nettfiske), [NSM](https://nsm.no/aktuelt/nsm-hever-det-nasjonale-cyberrisikonivaet-til-hoyt), [NSM](https://nsm.no/fagomrader/digital-sikkerhet/digital-hendelseshandtering/varsler-fra-nsm/nsm-anbefaler-overgang-til-phishingresistent-autentisering)",
     "tags": [
       "m365",
@@ -5785,7 +5792,7 @@
   {
     "id": "phishingresistente-autentiseringsmekanismer",
     "tittel": "Phishingresistente autentiseringsmekanismer",
-    "forklaring": "Innloggingsmetoder som ikke kan lures ut av brukeren. Nøkkelen ligger på enheten, et smartkort eller en sikkerhetsnøkkel, og brukeren kjenner den ikke selv. Dermed finnes det ingen passord eller kode som angriperen kan stjele eller lure brukeren til å oppgi.\nEksempler:\n◦ Passnøkler (FIDO2)\n◦ Windows Hello for Business\n◦ Sertifikatbasert autentisering fra flåtestyrte enheter med sikker innrullering\n◦ Smartkort (PKI)\n◦ Andre FIDO2-løsninger, for eksempel fysiske sikkerhetsnøkler\nDe beskytter mot eller reduserer risikoen for:\n◦ **Phishing**: Falske meldinger og nettsider som lurer brukeren til å logge inn\n◦ **Varselutmattelse**: Angriperen sender varsel på varsel til brukeren godkjenner en innlogging\n◦ **Angriper-i-midten (AitM)**: En falsk side sender innloggingen videre til den ekte tjenesten og stjeler økten\n◦ **Brute force**: Angriperen prøver mange passord til ett virker\n◦ **Svake og gjenbrukte passord**: Angriperen bruker passord som er lette å gjette eller har lekket fra andre tjenester\nOvergangen bør starte med Microsoft 365 og andre skytjenester, identitetsløsninger og tjenester som er eksponert mot internett. Brukerne med høyest risiko bør få det først: Økonomiansvarlige, ledere og systemadministratorer. Til slutt bør passord og tradisjonell flerfaktorautentisering slås av.",
+    "forklaring": "Innloggingsmetoder som tåler phishing. Nøkkelen ligger på enheten, et smartkort eller en sikkerhetsnøkkel, og brukeren kjenner den ikke selv. Dermed finnes det ikke noe passord eller noen kode som en angriper kan stjele eller lure brukeren til å oppgi.\nEksempler:\n◦ Passnøkler (FIDO2)\n◦ Windows Hello for Business\n◦ Sertifikatbasert autentisering fra flåtestyrte enheter med sikker innrullering\n◦ Smartkort (PKI)\n◦ Andre FIDO2-løsninger, for eksempel fysiske sikkerhetsnøkler\nDe beskytter mot eller reduserer risikoen for:\n◦ **Phishing**: Falske meldinger og nettsider som lurer brukeren til å logge inn\n◦ **Varselutmattelse**: Angriperen sender varsel på varsel til brukeren godkjenner en innlogging\n◦ **Angriper-i-midten (AitM)**: En falsk side sender innloggingen videre til den ekte tjenesten og stjeler økten\n◦ **Brute force**: Angriperen prøver mange passord til ett virker\n◦ **Svake og gjenbrukte passord**: Angriperen bruker passord som er lette å gjette eller har lekket fra andre tjenester\nOvergangen bør starte med Microsoft 365 og andre skytjenester, identitetsløsninger og tjenester som er eksponert mot internett. Brukerne med høyest risiko bør få slike metoder først: Økonomiansvarlige, ledere og systemadministratorer. Til slutt bør passord og tradisjonell flerfaktorautentisering slås av.",
     "kilde": "[NSM](https://nsm.no/fagomrader/digital-sikkerhet/digital-hendelseshandtering/varsler-fra-nsm/nsm-anbefaler-overgang-til-phishingresistent-autentisering)",
     "tags": [
       "m365",
@@ -5806,7 +5813,7 @@
   {
     "id": "ikke-phishingresistente-autentiseringsmekanismer",
     "tittel": "Ikke-phishingresistente autentiseringsmekanismer",
-    "forklaring": "Innloggingsmetoder der brukeren kan lures til å gi fra seg et passord eller en kode, eller til å godkjenne en innlogging som angriperen har startet. Eksempler:\n◦ Passord\n◦ Tidsbasert engangskode (TOTP)\n◦ Engangskode (OTP) på SMS eller e-post\n◦ Nummermatching, for eksempel i Microsoft Authenticator\n◦ Passordløs autentisering, for eksempel med Microsoft Authenticator\nEt eksempel er nummermatching i Microsoft Authenticator. Brukeren logger inn på en falsk side, som sender innloggingen videre til Microsoft 365. Når brukeren taster inn tallet som vises, godkjenner brukeren angriperens innlogging.\nTrusselaktører kommer stadig oftere forbi tradisjonell flerfaktorautentisering. Derfor bør disse mekanismene slås av og erstattes med phishingresistent autentisering.",
+    "forklaring": "Innloggingsmetoder der brukeren kan lures til å gi fra seg et passord eller en kode, eller til å godkjenne en innlogging som angriperen har startet.\nEksempler:\n◦ Passord\n◦ Tidsbasert engangskode (TOTP)\n◦ Engangskode (OTP) på SMS eller e-post\n◦ Nummermatching, for eksempel i Microsoft Authenticator\n◦ Passordløs autentisering, for eksempel med Microsoft Authenticator\nSlik lures nummermatching i Microsoft Authenticator: Brukeren logger inn på en falsk side, som sender innloggingen videre til Microsoft 365. Når brukeren taster inn tallet som vises, godkjenner brukeren angriperens innlogging.\nTrusselaktører kommer stadig oftere forbi tradisjonell flerfaktorautentisering. Derfor bør disse mekanismene slås av og erstattes med phishingresistent autentisering.",
     "kilde": "[NSM](https://nsm.no/fagomrader/digital-sikkerhet/digital-hendelseshandtering/varsler-fra-nsm/nsm-anbefaler-overgang-til-phishingresistent-autentisering)",
     "tags": [
       "m365",
@@ -6006,7 +6013,7 @@
   {
     "id": "prompt-prompting",
     "tittel": "Prompt",
-    "forklaring": "Tekst, kommando eller annen informasjon du gir en KI-modell for å styre hva den skal gjøre eller lage. Svaret blir sjelden bedre enn prompten.",
+    "forklaring": "Tekst, kommando eller annen informasjon du gir en KI-modell for å styre hva den skal gjøre eller lage. Jo tydeligere prompten er, desto bedre blir svaret som regel.",
     "kilde": "[Teknologirådet](https://teknologiradet.no/ordliste-for-kunstig-intelligens/)",
     "tags": [
       "ki",
@@ -6429,7 +6436,7 @@
   {
     "id": "risikoanalyse",
     "tittel": "Risikoanalyse",
-    "forklaring": "Studie av risiko knyttet til en bestemt aktivitet: Hva kan skje, hvorfor, hva kan konsekvensene bli, og hvor trolige er de. Ordene risikoanalyse, risikovurdering og risikoevaluering brukes ofte om hverandre. I risikofaget er analysen en del av risikovurderingen.",
+    "forklaring": "Undersøkelse av risiko knyttet til en bestemt aktivitet: Hva kan skje, hvorfor, hva kan konsekvensene bli, og hvor trolige er de. Ordene risikoanalyse, risikovurdering og risikoevaluering brukes ofte om hverandre. I risikofaget er analysen en del av risikovurderingen.",
     "kilde": "[Store norske leksikon](https://snl.no/risikoanalyse)",
     "tags": [
       "risiko",
@@ -6448,7 +6455,7 @@
   {
     "id": "risikoevaluering",
     "tittel": "Risikoevaluering",
-    "forklaring": "Prosess der resultatene fra risikoanalysen sammenlignes med gitte kriterier, for å avgjøre om risikoen er for høy og om det trengs tiltak. I sikkerhetsstyring hentes kriteriene fra sikkerhetsmålene.",
+    "forklaring": "Prosess der resultatene fra risikoanalysen sammenlignes med fastsatte kriterier for å avgjøre om risikoen er for høy og om det trengs tiltak. I sikkerhetsstyring hentes kriteriene fra sikkerhetsmålene.",
     "kilde": "[Store norske leksikon](https://snl.no/risikoanalyse)",
     "tags": [
       "risiko",
@@ -6569,7 +6576,7 @@
   {
     "id": "sårbarhet",
     "tittel": "Sårbarhet",
-    "forklaring": "Mangel på evne et system har til å tåle påkjenninger som kan føre til skader og tap. Definisjonene varierer. Her brukes risikofagets. I digital sikkerhet er en sårbarhet en kjent svakhet som en angriper kan utnytte.",
+    "forklaring": "Manglende evne hos et system til å tåle påkjenninger som kan føre til skade og tap. Definisjonene varierer. Her brukes risikofagets. I digital sikkerhet er en sårbarhet en kjent svakhet som en angriper kan utnytte.",
     "kilde": "[Store norske leksikon](https://snl.no/s%C3%A5rbarhet)",
     "tags": [
       "risiko",
@@ -7442,7 +7449,7 @@
   {
     "id": "teorien-om-det-dode-internettet",
     "tittel": "Teorien om det døde internettet",
-    "forklaring": "Teorien om at internett gradvis dør fordi menneskelig aktivitet erstattes av automatiserte botter, algoritmer og KI-generert innhold. Teorien oppstod som en konspirasjonsteori på slutten av 2010-tallet, men har fått fornyet aktualitet med fremveksten av generativ KI og KI-agenter, som gjør det enklere å masseprodusere innhold og etterligne menneskelig aktivitet på nett.",
+    "forklaring": "Teorien om at internett gradvis dør fordi menneskelig aktivitet erstattes av automatiserte botter, algoritmer og KI-generert innhold. Teorien oppstod som en konspirasjonsteori på slutten av 2010-tallet, men har blitt aktuell igjen med generativ KI og KI-agenter, som gjør det enklere å masseprodusere innhold og etterligne menneskelig aktivitet på nett.",
     "kilde": "[Teknologirådet](https://teknologiradet.no/ordliste-for-kunstig-intelligens-nye-ord-og-uttrykk/)",
     "tags": [
       "ki",
@@ -7831,8 +7838,8 @@
   {
     "id": "deduplisering",
     "tittel": "Deduplisering",
-    "forklaring": "Å fjerne like eller nesten like tekster fra et treningskorpus. Modeller trent på deduplisert tekst gjengir sjeldnere tekst ordrett og trenger færre treningssteg (Lee mfl., 2022). FineWeb og HPLT er deduplisert.",
-    "nettsted": "[arxiv.org/abs/2107.06499](https://arxiv.org/abs/2107.06499)",
+    "forklaring": "Å fjerne like eller nesten like tekster fra et treningskorpus. Modeller trent på deduplisert tekst gjengir sjeldnere tekst ordrett og trenger færre treningssteg. FineWeb og HPLT er deduplisert.",
+    "kilde": "[Lee mfl.](https://arxiv.org/abs/2107.06499)",
     "tags": [
       "ki",
       "metode"
@@ -8168,7 +8175,7 @@
   {
     "id": "vibe-koding",
     "tittel": "Vibbekoding",
-    "forklaring": "Arbeidsmetode i programutvikling der utvikler i stor grad overlater kodingen til et KI-verktøy, basert på beskrivelser i naturlig språk. Uttrykket ble popularisert av KI-forskeren Andrej Karpathy, og er beskrevet ytterligere i Store Norske Leksikon.",
+    "forklaring": "Arbeidsmetode i programutvikling der utvikleren i stor grad overlater kodingen til et KI-verktøy og beskriver det som skal lages, med vanlig språk. KI-forskeren Andrej Karpathy gjorde uttrykket kjent.",
     "kilde": "[Teknologirådet](https://teknologiradet.no/ordliste-for-kunstig-intelligens-nye-ord-og-uttrykk/)",
     "tags": [
       "programmering",
@@ -8183,7 +8190,7 @@
   {
     "id": "vpn",
     "tittel": "VPN",
-    "forklaring": "Logisk nett med begrenset bruk, bygd oppå et offentlig nett som internett. Trafikken går som regel kryptert i en «tunnel» gjennom det offentlige nettet, slik at den ikke kan avlyttes. VPN gir sikker tilgang til interne systemer, og i OT ender tunnelen ofte i en VPN-enhet i DMZ.",
+    "forklaring": "Privat, logisk nett bygd oppå et offentlig nett som internett. Trafikken går som regel kryptert i en «tunnel» gjennom det offentlige nettet, slik at den ikke kan avlyttes. VPN gir sikker tilgang til interne systemer, og i OT ender tunnelen ofte i en VPN-enhet i DMZ.",
     "kilde": "[NIST](https://csrc.nist.gov/pubs/sp/800/82/r4/ipd)",
     "tags": [
       "sikkerhet",
@@ -10280,7 +10287,7 @@
   {
     "id": "vektorsok",
     "tittel": "Vektorsøk",
-    "forklaring": "Søk som finner tekst med liknende innhold framfor like ord. Bygger på embeddinger.",
+    "forklaring": "Søk som finner tekst med lignende innhold fremfor like ord. Bygger på embeddinger.",
     "tags": [
       "ki",
       "metode"
@@ -11249,7 +11256,7 @@
   {
     "id": "norne",
     "tittel": "NorNE",
-    "forklaring": "Korpus med om lag 300 000 token på både bokmål og nynorsk. Navngitte enheter som personer, organisasjoner og steder er merket. Laget av ltg, Språkbanken og Schibsted. Merkingen er CC0, men tekstene kan ikke publiseres på nytt som egne tekster. nb-bert-base-ner er finjustert på NorNE.",
+    "forklaring": "Korpus med om lag 300 000 token på både bokmål og nynorsk. Navngitte enheter som personer, organisasjoner og steder er merket. Laget av LTG, Språkbanken og Schibsted. Merkingen er CC0, men tekstene kan ikke publiseres på nytt som egne tekster. nb-bert-base-ner er finjustert på NorNE.",
     "nettsted": "[github.com/ltgoslo/norne](https://github.com/ltgoslo/norne)",
     "tags": [
       "ki",
@@ -11263,7 +11270,7 @@
   {
     "id": "norec",
     "tittel": "NoReC",
-    "forklaring": "Korpus med 43 436 anmeldelser fra åtte norske medier, hver merket med terningkastet anmelderen ga. Brukes til å trene og teste sentimentanalyse. Laget av ltg sammen med NRK, Schibsted og Aller Media. CC BY-NC 4.0, men modeller trent på korpuset kan brukes kommersielt.",
+    "forklaring": "Korpus med 43 436 anmeldelser fra åtte norske medier, hver merket med terningkastet anmelderen ga. Brukes til å trene og teste sentimentanalyse. Laget av LTG sammen med NRK, Schibsted og Aller Media. CC BY-NC 4.0, men modeller trent på korpuset kan brukes kommersielt.",
     "nettsted": "[github.com/ltgoslo/norec](https://github.com/ltgoslo/norec)",
     "tags": [
       "ki",
@@ -12302,8 +12309,8 @@
   {
     "id": "xml-tagger",
     "tittel": "XML-tagger",
-    "forklaring": "Tagger som <instructions> og <context> som skiller delene av en prompt fra hverandre, slik at modellen lettere følger sammensatte instruksjoner. Anthropic anbefaler dem for Claude. Ikke det samme som tokens.",
-    "nettsted": "[platform.claude.com](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#structure-prompts-with-xml-tags)",
+    "forklaring": "Tagger som <instructions> og <context> som skiller delene av en prompt fra hverandre, slik at modellen lettere følger sammensatte instruksjoner. De virker godt i prompter til Claude. Ikke det samme som tokens.",
+    "kilde": "[Anthropic](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#structure-prompts-with-xml-tags)",
     "tags": [
       "ki",
       "llm",
@@ -12381,7 +12388,7 @@
   {
     "id": "hybridsok",
     "tittel": "Hybridsøk",
-    "forklaring": "Søk som kombinerer vanlig nøkkelordsøk og vektorsøk i samme spørring og slår sammen treffene. Gir både treff på eksakte ord og treff på liknende mening. Støttes blant annet av Foundry IQ (Azure AI Search).",
+    "forklaring": "Søk som kombinerer vanlig nøkkelordsøk og vektorsøk i samme spørring og slår sammen treffene. Gir både treff på eksakte ord og treff på lignende mening. Støttes blant annet av Foundry IQ (Azure AI Search).",
     "nettsted": "[learn.microsoft.com](https://learn.microsoft.com/en-us/azure/search/hybrid-search-overview)",
     "tags": [
       "ki",
@@ -12510,7 +12517,7 @@
   {
     "id": "harness",
     "tittel": "Harness",
-    "forklaring": "Programvaren rundt en språkmodell som gjør den til en agent: Løkken som kjeder handlingene sammen, verktøyene, styringen av konteksten og sperrene. Modellen står for intelligensen, og harnessen gir den tilgang til filer, kommandoer og tillatelser.\nClaude Code er en harness, og Claude er modellen inni den. En sandkasse og regler for hva agenten får installere, er også en del av harnessen.",
+    "forklaring": "Programvaren rundt en språkmodell som gjør den til en agent. Harnessen gir modellen verktøy, tilgang til filer og kommandoer og en løkke som lar den jobbe i flere steg. Den bestemmer også hva modellen har i konteksten, og hva den har lov til.\nClaude Code er en harness, og Claude er modellen inni den. En sandkasse og regler for hva agenten får installere, hører også til harnessen.",
     "kilde": "[Anthropic](https://claude.com/blog/harnessing-claudes-intelligence)",
     "tags": [
       "ki",
@@ -12533,7 +12540,7 @@
   {
     "id": "agentic-loop",
     "tittel": "Agentic loop",
-    "forklaring": "Syklusen en KI-agent jobber i: Den henter kontekst, gjør en handling, sjekker resultatet og gjentar til oppgaven er løst. Hvert verktøykall gir informasjon som styrer neste steg.\nLøkken stopper når modellen svarer uten å be om flere verktøykall, eller når den når en grense for antall runder eller kostnad. Du kan avbryte løkken underveis og gi agenten ny retning.",
+    "forklaring": "Syklusen en KI-agent jobber i: Den henter kontekst, gjør en handling, sjekker resultatet og gjentar til oppgaven er løst. Hvert verktøykall gir informasjon som styrer neste steg.\nLøkken stopper når modellen svarer uten å be om flere verktøykall, eller når den når en grense for antall runder eller kostnad. Du kan avbryte løkken underveis og gi agenten nye instrukser.",
     "kilde": "[Anthropic](https://code.claude.com/docs/en/agent-sdk/agent-loop)",
     "tags": [
       "ki",
@@ -12554,7 +12561,7 @@
   {
     "id": "verification-loop",
     "tittel": "Verification loop",
-    "forklaring": "Kontroll som agenten kan kjøre selv for å vite at arbeidet faktisk er ferdig, for eksempel tester, et bygg eller en sammenligning av skjermbilder. Agenten fortsetter til kontrollen består, i stedet for å stoppe etter første forsøk.\nUten en slik kontroll er det bare agenten selv som avgjør når den er ferdig. Derfor trengs den før du lar en agent jobbe mot et mål uten tilsyn, for eksempel med /goal i Claude Code.",
+    "forklaring": "Kontroll agenten kan kjøre selv for å se om arbeidet faktisk er ferdig, for eksempel tester, bygging av koden eller sammenligning av skjermbilder. Agenten jobber videre til kontrollen går gjennom, i stedet for å stoppe etter første forsøk.\nUten en slik kontroll er det bare agenten selv som avgjør når den er ferdig. Derfor trengs den før du lar en agent jobbe mot et mål uten tilsyn, for eksempel med /goal i Claude Code.",
     "kilde": "[Anthropic](https://code.claude.com/docs/en/glossary)",
     "tags": [
       "ki",
@@ -14076,7 +14083,7 @@
   {
     "id": "feilsikker",
     "tittel": "Feilsikker",
-    "forklaring": "Egenskap ved et system som går til en sikker tilstand når det svikter, slik at svikten ikke skader mennesker, fysiske systemer eller miljøet. En feilsikker dørlås åpner for eksempel ved strømbrudd, slik at folk kommer ut. I OT kan mekaniske og analoge løsninger brukes for å oppnå dette.",
+    "forklaring": "Egenskap ved et system som går til en sikker tilstand når det svikter, slik at svikten ikke skader mennesker, fysiske systemer eller miljøet. En feilsikker dørlås åpner for eksempel ved strømbrudd, slik at folk kommer ut. I OT kan mekaniske og analoge løsninger gi denne egenskapen.",
     "kilde": "[NIST](https://csrc.nist.gov/pubs/sp/800/82/r4/ipd)",
     "tags": [
       "eba",
@@ -14841,7 +14848,7 @@
     "id": "livssykluskostnader",
     "tittel": "Livssykluskostnader",
     "undertittel": "LCC",
-    "forklaring": "Summen av alle kostnader for et bygg eller anlegg gjennom hele levetiden, fra investering og drift til riving. Standarden for beregningen er NS-EN 16627, som erstattet NS 3454 da den ble trukket tilbake i 2023.",
+    "forklaring": "Summen av alle kostnader for et bygg eller anlegg gjennom hele levetiden, fra investering og drift til riving. Beregningen følger NS-EN 16627. NS 3454 ble trukket tilbake i 2023.",
     "nettsted": "[standard.no](https://standard.no/fagomrader/barekraftige-bygg-og-anlegg/barekraftige-byggverk--rammeverk-for-vurdering-av-bygg-og-anlegg/livssykluskostnader-for-byggverk---ns-3454)",
     "tags": [
       "eba",
@@ -16352,7 +16359,7 @@
   {
     "id": "vedlikehold",
     "tittel": "Vedlikehold",
-    "forklaring": "Kombinasjon av alle tekniske, administrative og ledelsesrelaterte tiltak gjennom en enhets livssyklus som har til hensikt å opprettholde den i eller gjenopprette den til en tilstand der den kan oppfylle den krevde funksjonen (NS-EN 13306:2017). NIST beskriver det på samme måte som arbeid som forebygger svikt eller gjenoppretter funksjonen. I bygg holder vedlikeholdet bygningen og de tekniske anleggene på et fastsatt kvalitetsnivå gjennom brukstiden. Utskifting av deler med kortere levetid enn bygningen regnes også som vedlikehold.",
+    "forklaring": "Kombinasjon av alle tekniske, administrative og ledelsesrelaterte tiltak gjennom en enhets livssyklus som har til hensikt å opprettholde den i eller gjenopprette den til en tilstand der den kan oppfylle den krevde funksjonen (NS-EN 13306:2017). I bygg holder vedlikeholdet bygningen og de tekniske anleggene på et fastsatt kvalitetsnivå gjennom brukstiden. Utskifting av deler med kortere levetid enn bygningen regnes også som vedlikehold.",
     "kilde": "[Byggordboka](https://www.byggordboka.no/artikkel/printable/vedlikehold), [Standard Norge](https://www.standard.no/globalassets/kurs-arrangement-og-radgiving/standard-morgen-og-andre-arr/barekraftig-ombygging/n_1429_standardene-for-am-fm-vedlikehold_2024-04-04.pdf) og [NIST](https://csrc.nist.gov/pubs/sp/800/82/r4/ipd)",
     "tags": [
       "eba",
@@ -16989,7 +16996,7 @@
   {
     "id": "informasjonssystem",
     "tittel": "Informasjonssystem",
-    "forklaring": "IKT-system, data og tjenestene det tilbyr, bruken av dette, samt menneskers interaksjon med IKT-systemet for å støtte opp under virksomhetsprosesser. Det er lovverkets hovedord, blant annet i sikkerhetsloven og arkivlova. Digitalsikkerhetsloven bruker nettverks- og informasjonssystemer, som også omfatter elektroniske kommunikasjonsnett.",
+    "forklaring": "IKT-system, data og tjenestene systemet gir, og hvordan mennesker bruker det i arbeidsprosessene i virksomheten. Det er lovverkets hovedord, blant annet i sikkerhetsloven og arkivlova. Digitalsikkerhetsloven bruker nettverks- og informasjonssystemer, som også omfatter elektroniske kommunikasjonsnett.",
     "kilde": "[NSM](https://nsm.no/regelverk-og-hjelp/rad-og-anbefalinger/introduksjon/begreper/)",
     "tags": [
       "digitalisering",
