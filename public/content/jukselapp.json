@@ -1847,6 +1847,9 @@
     ],
     "alias": [
       "AI swarms"
+    ],
+    "seOgsa": [
+      "multiagentsystem"
     ]
   },
   {
@@ -3108,6 +3111,12 @@
     "alias": [
       "AI agent",
       "Agent"
+    ],
+    "seOgsa": [
+      "harness",
+      "agentic-loop",
+      "multiagentsystem",
+      "subagent"
     ]
   },
   {
@@ -5143,6 +5152,9 @@
     "alias": [
       "Human-in-the-loop",
       "HITL"
+    ],
+    "seOgsa": [
+      "verification-loop"
     ]
   },
   {
@@ -5994,7 +6006,8 @@
   {
     "id": "prompt-prompting",
     "tittel": "Prompt",
-    "forklaring": "Instruksjonen eller spørsmålet du gir til en KI. Kvaliteten på svaret avhenger direkte av kvaliteten på prompten.",
+    "forklaring": "Tekst, kommando eller annen informasjon du gir en KI-modell for å styre hva den skal gjøre eller lage. Svaret blir sjelden bedre enn prompten.",
+    "kilde": "[Teknologirådet](https://teknologiradet.no/ordliste-for-kunstig-intelligens/)",
     "tags": [
       "ki",
       "begrep"
@@ -6249,6 +6262,9 @@
     "alias": [
       "Den regulatoriske KI-sandkassen",
       "AI regulatory sandbox"
+    ],
+    "seOgsa": [
+      "sandkasse"
     ]
   },
   {
@@ -6341,6 +6357,7 @@
     "id": "rag",
     "tittel": "RAG",
     "forklaring": "Teknikk der modellen henter relevant informasjon fra en ekstern kilde før den svarer, og slik gir færre oppdiktede svar.",
+    "kilde": "[Lewis mfl.](https://arxiv.org/abs/2005.11401)",
     "tags": [
       "ki",
       "metode"
@@ -8641,6 +8658,10 @@
       "Orchestration",
       "Orchestration layer",
       "Multi-agentic orchestration"
+    ],
+    "seOgsa": [
+      "multiagentsystem",
+      "subagent"
     ]
   },
   {
@@ -12151,6 +12172,9 @@
       "programmering",
       "anthropic",
       "verktøy"
+    ],
+    "seOgsa": [
+      "harness"
     ]
   },
   {
@@ -12198,6 +12222,9 @@
       "Ralph Wiggum loop",
       "Ralph loop",
       "ralph-loop"
+    ],
+    "seOgsa": [
+      "agentic-loop"
     ]
   },
   {
@@ -12219,11 +12246,14 @@
     "id": "context-engineering",
     "tittel": "Context engineering",
     "forklaring": "Arbeidet med å velge hvilken informasjon modellen har i kontekstvinduet til enhver tid: Systemprompt, verktøy, eksterne data og samtalehistorikk. Målet er minst mulig tekst med mest mulig nytte. Bredere enn prompt engineering.",
-    "nettsted": "[anthropic.com/engineering](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)",
+    "kilde": "[Anthropic](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)",
     "tags": [
       "ki",
       "llm",
       "metode"
+    ],
+    "seOgsa": [
+      "harness"
     ]
   },
   {
@@ -12461,13 +12491,100 @@
     "id": "multiagentsystem",
     "tittel": "Multiagentsystem",
     "forklaring": "System med flere KI-agenter som har hver sin rolle og samarbeider om en oppgave, for eksempel én som planlegger, én som skriver kode og én som tester. En orkestrator fordeler arbeidet.",
+    "kilde": "[Anthropic](https://www.anthropic.com/engineering/multi-agent-research-system)",
     "tags": [
       "ki",
       "begrep"
     ],
     "alias": [
       "Multi-agent system",
-      "Agent swarm"
+      "Agent swarm",
+      "Orchestrator-worker"
+    ],
+    "seOgsa": [
+      "subagent",
+      "orkestrering",
+      "ki-svermer"
+    ]
+  },
+  {
+    "id": "harness",
+    "tittel": "Harness",
+    "forklaring": "Programvaren rundt en språkmodell som gjør den til en agent: Løkken som kjeder handlingene sammen, verktøyene, styringen av konteksten og sperrene. Modellen står for intelligensen, og harnessen gir den tilgang til filer, kommandoer og tillatelser.\nClaude Code er en harness, og Claude er modellen inni den. En sandkasse og regler for hva agenten får installere, er også en del av harnessen.",
+    "kilde": "[Anthropic](https://claude.com/blog/harnessing-claudes-intelligence)",
+    "tags": [
+      "ki",
+      "programmering",
+      "begrep"
+    ],
+    "alias": [
+      "Agent harness",
+      "Agentic harness"
+    ],
+    "seOgsa": [
+      "agentic-loop",
+      "sandkasse",
+      "sikkerhetsrekkverk",
+      "context-engineering",
+      "claude-code",
+      "ki-agent"
+    ]
+  },
+  {
+    "id": "agentic-loop",
+    "tittel": "Agentic loop",
+    "forklaring": "Syklusen en KI-agent jobber i: Den henter kontekst, gjør en handling, sjekker resultatet og gjentar til oppgaven er løst. Hvert verktøykall gir informasjon som styrer neste steg.\nLøkken stopper når modellen svarer uten å be om flere verktøykall, eller når den når en grense for antall runder eller kostnad. Du kan avbryte løkken underveis og gi agenten ny retning.",
+    "kilde": "[Anthropic](https://code.claude.com/docs/en/agent-sdk/agent-loop)",
+    "tags": [
+      "ki",
+      "programmering",
+      "begrep"
+    ],
+    "alias": [
+      "Agent loop"
+    ],
+    "seOgsa": [
+      "harness",
+      "verification-loop",
+      "ralph-wiggum-lokke",
+      "funksjonskall",
+      "ki-agent"
+    ]
+  },
+  {
+    "id": "verification-loop",
+    "tittel": "Verification loop",
+    "forklaring": "Kontroll som agenten kan kjøre selv for å vite at arbeidet faktisk er ferdig, for eksempel tester, et bygg eller en sammenligning av skjermbilder. Agenten fortsetter til kontrollen består, i stedet for å stoppe etter første forsøk.\nUten en slik kontroll er det bare agenten selv som avgjør når den er ferdig. Derfor trengs den før du lar en agent jobbe mot et mål uten tilsyn, for eksempel med /goal i Claude Code.",
+    "kilde": "[Anthropic](https://code.claude.com/docs/en/glossary)",
+    "tags": [
+      "ki",
+      "programmering",
+      "metode"
+    ],
+    "seOgsa": [
+      "agentic-loop",
+      "harness",
+      "menneske-i-loopen"
+    ]
+  },
+  {
+    "id": "subagent",
+    "tittel": "Subagent",
+    "forklaring": "KI-agent som en annen agent setter til å løse en avgrenset del av en oppgave. Den har eget kontekstvindu, egen systemprompt og egne verktøy, og sender bare et sammendrag tilbake.\nSlik holder hovedagenten sin egen kontekst ryddig, og flere subagenter kan jobbe parallelt.",
+    "kilde": "[Anthropic](https://code.claude.com/docs/en/sub-agents)",
+    "tags": [
+      "ki",
+      "programmering",
+      "begrep"
+    ],
+    "alias": [
+      "Sub-agent"
+    ],
+    "seOgsa": [
+      "multiagentsystem",
+      "orkestrering",
+      "agentoverlevering",
+      "kontekstvindu"
     ]
   },
   {
@@ -12489,7 +12606,7 @@
     "id": "sandkasse",
     "tittel": "Sandkasse",
     "forklaring": "Avgrenset kjøremiljø der et program eller en agent kan kjøre kode uten tilgang til resten av maskinen eller nettet. Claude Code kan begrense kommandoene sine på denne måten.",
-    "nettsted": "[code.claude.com](https://code.claude.com/docs/en/sandboxing)",
+    "kilde": "[NIST](https://csrc.nist.gov/glossary/term/sandbox), [Anthropic](https://code.claude.com/docs/en/sandboxing)",
     "tags": [
       "ki",
       "sikkerhet",
@@ -12498,6 +12615,10 @@
     "alias": [
       "Sandbox",
       "Sandboxed environment"
+    ],
+    "seOgsa": [
+      "harness",
+      "regulatorisk-sandkasse-for-ki"
     ]
   },
   {
