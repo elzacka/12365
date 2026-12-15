@@ -66,11 +66,13 @@ describe('KiVurdering', () => {
     expect(flip).toHaveAttribute('aria-pressed', 'false')
   })
 
-  it('links the legal basis to the article', async () => {
+  it('links the legal basis to the article, last in «Regler og unntak»', async () => {
     await renderPage()
-    const links = screen.getAllByRole('link', { name: 'art. 5' })
-    expect(links).toHaveLength(4)
-    expect(links[0]).toHaveAttribute('href', 'https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5')
+    expect(screen.queryByRole('link', { name: 'art. 5' })).toBeNull()
+    fireEvent.click(screen.getAllByRole('button', { name: 'Regler og unntak' })[0])
+    const link = screen.getByRole('link', { name: 'art. 5' })
+    expect(link).toHaveAttribute('href', 'https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5')
+    expect(screen.getByText('A regel').compareDocumentPosition(link) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
   })
 
   it('shows the list link at the end of the opened box', async () => {
