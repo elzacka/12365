@@ -7,12 +7,13 @@ import { Markdown } from '../lib/markdown'
 import { parseInline } from '../lib/inline'
 import type { KiVurdering as KiVurderingData } from '../types'
 
-// Many links stand close together here, so a thin underline marks them, not an icon each.
-const LINKS = '[&_a]:underline [&_a]:decoration-current/40 [&_a]:underline-offset-3 [&_a_svg]:hidden'
-const DARK_LINKS = `${LINKS} [&_a]:text-brand-200 [&_a:hover]:text-white`
+// Two text colours on the page: slate-900 on light surfaces and bands, white on the dark back.
+// The texts inherit theirs, so a thin underline marks the links; an icon on each would crowd them.
+const TEXT = `[&_*]:text-inherit [&_a:hover]:text-inherit [&_a]:underline [&_a]:decoration-current/40 [&_a:hover]:decoration-current
+  [&_a]:underline-offset-3 [&_a_svg]:hidden`
 
-function RowChevron({ open, className }: { open: boolean; className: string }) {
-  return <ChevronRightIcon size={16} className={`ml-auto flex-shrink-0 transition-transform duration-200 ${open ? 'rotate-90' : ''} ${className}`} />
+function RowChevron({ open }: { open: boolean }) {
+  return <ChevronRightIcon size={16} className={`ml-auto flex-shrink-0 transition-transform duration-200 ${open ? 'rotate-90' : ''}`} />
 }
 
 function ExpandRow({ id, tittel, tekst }: KiVurderingData['bokser'][number]) {
@@ -29,12 +30,12 @@ function ExpandRow({ id, tittel, tekst }: KiVurderingData['bokser'][number]) {
           aria-controls={panelId}
           className="w-full flex items-center gap-2 px-4 py-3.5 text-left cursor-pointer hover:bg-slate-50 active:bg-slate-100 transition-colors focus-visible:outline-none focus-visible:bg-slate-100"
         >
-          <span className="text-sm font-semibold text-slate-800">{tittel}</span>
-          <RowChevron open={open} className="text-slate-400" />
+          <span className="text-sm font-semibold">{tittel}</span>
+          <RowChevron open={open} />
         </button>
       </h3>
       {open && (
-        <div id={panelId} className={`px-4 pb-4 ${LINKS} [&_.markdown>:first-child]:mt-0 [&_.markdown>:last-child]:mb-0`}>
+        <div id={panelId} className={`px-4 pb-4 ${TEXT} [&_.markdown>:first-child]:mt-0 [&_.markdown>:last-child]:mb-0`}>
           <Markdown source={tekst} />
         </div>
       )}
@@ -78,22 +79,22 @@ function CardBoxes({ id, sections, dark }: { id: string; sections: Section[]; da
             aria-expanded={open === i}
             aria-controls={`${id}-${i}`}
             className={`w-full min-h-12 px-4 flex items-center text-left text-sm font-semibold cursor-pointer transition-colors focus-visible:outline-none ${
-              dark ? 'text-white hover:bg-white/5 focus-visible:bg-white/10' : 'text-brand-700 hover:bg-slate-50 focus-visible:bg-slate-100'
+              dark ? 'hover:bg-white/5 focus-visible:bg-white/10' : 'hover:bg-slate-50 focus-visible:bg-slate-100'
             }`}
           >
             {sec.tittel}
-            <RowChevron open={open === i} className={dark ? 'text-brand-200' : 'text-slate-400'} />
+            <RowChevron open={open === i} />
           </button>
           {open === i && (
-            <div id={`${id}-${i}`} className={`px-4 pb-4 text-sm leading-snug [&_ul]:space-y-1.5 [&_strong]:text-inherit ${dark ? `text-white ${DARK_LINKS}` : `text-slate-700 ${LINKS}`}`}>
+            <div id={`${id}-${i}`} className={`px-4 pb-4 text-sm leading-snug [&_ul]:space-y-1.5 ${TEXT}`}>
               <BulletList items={sec.punkter.map(p => parseInline(p))} />
               {sec.tillegg && (
                 <div className="mt-4">
-                  <p className={`font-semibold ${dark ? 'text-brand-200' : ''}`}>{sec.tillegg.tittel}</p>
+                  <p className="font-semibold">{sec.tillegg.tittel}</p>
                   <BulletList className="mt-2" items={sec.tillegg.punkter.map(p => parseInline(p))} />
                 </div>
               )}
-              {sec.lenke && <p className={`mt-3 ${dark ? 'text-xs leading-relaxed text-brand-200' : ''}`}>{parseInline(sec.lenke)}</p>}
+              {sec.lenke && <p className={`mt-3 ${dark ? 'text-xs leading-relaxed' : ''}`}>{parseInline(sec.lenke)}</p>}
             </div>
           )}
         </div>
@@ -122,7 +123,7 @@ export function KiVurdering() {
   }, [])
 
   return (
-    <main className="flex-1 bg-slate-50 px-4 pt-4 pb-8">
+    <main className="flex-1 bg-slate-50 text-slate-900 px-4 pt-4 pb-8">
       <div className="max-w-2xl mx-auto">
         <div ref={gridRef} className="grid grid-cols-1 md:grid-cols-2 auto-rows-fr gap-3 has-[[aria-expanded=true]]:auto-rows-auto has-[[aria-expanded=true]]:items-start">
           {kort.map((k, i) => (
@@ -132,14 +133,14 @@ export function KiVurdering() {
               flipOnCardClick={false}
               className="min-h-(--ki-kort-h) flex flex-col [&>.flip-card-inner]:flex-1"
               frontClassName={`bg-white border border-slate-200 shadow-sm ${FACE}`}
-              backClassName={`bg-brand-700 ${FACE}`}
+              backClassName={`bg-brand-700 text-white ${FACE}`}
               front={
                 <>
                   <Band farge={k.farge}>{i + 1} · {k.tittel}</Band>
                   {/* Room for two lines keeps the rows level across the cards. */}
                   <div className="min-h-[calc(2*1rem*1.375+0.25rem+2*0.875rem*1.375)]">
-                    <h3 className={`${TITLE} text-slate-800`}>{k.sporsmal}</h3>
-                    <p className="mt-1 text-sm leading-snug text-slate-600">{k.oppsummering}</p>
+                    <h3 className={TITLE}>{k.sporsmal}</h3>
+                    <p className="mt-1 text-sm leading-snug">{k.oppsummering}</p>
                   </div>
                   <CardBoxes id={`ki-kort-${k.id}-forside`} sections={[{ tittel: k.etikett ?? 'Eksempler', punkter: k.eksempler, lenke: k.lenke }]} />
                 </>
@@ -147,7 +148,7 @@ export function KiVurdering() {
               back={
                 <>
                   <Band farge={k.farge}>{i + 1} · {k.tittel}</Band>
-                  <h3 className={`${TITLE} min-h-[calc(2*1rem*1.375)] text-white`}>{k.svar}</h3>
+                  <h3 className={`${TITLE} min-h-[calc(2*1rem*1.375)]`}>{k.svar}</h3>
                   <CardBoxes
                     id={`ki-kort-${k.id}-bakside`}
                     sections={[
@@ -164,7 +165,7 @@ export function KiVurdering() {
 
         {/* Background after the cards, so the cards are the first thing on a phone screen. */}
         <section aria-labelledby="ki-vurdering-mer" className="mt-6">
-          <h2 id="ki-vurdering-mer" className="px-1 mb-2 text-base font-semibold text-slate-800">Mer om vurderingen</h2>
+          <h2 id="ki-vurdering-mer" className="px-1 mb-2 text-base font-semibold">Mer om vurderingen</h2>
           <div className="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden divide-y divide-slate-100">
             {bokser.map(b => <ExpandRow key={b.id} {...b} />)}
           </div>
