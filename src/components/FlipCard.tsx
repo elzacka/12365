@@ -30,7 +30,7 @@ interface FlipFrameProps {
   frontClassName: string
   backClassName: string
   className?: string
-  /** false: only the flip button flips, so the faces can hold their own buttons. */
+  /** false: only the flip button flips, so the faces can hold their own buttons. It sits in a band at the top of both faces. */
   flipOnCardClick?: boolean
 }
 
@@ -56,11 +56,13 @@ export function FlipFrame({ label, front, back, frontClassName, backClassName, c
           e.stopPropagation()
           flip()
         }}
-        className={`absolute z-10 flex items-center justify-center rounded-full focus-visible:outline-none ${
-          flipOnCardClick ? 'bottom-1 right-1 w-8 h-8' : 'top-2 right-0 w-12 h-12 cursor-pointer'
-        } ${flipped ? 'text-brand-200 focus-visible:bg-white/15' : 'text-slate-500 focus-visible:bg-slate-100'}`}
+        className={`absolute z-10 flex items-center justify-center focus-visible:outline-none ${
+          flipOnCardClick
+            ? `bottom-1 right-1 w-8 h-8 rounded-full ${flipped ? 'text-brand-200 focus-visible:bg-white/15' : 'text-slate-500 focus-visible:bg-slate-100'}`
+            : 'top-0 right-0 w-14 lg:w-20 h-12 lg:h-14 cursor-pointer text-slate-900 focus-visible:bg-white/30'
+        }`}
       >
-        <FlipIcon size={14} />
+        <FlipIcon size={flipOnCardClick ? 14 : 18} />
       </button>
       <div className="flip-card-inner">
         <div key={`front-${flips}`} inert={flipped} className={`flip-card-face relative ${frontClassName}`}>{front}</div>

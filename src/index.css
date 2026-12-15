@@ -36,6 +36,18 @@
   --color-brand-800: #001a2c;
   --color-brand-900: #00111c;
 
+  /* KI-vurdering: neutral surfaces and matte risk colours */
+  --color-sand-50: #f6f3ee;
+  --color-sand-100: #e9e5dd;
+  --color-sand-200: #dad5ca;
+  --color-sand-300: #cdc8bd;
+  --color-charcoal: #363d41;
+  --color-peach: #f0c9a0;
+  --color-risk-red: #c66a5e;
+  --color-risk-orange: #dc9c66;
+  --color-risk-yellow: #e0c878;
+  --color-risk-green: #93b48f;
+
   --font-sans: "Syne", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 
