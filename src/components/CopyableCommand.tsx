@@ -25,14 +25,14 @@ export function CopyableCommand({ text }: { text: string }) {
   }
 
   return (
-    <span className="relative inline-block align-baseline">
+    <span className="relative inline-block max-w-full align-baseline">
       <button
         type="button"
         onClick={handleCopy}
         aria-label={`Kopier kommando: ${text}`}
-        className="group inline-flex items-center justify-start gap-1.5 whitespace-nowrap font-mono text-[0.85em] text-amber-900 bg-amber-50 border border-amber-200 hover:bg-amber-100 hover:border-amber-300 active:bg-amber-200 px-1.5 py-0.5 rounded transition-colors cursor-pointer touch-manipulation select-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-600"
+        className="group inline-flex max-w-full items-center justify-start gap-1.5 text-left font-mono text-[0.85em] text-amber-900 bg-amber-50 border border-amber-200 hover:bg-amber-100 hover:border-amber-300 active:bg-amber-200 px-1.5 py-0.5 rounded transition-colors cursor-pointer touch-manipulation select-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-600"
       >
-        <span>{text}</span>
+        <span className="min-w-0 wrap-anywhere">{text}</span>
         <span
           aria-hidden="true"
           className={`inline-flex items-center transition-colors ${
