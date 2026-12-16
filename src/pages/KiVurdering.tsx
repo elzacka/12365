@@ -29,14 +29,14 @@ function ExpandRow({ id, tittel, tekst }: KiVurderingData['bokser'][number]) {
           onClick={() => setOpen(o => !o)}
           aria-expanded={open}
           aria-controls={panelId}
-          className="w-full flex items-center gap-2 px-4 py-3.5 text-left cursor-pointer hover:bg-slate-50 active:bg-slate-100 transition-colors focus-visible:outline-none focus-visible:bg-slate-100"
+          className="w-full flex items-center gap-2 px-3.5 py-3.5 text-left cursor-pointer hover:bg-slate-50 active:bg-slate-100 transition-colors focus-visible:outline-none focus-visible:bg-slate-100"
         >
           <span className="text-sm font-semibold">{tittel}</span>
           <RowChevron open={open} />
         </button>
       </h3>
       {open && (
-        <div id={panelId} className={`px-4 pb-4 ${TEXT} ${LINKS} [&_.markdown>:first-child]:mt-0 [&_.markdown>:last-child]:mb-0`}>
+        <div id={panelId} className={`px-3.5 pb-4 ${TEXT} ${LINKS} [&_.markdown>:first-child]:mt-0 [&_.markdown>:last-child]:mb-0`}>
           <Markdown source={tekst} />
         </div>
       )}
@@ -55,14 +55,21 @@ const BAND: Record<Farge, string> = {
 
 function Band({ farge, children }: { farge: Farge; children: ReactNode }) {
   return (
-    <p className={`absolute inset-x-0 top-0 h-10 px-4 flex items-center text-sm font-semibold text-slate-900 ${BAND[farge]}`}>
+    <p className={`absolute inset-x-0 top-0 h-10 px-3.5 flex items-center text-sm font-semibold text-slate-900 ${BAND[farge]}`}>
       {children}
     </p>
   )
 }
 
-const FACE = 'flex flex-col px-4 pt-14 text-left'
-const TITLE = 'text-base font-semibold leading-snug'
+const FACE = 'flex flex-col px-3.5 pt-14 text-left'
+// 15 px: at 16 px the answers break over two lines.
+const TITLE = 'text-[0.9375rem] font-semibold leading-snug'
+
+// Takes the height left over on its face, so the last row is level across the cards. Fixed to the shared height
+// minus band, margin, rows and border: opening a row does not move it.
+function Intro({ rows, border = 0, children }: { rows: number; border?: number; children: ReactNode }) {
+  return <div style={{ minHeight: `calc(var(--ki-kort-h) - 4.25rem - ${rows} * (3rem + 1px) - ${border}px)` }}>{children}</div>
+}
 
 interface Section { tittel: string; punkter: string[]; lenke?: string; tillegg?: { tittel: string; punkter: string[] } }
 
@@ -71,7 +78,7 @@ function CardBoxes({ id, sections, dark }: { id: string; sections: Section[]; da
   const [open, setOpen] = useState<number | null>(null)
 
   return (
-    <div className="-mx-4 mt-3">
+    <div className="-mx-3.5 mt-3">
       {sections.map((sec, i) => (
         <div key={sec.tittel} className={`border-t ${dark ? 'border-white/15' : 'border-slate-100'}`}>
           <button
@@ -79,7 +86,7 @@ function CardBoxes({ id, sections, dark }: { id: string; sections: Section[]; da
             onClick={() => setOpen(o => (o === i ? null : i))}
             aria-expanded={open === i}
             aria-controls={`${id}-${i}`}
-            className={`w-full min-h-12 px-4 flex items-center text-left text-sm font-semibold cursor-pointer transition-colors focus-visible:outline-none ${
+            className={`w-full min-h-12 px-3.5 flex items-center text-left text-sm font-semibold cursor-pointer transition-colors focus-visible:outline-none ${
               dark ? 'hover:bg-white/5 focus-visible:bg-white/10' : 'hover:bg-slate-50 focus-visible:bg-slate-100'
             }`}
           >
@@ -87,7 +94,7 @@ function CardBoxes({ id, sections, dark }: { id: string; sections: Section[]; da
             <RowChevron open={open === i} />
           </button>
           {open === i && (
-            <div id={`${id}-${i}`} className={`px-4 pb-4 text-sm leading-snug [&_ul]:space-y-1.5 ${TEXT} ${dark ? LINKS_DARK : LINKS}`}>
+            <div id={`${id}-${i}`} className={`px-3.5 pb-4 text-sm leading-snug [&_ul]:space-y-1.5 ${TEXT} ${dark ? LINKS_DARK : LINKS}`}>
               <BulletList items={sec.punkter.map(p => parseInline(p))} />
               {sec.tillegg && (
                 <div className="mt-4">
@@ -138,18 +145,19 @@ export function KiVurdering() {
               front={
                 <>
                   <Band farge={k.farge}>{i + 1} · {k.tittel}</Band>
-                  {/* Room for two lines keeps the rows level across the cards. */}
-                  <div className="min-h-[calc(2*1rem*1.375+0.25rem+2*0.875rem*1.375)]">
+                  <Intro rows={1} border={2}>
                     <h3 className={TITLE}>{k.sporsmal}</h3>
                     <p className="mt-1 text-sm leading-snug">{k.oppsummering}</p>
-                  </div>
+                  </Intro>
                   <CardBoxes id={`ki-kort-${k.id}-forside`} sections={[{ tittel: k.etikett ?? 'Eksempler', punkter: k.eksempler, lenke: k.lenke }]} />
                 </>
               }
               back={
                 <>
                   <Band farge={k.farge}>{i + 1} · {k.tittel}</Band>
-                  <h3 className={`${TITLE} min-h-[calc(2*1rem*1.375)]`}>{k.svar}</h3>
+                  <Intro rows={k.tiltak?.length ? 2 : 1}>
+                    <h3 className={TITLE}>{k.svar}</h3>
+                  </Intro>
                   <CardBoxes
                     id={`ki-kort-${k.id}-bakside`}
                     sections={[
