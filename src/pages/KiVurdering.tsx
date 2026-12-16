@@ -8,9 +8,10 @@ import { parseInline } from '../lib/inline'
 import type { KiVurdering as KiVurderingData } from '../types'
 
 // Two text colours on the page: slate-900 on light surfaces and bands, white on the dark back.
-// The texts inherit theirs, so a thin underline marks the links; an icon on each would crowd them.
-const TEXT = `[&_*]:text-inherit [&_a:hover]:text-inherit [&_a]:underline [&_a]:decoration-current/40 [&_a:hover]:decoration-current
-  [&_a]:underline-offset-3 [&_a_svg]:hidden`
+// Links have neither underline nor icon, so their shade keeps 3:1 against the text and 4.5:1 against the surface (WCAG 1.4.1, 1.4.3).
+const TEXT = '[&_*]:text-inherit [&_a_svg]:hidden'
+const LINKS = '[&_a]:text-brand-400 [&_a:hover]:text-brand-600'
+const LINKS_DARK = '[&_a]:text-brand-300 [&_a:hover]:text-white'
 
 function RowChevron({ open }: { open: boolean }) {
   return <ChevronRightIcon size={16} className={`ml-auto flex-shrink-0 transition-transform duration-200 ${open ? 'rotate-90' : ''}`} />
@@ -35,7 +36,7 @@ function ExpandRow({ id, tittel, tekst }: KiVurderingData['bokser'][number]) {
         </button>
       </h3>
       {open && (
-        <div id={panelId} className={`px-4 pb-4 ${TEXT} [&_.markdown>:first-child]:mt-0 [&_.markdown>:last-child]:mb-0`}>
+        <div id={panelId} className={`px-4 pb-4 ${TEXT} ${LINKS} [&_.markdown>:first-child]:mt-0 [&_.markdown>:last-child]:mb-0`}>
           <Markdown source={tekst} />
         </div>
       )}
@@ -86,7 +87,7 @@ function CardBoxes({ id, sections, dark }: { id: string; sections: Section[]; da
             <RowChevron open={open === i} />
           </button>
           {open === i && (
-            <div id={`${id}-${i}`} className={`px-4 pb-4 text-sm leading-snug [&_ul]:space-y-1.5 ${TEXT}`}>
+            <div id={`${id}-${i}`} className={`px-4 pb-4 text-sm leading-snug [&_ul]:space-y-1.5 ${TEXT} ${dark ? LINKS_DARK : LINKS}`}>
               <BulletList items={sec.punkter.map(p => parseInline(p))} />
               {sec.tillegg && (
                 <div className="mt-4">
