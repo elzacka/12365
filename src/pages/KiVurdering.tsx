@@ -62,7 +62,7 @@ function Band({ farge, children }: { farge: Farge; children: ReactNode }) {
 }
 
 const FACE = 'flex flex-col px-4 pt-14 text-left'
-const TITLE = 'text-base font-semibold leading-snug text-balance'
+const TITLE = 'text-base font-semibold leading-snug'
 
 interface Section { tittel: string; punkter: string[]; lenke?: string; tillegg?: { tittel: string; punkter: string[] } }
 
